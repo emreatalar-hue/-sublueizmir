@@ -429,3 +429,6 @@ dl.gloss dt{font-weight:800;padding-right:16px}
 .y-or summary{cursor:pointer;font-size:13px;color:var(--sea)}.y-or p{font-size:14px;color:var(--mut);margin-top:6px}
 .y-not{font-size:12.5px;color:var(--mut);margin-top:12px}
 .y-ort .ystar{color:#f5a623;font-size:17px}
+/* v14 — ana sayfa aksesuar bölümü ortalı */
+.acc-cta{text-align:center}.acc-cta .lead{margin-left:auto;margin-right:auto}
+@media(max-width:860px){.ftr .legal{padding-bottom:96px}}

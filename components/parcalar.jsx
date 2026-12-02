@@ -93,7 +93,7 @@ export function Shell({ cat, waMsg = 'Merhaba, SUBLUE ürünleri hakkında bilgi
         </div>
         <div className="wrap legal">
           <p><b>Bu site Sublue Türkiye Dağıtıcısı Erke Marine&apos;nin İzmir bayisi Batı Teknoloji Elektronik Ticaret Limited Şirketi tarafından işletilmektedir.</b></p>
-          <p>SUBLUE ve ilgili ürün adları SUBLUE&apos;nun markalarıdır. Online satışlar sualtiscooter.com üzerinden gerçekleştirilir. © 2026 sublueizmir.com</p>
+          <p>SUBLUE ve ilgili ürün adları SUBLUE&apos;nun markalarıdır. Online satışlar sualtiscooter.com üzerinden gerçekleştirilir. © 2027 sublueizmir.com</p>
         </div>
         <button type="button" className="totop" aria-label="Yukarı çık">↑</button>
         <div className="ck" role="dialog" aria-live="polite" aria-label="Çerez tercihleri" hidden>

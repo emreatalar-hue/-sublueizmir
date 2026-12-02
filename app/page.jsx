@@ -80,7 +80,7 @@ export default function Home() {
           <span className="btn btn-ig">Instagram&apos;da Takip Et</span>
         </a>
       </section>
-      <section className="wrap sec"><h2>Aksesuarlar</h2><p className="lead">Bataryalar, şarj cihazları, sırt çantaları ve çekim aksesuarları.</p><a className="btn" href="/aksesuarlar">Tüm Aksesuarlar</a></section>
+      <section className="wrap sec acc-cta"><h2>Aksesuarlar</h2><p className="lead">Bataryalar, şarj cihazları, sırt çantaları ve çekim aksesuarları.</p><a className="btn" href="/aksesuarlar">Tüm Aksesuarlar</a></section>
       <InlineScript code={`window.FINDER=${js(FD)};window.WA=${js(WA)};`} />
       <JsonLd data={ORG} />
     </Shell>
