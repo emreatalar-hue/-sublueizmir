@@ -1,0 +1,93 @@
+# sublueizmir.com — Next.js
+
+SUBLUE ürün sitesi. **Next.js 15 (App Router) + React 19**, JavaScript. Veritabanı yok.
+
+- **Sayfalar** React sunucu bileşenleridir (`app/`, `components/`). Her sayfa derlemede statik üretilir, ardından **ISR** ile en geç 10 dakikada bir canlı fiyat/stok ile yenilenir. Ziyaretçi her zaman hazır HTML alır: hızlıdır ve arama motorları için idealdir.
+- **Canlı fiyat/stok**: sualtiscooter.com XML beslemeleri sunucuda 30 dakikada bir okunur (`instrumentation.js`, cron gerekmez). Fiyat doğrudan sayfanın HTML'ine yazılır, tarayıcıda ayrıca `/api/fiyat` ile tazelenir.
+- **"Stoğa girince haber ver"** formu: `/api/talep` → `data/talepler.csv` + SMTP e-posta.
+- **Etkileşimler** (renk seçimi, menü, arama, model bulucu, galeri, çerez onayı, Analytics): `public/assets/app.js`, sayfa yüklendikten sonra çalışır. React bileşenleri bu dosyanın beklediği sınıf adlarını üretir.
+- Eski statik sitenin `.html` adresleri (`/urunler/vapor.html`) yeni temiz adreslere (`/urunler/vapor`) **301** ile yönlenir; arama motoru sıralaması korunur.
+
+## Hızlı başlangıç
+
+```bash
+npm install               # ilk kez: package-lock.json oluşur, depoya ekleyin
+cp .env.ornek .env        # ayarları doldurun (en azından SUBLUE_KEY)
+npm run dev               # geliştirme: http://localhost:3000
+npm run build && npm start   # yayın modu
+```
+
+## Klasör yapısı
+
+| Yol | İçerik |
+|---|---|
+| `app/layout.jsx` | Kök düzen: `<html>`, çerez onayı varsayılanları, `app.js` |
+| `app/page.jsx` | Ana sayfa |
+| `app/urunler/[slug]/page.jsx` | 12 ürün sayfası (galeri, renk/paket, fiyat, 3 SSS, sekmeler, video, Instagram, JSON-LD) |
+| `app/rehber/page.jsx`, `app/rehber/[slug]/page.jsx` | Rehber merkezi ve 22 yazı |
+| `app/aksesuarlar`, `karsilastirma`, `sss`, `iletisim`, `gizlilik`, `cerez-politikasi` | Diğer sayfalar |
+| `app/not-found.jsx` | 404 |
+| `app/sitemap.js`, `robots.js`, `manifest.js` | `/sitemap.xml`, `/robots.txt`, `/manifest.webmanifest` |
+| `app/api/fiyat/route.js` | Canlı fiyat/stok API'si |
+| `app/api/talep/route.js` | Stok bildirimi formu |
+| `app/saglik/route.js` | `/saglik` sağlık kontrolü |
+| `middleware.js` | `.html` → temiz adres (301), `.php` uyumluluğu |
+| `instrumentation.js` | Sunucu açılınca fiyat zamanlayıcısını başlatır |
+| `components/parcalar.jsx` | Ortak bileşenler: `Shell` (üst bar, menü, alt bilgi), `BuyBlock`, `Card`, `Player`, `NotifyForm` … |
+| `components/ikonlar.jsx` | SVG ikonlar, metne göre ikon seçimi |
+| `lib/site.js` | İçerik katmanı: `content/` dosyalarını okur, canlı fiyatla birleştirir |
+| `lib/sunucu.js` | Sunucu servisleri (fiyat, talep, e-posta) ve fiyat zamanlayıcısı |
+| `lib/fiyat.js`, `lib/talep.js`, `lib/mail.js` | Fiyat servisi, form işleyici, bağımlılıksız SMTP istemcisi |
+| `lib/meta.js` | Başlık, açıklama, kanonik adres, Open Graph |
+| `content/` | **Tüm içerik** (kod değiştirmeden düzenlenir): `site.json`, `urunler.json`, `aksesuarlar.json`, `karsilastirma.json`, `sss.json`, `seo.json`, `rehber/*.html`, `yasal/*.html` |
+| `public/assets/` | `app.js`, simgeler, paylaşım görseli |
+| `app/globals.css` | Tüm stiller |
+| `deploy/` | PM2, systemd, Caddy, nginx örnekleri |
+| `tests/` | Otomatik testler (aşağıda) |
+
+## Komutlar
+
+```bash
+npm run dev            # geliştirme sunucusu
+npm run build          # yayın derlemesi (.next/)
+npm start              # yayın sunucusu (PORT, varsayılan 3000)
+npm test               # birim + API testleri (fiyat servisi, form, SMTP, 43 sayfada link/anchor/SEO kontrolü)
+npm run test:render    # tüm sayfaları .onizleme/site klasörüne üretir (Next.js olmadan, gerçek React ile)
+npm run test:browser   # 43 sayfa × 6 genişlik, 7 cihaz profili, etkileşimler (npx playwright install)
+```
+
+Testler Next.js sunucusuna ihtiyaç duymaz: `tests/onizleme.mjs`, sayfaları ve route handler'ları Next.js'in sözleşmesiyle (metadata, `params`, `Request`/`Response`, middleware) gerçek React 19 üzerinde çalıştırır. Bu sayede testler saniyeler içinde biter ve her ortamda çalışır.
+
+## API
+
+| Uç nokta | Açıklama |
+|---|---|
+| `GET /api/fiyat` | `{updated, fresh, items: {pmu4: {price, list, stock, qty, url}, …}}`, 5 dk tarayıcı önbelleği |
+| `GET /api/fiyat?durum=KEY` | Okunabilir sağlık raporu |
+| `GET /api/fiyat?yenile=KEY[&onayla=1]` | Önbelleği hemen yenile ve tüm sayfaları tazele (`onayla=1`: %50 üstü fiyat değişimini kabul et) |
+| `POST /api/talep` | Form: `ad`, `tel`, `urun`, `renk`, `kvkk`, `website` (bot tuzağı) → `{ok, error}` |
+| `GET /saglik` | `{ok: true}` |
+
+`/api/fiyat.php` ve `/api/talep.php` geriye dönük uyumluluk için çalışır.
+
+## Fiyat ve stok nasıl güncelleniyor?
+
+1. `google_local_inventory` beslemesi: stok, satış fiyatı, liste fiyatı, adet.
+2. `google_merchant2` beslemesi: ürün linki, başlık, eksik kalanlar; tanınmayan **yeni SUBLUE ürünleri** tespit edilir.
+3. Hâlâ eksik kalan ürün varsa ürün sayfası okunur.
+4. Hiçbiri çalışmazsa son başarılı önbellek; o da yoksa `content/urunler.json` içindeki yedek fiyatlar.
+
+Fiyat 500–2.000.000 TL dışındaysa veya önceki fiyattan %50'den fazla saparsa yayınlanmaz. Bu durumda, kaynaklar 6 saati aşkın süredir okunamıyorsa, yeni bir ürün çıktıysa ya da bir ürün kaybolduysa `MAIL_TO` adresine e-posta gider (konu başına günde en fazla 1).
+
+Stok açıldığında (ör. sualtiscooter.com'da bir rengi stoğa aldığınızda) sayfalar **en geç 40 dakikada** güncellenir (30 dk besleme + 10 dk ISR). Beklemek istemezseniz: `https://sublueizmir.com/api/fiyat?yenile=SUBLUE_KEY`.
+
+## Yeni renk / ürün ekleme
+
+`content/urunler.json` içinde ilgili ürünün `variants` listesine ekleyin ve yeniden yayınlayın:
+
+```json
+{ "name": "Beyaz", "url": "https://www.sualtiscooter.com/...-pmu106", "pmu": "pmu106",
+  "price": 194523.0, "listPrice": null, "inStock": false, "swatch": "#f4f4f2" }
+```
+
+Kurulum ve yayın adımları: **KURULUM.md**

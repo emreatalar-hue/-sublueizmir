@@ -1,0 +1,325 @@
+// Ortak sayfa parçaları: üst bar, menü, alt bilgi, ürün kartı, satın alma kutusu, video oynatıcı, Instagram…
+// Hepsi sunucu bileşenidir; etkileşimler public/assets/app.js tarafından eklenir (aynı sınıf adları).
+import { Fragment } from 'react';
+import { tl, pyRound, quote } from '@/lib/util';
+import { CATEGORIES, CONTACT, SERVIS, INSTAGRAM, IG_HANDLE, SS, SITE, GUIDES, GCATN, OOS_TXT, DISTRICTS, short, wa, img } from '@/lib/site';
+import { Logo, IgIcon, Truck, Pin, Shield, Chat, Ic } from './ikonlar';
+
+/** <script> içine güvenle gömülecek JSON */
+export const js = (o) => JSON.stringify(o).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
+export const JsonLd = ({ data }) => <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: js(data) }} />;
+export const InlineScript = ({ code }) => <script dangerouslySetInnerHTML={{ __html: code }} />;
+const ext = { target: '_blank', rel: 'noopener' };
+
+/** E-posta adresi, botlardan gizlenmiş (app.js tıklanınca mailto açar) */
+export function Email({ cls = '' }) {
+  const [u, d] = CONTACT.eposta.split('@');
+  const rev = (s) => [...s].reverse().join('');
+  return (
+    <a className={`em ${cls}`} href="#" data-u={rev(u)} data-d={rev(d)} rel="nofollow">
+      {u}<span className="at">@</span>
+      <span className="hidden-d" dangerouslySetInnerHTML={{ __html: [...d].map((c) => `&#${c.codePointAt(0)};`).join('') }} />
+    </a>
+  );
+}
+export function emailHtml() {
+  const [u, d] = CONTACT.eposta.split('@');
+  const rev = (s) => [...s].reverse().join('');
+  return `<a class="em " href="#" data-u="${rev(u)}" data-d="${rev(d)}" rel="nofollow">${u}<span class="at">&#64;</span><span class="hidden-d">${[...d].map((c) => `&#${c.codePointAt(0)};`).join('')}</span></a>`;
+}
+
+/** Arama kutusunun veri listesi */
+function searchData(cat) {
+  return [
+    ...cat.PRODUCTS.map((p) => ({ n: p.name, c: CATEGORIES.find((c) => c.key === p.cat).name, t: p.summary || p.tagline, u: `urunler/${p.slug}`, s: cat.isIn(p) })),
+    { n: 'Aksesuarlar', c: 'Sayfa', t: 'Batarya, şarj cihazı, sırt çantası, kamera aksesuarları', u: 'aksesuarlar', s: true },
+    { n: 'Model Karşılaştırma', c: 'Sayfa', t: 'Hız, süre, derinlik karşılaştırması', u: 'karsilastirma', s: true },
+    { n: 'Sıkça Sorulan Sorular', c: 'Sayfa', t: 'Teslimat, şarj, uçuş, servis', u: 'sss', s: true },
+    { n: 'İletişim', c: 'Sayfa', t: 'Adres, telefon, harita', u: 'iletisim', s: true },
+    { n: 'Rehber & Bilgi', c: 'Sayfa', t: 'Kullanım, güvenlik, bakım, seyahat rehberleri', u: 'rehber', s: true },
+    ...GUIDES.map((g) => ({ n: g.title, c: 'Rehber', t: [...g.desc].slice(0, 90).join(''), u: `rehber/${g.slug}`, s: true })),
+  ];
+}
+
+/** Sayfa iskeleti: üst bar + menü + <main> + alt bilgi + WhatsApp düğmesi */
+export function Shell({ cat, waMsg = 'Merhaba, SUBLUE ürünleri hakkında bilgi almak istiyorum.', children }) {
+  const waLink = wa(waMsg);
+  return (
+    <>
+      <div className="topbar"><div className="wrap">
+        <span><b className="open-now" data-open="" hidden />WhatsApp: <a href={waLink} {...ext} data-ev="whatsapp_click">{CONTACT.gsm}</a> · {CONTACT.saat}</span>
+        <a className="tb-ig" href={INSTAGRAM} {...ext}><IgIcon />@{IG_HANDLE}</a>
+      </div></div>
+      <header className="hdr">
+        <div className="wrap hdr-in">
+          <a className="logo" href="/" aria-label="SUBLUE İzmir ana sayfa"><Logo /><span>İzmir</span></a>
+          <div className="hdr-act">
+            <button type="button" className="srch-btn" aria-label="Ürün ara">🔍</button>
+            <button className="burger" type="button" aria-label="Menü" aria-expanded="false">☰</button>
+          </div>
+          <nav className="nav">
+            <div className="dd">
+              <button type="button" className="dd-btn" aria-expanded="false">Ürünler <span className="car">▾</span></button>
+              <div className="mega">
+                {CATEGORIES.map((c) => (
+                  <div className="mcol" key={c.key}>
+                    <a className="mcat" href={`/#${c.key}`}>{c.name}</a>
+                    {cat.PRODUCTS.filter((p) => p.cat === c.key).map((p) => <a key={p.slug} href={`/urunler/${p.slug}`}>{short(p).replace('SUBLUE ', '')}</a>)}
+                  </div>
+                ))}
+              </div>
+            </div>
+            <a href="/aksesuarlar">Aksesuarlar</a><a href="/karsilastirma">Karşılaştır</a><a href="/rehber">Rehber</a><a href="/sss">SSS</a>
+            <a href={SERVIS} {...ext}>Servis</a><a href="/iletisim">İletişim</a>
+          </nav>
+        </div>
+      </header>
+      <main>{children}</main>
+      <footer className="ftr">
+        <div className="wrap ftr-in">
+          <div>
+            <div className="logo"><Logo /><span>İzmir</span></div>
+            <p>Su altı scooter&apos;ları, havuz robotları ve su altı görüntüleme ekipmanları.</p>
+            <p className="fc">{CONTACT.adres}<br />Tel: <a href={`tel:${CONTACT.tel_href}`}>{CONTACT.tel}</a><br />WhatsApp: <a href={waLink} {...ext}>{CONTACT.gsm}</a><br /><Email /><br />{CONTACT.saat}</p>
+          </div>
+          <div><h4>Ürünler</h4>{cat.PRODUCTS.map((p) => <a key={p.slug} href={`/urunler/${p.slug}`}>{short(p)}</a>)}</div>
+          <div>
+            <h4>Kurumsal</h4>
+            <a href={INSTAGRAM} {...ext}>Instagram · @{IG_HANDLE}</a><a href="/aksesuarlar">Aksesuarlar</a><a href="/karsilastirma">Model Karşılaştırma</a>
+            <a href="/rehber">Rehber &amp; Bilgi</a><a href="/sss">Sıkça Sorulan Sorular</a><a href="/iletisim">İletişim</a><a href={SERVIS} {...ext}>Servis</a>
+            <a href="/gizlilik">Gizlilik</a><a href="/cerez-politikasi">Çerez Politikası</a><button type="button" className="ck-open flink">Çerez Ayarları</button>
+            <a href={SS} {...ext}>Online Mağaza</a><a href={`${SS}/ariza-iade-takibi`} {...ext}>Arıza / İade Formu</a>
+          </div>
+        </div>
+        <div className="wrap legal">
+          <p><b>Bu site Sublue Türkiye Dağıtıcısı Erke Marine&apos;nin İzmir bayisi Batı Teknoloji Elektronik Ticaret Limited Şirketi tarafından işletilmektedir.</b></p>
+          <p>SUBLUE ve ilgili ürün adları SUBLUE&apos;nun markalarıdır. Online satışlar sualtiscooter.com üzerinden gerçekleştirilir. © 2026 sublueizmir.com</p>
+        </div>
+        <button type="button" className="totop" aria-label="Yukarı çık">↑</button>
+        <div className="ck" role="dialog" aria-live="polite" aria-label="Çerez tercihleri" hidden>
+          <div className="ck-in">
+            <div><b>Çerezler</b><p>Sitemiz temel işlevler için zorunlu çerezleri; Instagram, Google Haritalar ve YouTube gibi harici içerikler ile anonim ziyaret istatistikleri (Google Analytics) için ise yalnızca onay verirseniz üçüncü taraf çerezlerini kullanır. Ayrıntılar: <a className="ck-l" href="/cerez-politikasi">Çerez Politikası</a></p></div>
+            <div className="ck-b"><button type="button" className="btn ck-all">Tümünü Kabul Et</button><button type="button" className="btn btn-ghost2 ck-nec">Yalnızca Zorunlu</button></div>
+          </div>
+        </div>
+        <div className="srch" hidden>
+          <div className="srch-box">
+            <input type="text" inputMode="search" placeholder="Ürün ara: VAPOR, havuz robotu, kamera…" aria-label="Ürün ara" />
+            <button type="button" className="srch-x" aria-label="Kapat">×</button>
+            <div className="srch-res" />
+          </div>
+        </div>
+        <InlineScript code={`window.SITE_PRE="/";window.SEARCH=${js(searchData(cat))};`} />
+      </footer>
+      <a className="wa-float" href={waLink} {...ext} aria-label="WhatsApp ile yazın"><Chat /><span>WhatsApp</span></a>
+    </>
+  );
+}
+
+export function Trust() {
+  return (
+    <ul className="trust">
+      <li><Truck /><span>Türkiye&apos;nin her yerine aynı gün kargo</span></li>
+      <li><Pin /><span>{DISTRICTS}</span></li>
+      <li><Shield /><span>2 yıl resmi dağıtıcı garantili</span></li>
+    </ul>
+  );
+}
+
+export function NotifyForm({ p, color = '' }) {
+  return (
+    <form className="notify" action="/api/talep" method="post" noValidate>
+      <div className="nf-h"><Ic n="bell" size={18} /><b>Stoğa girince haber ver</b></div>
+      <p className="nf-p">Telefon numaranızı bırakın; ürün stoğa girdiğinde ya da ön sipariş açıldığında sizi ilk biz arayalım.</p>
+      <div className="nf-row">
+        <input name="ad" autoComplete="name" placeholder="Adınız Soyadınız" required maxLength={80} />
+        <input name="tel" type="tel" inputMode="tel" autoComplete="tel" placeholder="05xx xxx xx xx" required maxLength={20} />
+      </div>
+      <input type="hidden" name="urun" value={p.name} /><input type="hidden" name="renk" value={color} />
+      <input className="hp" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+      <label className="nf-k"><input type="checkbox" name="kvkk" value="1" required /> <span><a href="/gizlilik#form">Aydınlatma metnini</a> okudum; stok bildirimi için benimle telefon/WhatsApp üzerinden iletişime geçilmesini kabul ediyorum.</span></label>
+      <button className="btn" type="submit">Haber Ver</button><p className="nf-msg" role="status" aria-live="polite" />
+    </form>
+  );
+}
+
+/** Renk/paket seçimi + fiyat + stok + satın al / WhatsApp */
+export function BuyBlock({ p, cat }) {
+  const vs = cat.VARIANTS[p.slug];
+  if (vs) {
+    const cur = vs.find((v) => v.s) || vs[0];
+    const ins = cur.s;
+    const qwa = ins ? `Merhaba, ${p.name} (${cur.n}) hakkında bilgi almak istiyorum.` : `Merhaba, ${p.name} (${cur.n}) için talepte bulunmak istiyorum.`;
+    return (
+      <div className="vbox" data-prod={p.name}>
+        <div className="vlab">Renk / paket: <b className="vname">{cur.n}</b></div>
+        <div className="vchips" role="group" aria-label="Renk seçimi">
+          {vs.map((v) => (
+            <button key={v.pmu} type="button" className={`vc${v === cur ? ' on' : ''}${v.s ? '' : ' vx'}`} data-n={v.n} data-u={v.u} data-pmu={v.pmu}
+              data-s={v.s ? 1 : 0} data-p={v.p ? tl(v.p) : ''} data-lp={v.lp ? tl(v.lp) : ''} data-q="" aria-pressed={v === cur ? 'true' : 'false'}
+              title={v.n + (v.s ? '' : ' — stokta yok')}>
+              <i style={{ background: v.c }} /><span>{v.n}</span>
+            </button>
+          ))}
+        </div>
+        <div className="vprice">
+          <div className="pvr">
+            <span className="pv" data-pmu={cur.pmu}>{tl(cur.p)}</span>
+            <s className="plp" hidden={!cur.lp}>{cur.lp ? tl(cur.lp) : ''}</s>
+            <span className="pdisc" hidden={!cur.lp}>{cur.lp ? '%' + pyRound((1 - cur.p / cur.lp) * 100) : ''} indirim</span>
+          </div>
+          <small>sualtiscooter.com fiyatı · <span className="pdate">{cat.priceDate}</span> · KDV dahil</small>
+        </div>
+        <div className={`stock ${ins ? 'in' : 'out'} vstock`}>● {ins ? 'Stokta' : 'Bu renk şu an stokta yok'}</div><div className="vqty" hidden />
+        <p className="oos voos" hidden={ins}>{OOS_TXT}</p>
+        <Trust />
+        <div className="btns">
+          <a className="btn vbuy" href={cur.u} {...ext} data-ev="buy_click">{ins ? 'Satın Al' : "sualtiscooter.com'da Gör"}</a>
+          <a className="btn btn-wa vwa" href={wa(qwa)} {...ext} data-ev="whatsapp_click">{ins ? "WhatsApp'tan Sor" : "WhatsApp'tan Talep Et"}</a>
+        </div>
+        <div className="vnotify" hidden={ins}><NotifyForm p={p} color={cur.n} /></div>
+        <p className="note">Her renk ve paket seçeneği, sualtiscooter.com&apos;daki kendi ürün sayfasına yönlenir. Fiyat ve stok bilgisi düzenli olarak güncellenir.</p>
+      </div>
+    );
+  }
+  const q2 = `Merhaba, ${p.name} için talepte bulunmak istiyorum. Stoğa girdiğinde haber verebilir misiniz?`;
+  return (
+    <>
+      <div className="oosb">
+        <div className="stock out">● Stokta yok</div><p className="oos">{OOS_TXT}</p>
+        <div className="btns"><a className="btn btn-wa" href={wa(q2)} {...ext} data-ev="whatsapp_click">WhatsApp&apos;tan Talep Et</a></div>
+      </div>
+      <Trust /><NotifyForm p={p} />
+    </>
+  );
+}
+
+/** YouTube oynatıcı + liste (çerez onayı olmadan YouTube yüklenmez; app.js yönetir) */
+export function Player({ vs }) {
+  const first = vs[0];
+  return (
+    <div className="pl">
+      <a className="pl-main" href={`https://www.youtube.com/watch?v=${first[0]}`} {...ext} data-yt={first[0]}>
+        <div className="vid-th"><img src={`https://i.ytimg.com/vi/${first[0]}/hqdefault.jpg`} alt="" /><span className="play">▶</span></div>
+        <div className="pl-cap"><b>{first[1]}</b><span>{first[2]} · {first[3]}</span></div>
+      </a>
+      <div className="pl-list" aria-label="Video listesi">
+        {vs.map(([vid, title, ch, dur], i) => (
+          <a key={vid} className={`pl-i${i === 0 ? ' on' : ''}`} href={`https://www.youtube.com/watch?v=${vid}`} {...ext} data-yt={vid}>
+            <span className="pl-th"><img loading="lazy" src={`https://i.ytimg.com/vi/${vid}/mqdefault.jpg`} alt="" /><em>{dur}</em></span>
+            <span className="pl-t"><b>{title}</b><small>{ch}</small></span>
+          </a>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export function Videos({ p }) {
+  const vs = p.videos || [];
+  if (!vs.length) return null;
+  const nm = short(p).replace('SUBLUE ', '');
+  return (
+    <>
+      <Player vs={vs} />
+      <p className="more-yt"><a href={`https://www.youtube.com/results?search_query=${quote('SUBLUE ' + nm)}`} {...ext}>YouTube&apos;da daha fazla {nm} videosu →</a></p>
+    </>
+  );
+}
+
+export function Insta({ p, general }) {
+  const posts = [...new Set([...(p.instagram || []), ...general])].slice(0, 4);
+  const tag = p.igTag || 'sublue';
+  return (
+    <>
+      <div className="igs">
+        {posts.map((u) => {
+          const kind = u.includes('/reel/') ? 'Reel' : 'Gönderi';
+          const who = (u.match(/instagram\.com\/([^/]+)\/(?:p|reel)\//) || [, IG_HANDLE])[1];
+          return (
+            <blockquote key={u} className="instagram-media" data-instgrm-permalink={u} data-instgrm-version="14">
+              <a href={u} {...ext} className="ig-fb"><IgIcon /><b>@{who}</b><span>Instagram {kind} · görüntülemek için dokunun</span></a>
+            </blockquote>
+          );
+        })}
+      </div>
+      <p className="more-yt"><a href={INSTAGRAM} {...ext}>@{IG_HANDLE} hesabını takip edin</a> · <a href={`https://www.instagram.com/explore/tags/${tag}/`} {...ext}>#{tag} paylaşımları →</a></p>
+    </>
+  );
+}
+
+export function Modes({ p }) {
+  const ms = p.modes;
+  if (!ms) return null;
+  const mx = Math.max(...ms.map((m) => m[1]));
+  return (
+    <div className="modes" data-max={mx.toFixed(3)}>
+      <h3><Ic n="speed" /> Hız modunu deneyin</h3>
+      <div className="m-btns">{ms.map(([l, v], i) => <button key={l} type="button" data-v={v.toFixed(3)} className={i === ms.length - 1 ? 'sel' : undefined}>{l}</button>)}</div>
+      <div className="gauge"><i /></div>
+      <div className="m-out"><div><b className="m-ms">—</b><span>m/s</span></div><div><b className="m-kmh">—</b><span>km/s</span></div><div><b className="m-min">—</b><span>1 dakikada (m)</span></div></div>
+      <p className="hint">Teorik değerlerdir; akıntı, yük ve kullanım şekline göre değişir.</p>
+    </div>
+  );
+}
+
+export function Share({ p }) {
+  const url = `${SITE}/urunler/${p.slug}`;
+  return (
+    <div className="share">
+      <span>Paylaş:</span>
+      <a href={`https://wa.me/?text=${quote(p.name + ' — ' + url)}`} {...ext}>WhatsApp</a>
+      <a href={`https://www.facebook.com/sharer/sharer.php?u=${quote(url)}`} {...ext}>Facebook</a>
+      <a href={`https://twitter.com/intent/tweet?url=${quote(url)}&text=${quote(p.name)}`} {...ext}>X</a>
+      <button type="button" className="ig-share" data-url={url} data-title={p.name}>Instagram</button>
+      <button type="button" className="copy" data-url={url}>Bağlantıyı kopyala</button>
+    </div>
+  );
+}
+
+export function StickyBar({ p, cat }) {
+  let b, sub;
+  if (cat.isIn(p)) {
+    const cur = cat.VARIANTS[p.slug].find((v) => v.s);
+    b = <a className="btn sbuy" href={cur.u} {...ext} data-ev="buy_click">Satın Al</a>;
+    sub = <><span className="spv">{tl(cur.p)}</span> · Stokta · aynı gün kargo</>;
+  } else {
+    b = <a className="btn btn-wa" href={wa('Merhaba, ' + p.name + ' için talepte bulunmak istiyorum.')} {...ext} data-ev="whatsapp_click">Talep Et</a>;
+    sub = 'Stokta yok · talep için yazın';
+  }
+  return <div className="sticky-buy"><div><b>{short(p)}</b><span>{sub}</span></div>{b}</div>;
+}
+
+export function PriceFrom({ p, cat }) {
+  const vs = cat.VARIANTS[p.slug];
+  if (!vs) return null;
+  let ps = vs.filter((v) => v.s).map((v) => v.p);
+  if (!ps.length) ps = vs.map((v) => v.p);
+  const lab = vs.some((v) => v.s) ? '' : 'Son fiyat: ';
+  return <p className="cprice">{lab}{tl(Math.min(...ps))}{new Set(ps).size > 1 ? "'den başlayan" : ''}</p>;
+}
+
+export function Card({ p, cat }) {
+  const ins = cat.isIn(p);
+  return (
+    <a className="card" href={`/urunler/${p.slug}`}>
+      <div className="card-img"><img loading="lazy" src={img(p.card)} alt={p.name} /></div>
+      <div className="card-body">
+        <span className={`pill${ins ? ' on' : ''}`}>{ins ? 'Stokta · Aynı gün teslim' : 'Stokta yok'}</span>
+        <h3>{short(p)}</h3><PriceFrom p={p} cat={cat} /><p className="tagl">{p.tagline}</p><p>{p.summary || ''}</p><span className="more">İncele →</span>
+      </div>
+    </a>
+  );
+}
+
+export function GuideCard({ g }) {
+  return (
+    <a className="gcard" href={`/rehber/${g.slug}`} data-gc={g.cat}>
+      <div className="gc-img"><img loading="lazy" src={g.img} alt="" /></div>
+      <div className="gc-b"><span className="gc-c">{GCATN[g.cat]} · {g.mins} dk okuma</span><h3>{g.title}</h3><p>{g.desc}</p><span className="more">Oku →</span></div>
+    </a>
+  );
+}
+
+export const RecentlyViewed = () => <section className="wrap sec rv-wrap" hidden><h2>Son baktığınız ürünler</h2><div className="rv" /></section>;
+export { Fragment, ext };

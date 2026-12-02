@@ -1,0 +1,57 @@
+# main dalına her gönderimde: bağımlılıkları kur → testler → next build → testler geçerse sunucuya SSH ile yükle ve yeniden başlat.
+# Gerekli GitHub "Secrets" (Settings > Secrets and variables > Actions):
+#   SSH_HOST          sunucu adresi (ör. 203.0.113.10)
+#   SSH_USER          yalnızca uygulama klasörüne yetkili dağıtım kullanıcısı (ör. sublue)
+#   SSH_KEY           bu iş akışı için üretilmiş özel SSH anahtarı (sunucuda authorized_keys'e eklenen)
+#   SSH_KNOWN_HOSTS   ssh-keyscan çıktısı (sunucu kimliğini sabitler; ortadaki-adam saldırısını önler)
+#   APP_DIR           sunucudaki klasör (ör. /srv/sublueizmir)
+# İsteğe bağlı "Variables": GA_ID (Google Analytics ölçüm kimliği)
+# Sunucudaki .env ve data/ klasörüne dokunulmaz. Derleme GitHub'da yapılır; sunucuda npm çalışmaz.
+name: Yayınla
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+concurrency: { group: yayin, cancel-in-progress: false }
+permissions: { contents: read }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: if [ -f package-lock.json ]; then npm ci; else npm install --no-audit --no-fund; fi
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - run: npm test
+      - run: npm run test:browser
+      - run: npm run build
+  deploy:
+    needs: test
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: if [ -f package-lock.json ]; then npm ci; else npm install --no-audit --no-fund; fi
+      - run: npm run build
+        env: { GA_ID: "${{ vars.GA_ID }}", NO_PRICE_TIMER: "1" }
+      - run: npm prune --omit=dev
+      - name: SSH ayarı
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "${{ secrets.SSH_KEY }}" > ~/.ssh/id_ed25519 && chmod 600 ~/.ssh/id_ed25519
+          printf '%s\n' "${{ secrets.SSH_KNOWN_HOSTS }}" > ~/.ssh/known_hosts
+      - name: Dosyaları yükle
+        run: |
+          rsync -az --delete --exclude='/.next/cache/***' \
+            --include='/package.json' --include='/next.config.mjs' --include='/.env.ornek' --include='/README.md' --include='/KURULUM.md' \
+            --include='/.next/***' --include='/node_modules/***' --include='/public/***' --include='/content/***' --include='/deploy/***' \
+            --exclude='*' \
+            ./ "${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}:${{ secrets.APP_DIR }}/"
+      - name: Yeniden başlat ve doğrula
+        run: |
+          ssh "${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}" "cd '${{ secrets.APP_DIR }}' && mkdir -p data .next/cache && (pm2 reload sublueizmir || pm2 start deploy/ecosystem.config.cjs) && sleep 4 && curl -fsS http://127.0.0.1:3000/saglik && curl -fsS -o /dev/null http://127.0.0.1:3000/urunler/vapor"

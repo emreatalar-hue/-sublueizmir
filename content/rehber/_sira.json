@@ -1,0 +1,61 @@
+{
+ "_aciklama": "Rehber yazılarının sırası. Yeni yazı: content/rehber/<slug>.html oluşturup slug'ı buraya ekleyin.",
+ "order": [
+  "sublue-kimdir",
+  "su-alti-scooter-nedir",
+  "model-secim-rehberi",
+  "guvenli-kullanim",
+  "cocuklar-ve-aile",
+  "batarya-ve-bakim",
+  "ucakla-seyahat",
+  "su-alti-cekim",
+  "izmir-ve-ege-kullanim",
+  "dalis-teknikleri",
+  "havuz-robotu-rehberi",
+  "garanti-ve-servis",
+  "ilk-gun-adim-adim",
+  "yuzerlik-ve-trim",
+  "teknede-scooter",
+  "fiyat-ve-butce-rehberi",
+  "ege-su-alti-canlilari",
+  "snorkel-ekipmani",
+  "serbest-dalis-ve-scooter",
+  "havuz-bakimi-101",
+  "efsaneler-ve-gercekler",
+  "scooter-sozlugu"
+ ],
+ "categories": [
+  {
+   "key": "marka",
+   "name": "Marka & Güven"
+  },
+  {
+   "key": "baslangic",
+   "name": "Başlangıç"
+  },
+  {
+   "key": "guvenlik",
+   "name": "Güvenlik"
+  },
+  {
+   "key": "teknik",
+   "name": "Bakım & Teknik"
+  },
+  {
+   "key": "deneyim",
+   "name": "Deneyim & Çekim"
+  },
+  {
+   "key": "havuz",
+   "name": "Havuz"
+  },
+  {
+   "key": "satin",
+   "name": "Satın Alma"
+  },
+  {
+   "key": "doga",
+   "name": "Deniz & Doğa"
+  }
+ ]
+}

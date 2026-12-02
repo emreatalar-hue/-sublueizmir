@@ -1,0 +1,2365 @@
+{
+ "_aciklama": "Ürünler. 'variants' sualtiscooter.com renk/paket sayfalarıdır; fiyat ve stok yayında api/fiyat ile otomatik güncellenir, buradaki değerler yedektir.",
+ "priceDate": "29.11.2026",
+ "categories": [
+  {
+   "key": "amiral",
+   "name": "Amiral Gemisi",
+   "desc": "Yat ve tekne maceraları için pump-jet güç"
+  },
+  {
+   "key": "performans",
+   "name": "Performans",
+   "desc": "Su altı keşfi ve çekim için tasarlandı"
+  },
+  {
+   "key": "aile",
+   "name": "Aile",
+   "desc": "Tüm aile için eğlenceli su altı scooter'ları"
+  },
+  {
+   "key": "cocuk",
+   "name": "Çocukların Favorisi",
+   "desc": "Havuzda ve sakin suda güvenli eğlence"
+  },
+  {
+   "key": "goruntuleme",
+   "name": "Görüntüleme Ekipmanı",
+   "desc": "Telefonunuzu su altı kamerasına dönüştürün"
+  },
+  {
+   "key": "havuz",
+   "name": "Havuz Temizleyici",
+   "desc": "Kablosuz, akıllı havuz temizleme robotları"
+  }
+ ],
+ "products": [
+  {
+   "slug": "vapor-pro",
+   "name": "SUBLUE VAPOR Pro",
+   "cat": "amiral",
+   "tagline": "Yat Maceraları, Bir Üst Seviyede.",
+   "card": "https://sublue-statics.oss-us-west-1.aliyuncs.com/sublue/static/img-webp/product-data/bg-vaporpro.webp",
+   "imgs": [
+    "vaporpro.webp",
+    "https://sublue.fr/wp-content/uploads/2026/08/Capture-decran-2026-08-14-a-11.47.16-1536x1020.png",
+    "https://sublue.fr/wp-content/uploads/2026/08/Capture-decran-2026-08-14-a-11.47.54-1024x636.png",
+    "https://sublue.fr/wp-content/uploads/2026/08/Capture-decran-2026-08-14-a-11.48.18-1024x724.png",
+    "https://sublue.fr/wp-content/uploads/2026/08/Capture-decran-2026-08-14-a-11.52.24-1024x706.png",
+    "https://sublue.fr/wp-content/uploads/2026/08/Capture-decran-2026-08-14-a-11.53.22-1024x760.png",
+    "https://sublue.fr/wp-content/uploads/2026/08/sublue-vapor-pro-azure-silver-studio.jpg",
+    "vaporpro_004e538a-3a1f-47de-87b8-7cc0330a5f23.webp",
+    "14_7844adc3-34a9-410f-bd23-6d974d49150f.jpg",
+    "Sublue-Product-Photos-75_cf39e93c-4d4a-4963-a864-8b058c410a82.jpg",
+    "Sublue-Product-Photos-57.jpg"
+   ],
+   "intro": "SUBLUE'nun pump-jet teknolojili amiral gemisi. 12 km/s hız, 249 N itki ve tek elle taşınabilen 8,7 kg gövde ile yat ve tekne maceralarına profesyonel güç getirir.",
+   "highlights": [
+    [
+     "12 km/s",
+     "4 hız modu"
+    ],
+    [
+     "249 N",
+     "Maksimum itki"
+    ],
+    [
+     "60 dk",
+     "Çalışma süresi"
+    ],
+    [
+     "40 m",
+     "Dalış derinliği"
+    ]
+   ],
+   "features": [
+    [
+     "Basit Kontrol, Saf Hız",
+     "Dört hassas mod (12 / 10 / 8 / 6 km/s) ile sakin seyirden yüksek hızlı takibe kesintisiz geçiş yapın."
+    ],
+    [
+     "249 N İtki — Hızı Hissedin",
+     "Balina benzeri akıcı itiş gücüyle akıntıya karşı ilerleyin; hareketleriniz hassas, çekimleriniz sabit kalsın."
+    ],
+    [
+     "Tek El, Tam Özgürlük",
+     "8,7 kg ağırlığıyla tek elle kaldırılır, her yat dolabına sığar. Hafif taşınan profesyonel güç."
+    ],
+    [
+     "Daha Çok Keyif, Daha Az Bekleme",
+     "Tek şarjla 60 dakika güçlü itki. Daha fazlası için yedek bataryayı takın; 1,5 saatlik hızlı şarj sayesinde bir batarya dalışta kullanılırken diğeri şarj olur."
+    ],
+    [
+     "OLCD Ekran — Bir Bakışta Veri",
+     "Hız, derinlik ve batarya seviyesi yenilenen ekranda gerçek zamanlı görünür. Odağınızı bozmadan her şeyden haberdar olun."
+    ],
+    [
+     "SUBLUE Uygulaması — Tek Dokunuşla Temizlik",
+     "Yazılımı kablosuz güncelleyin, ayarları değiştirin, verileri inceleyin. Otomatik Temizleme tuzu ve kalıntıları kendiliğinden temizler."
+    ],
+    [
+     "Yüzer, Uyarır, Korur",
+     "Pozitif yüzerlik sayesinde bırakıldığında VAPOR Pro elinizin altında kalır. Derinlik alarmları önceden belirlenen sınır aşılmadan veya çok hızlı yükselirken uyarır. Koruyucu ızgara saç ve deniz canlılarının pervaneye girmesini engeller."
+    ]
+   ],
+   "colors": [
+    "Gök Gümüşü (Azure Silver)",
+    "Zümrüt Yeşili (Emerald Green)"
+   ],
+   "specs": [
+    [
+     "Net ağırlık",
+     "8,7 kg"
+    ],
+    [
+     "Boyutlar",
+     "544 × 379 × 288 mm"
+    ],
+    [
+     "Hız",
+     "12 / 10 / 8 / 6 km/s"
+    ],
+    [
+     "Maksimum itki",
+     "249 N"
+    ],
+    [
+     "Derinlik",
+     "40 m"
+    ],
+    [
+     "Batarya ömrü",
+     "Maks. 60 dk (normal kullanım)"
+    ],
+    [
+     "Batarya",
+     "384,8 Wh (13000 mAh / 29,6 V) ×2"
+    ],
+    [
+     "Şarj süresi",
+     "1,5 saat (hızlı şarj cihazıyla)"
+    ],
+    [
+     "Yüzerlik",
+     "Pozitif"
+    ],
+    [
+     "Otomatik temizleme",
+     "Var"
+    ],
+    [
+     "OTA güncelleme",
+     "Var"
+    ]
+   ],
+   "buy": [],
+   "hero": "https://sublue.fr/wp-content/uploads/2026/08/Capture-decran-2026-08-14-a-11.47.16-1536x1020.png",
+   "summary": "Pump-jet itkili amiral gemisi. 12 km/s hız, 249 N itki ve çift 384,8 Wh batarya ile yatlarda ve açık denizde profesyonel performans; 8,7 kg gövdesi tek elle taşınır.",
+   "modes": [
+    [
+     "6 km/s",
+     1.6666666666666665
+    ],
+    [
+     "8 km/s",
+     2.2222222222222223
+    ],
+    [
+     "10 km/s",
+     2.7777777777777777
+    ],
+    [
+     "12 km/s",
+     3.333333333333333
+    ]
+   ],
+   "videos": [
+    [
+     "b8rC2sNDECk",
+     "SUBLUE VAPOR Pro Official Video",
+     "underwater australasia",
+     "2:37"
+    ],
+    [
+     "NXZbdspInH0",
+     "Introducing SUBLUE Vapor Pro | The Ultimate Underwater Scooter for Yacht Life",
+     "SUBLUE",
+     "1:08"
+    ],
+    [
+     "Z_P6qSUhcR8",
+     "THE NEXT LEVEL OF SUBLUE | Vapor Pro",
+     "Sublue Korea",
+     "1:08"
+    ],
+    [
+     "FtLDjqbLlRQ",
+     "SUBLUE Vapor Pro: Mi opinión sincera tras probarla en el agua",
+     "Romeosailing",
+     "1:22"
+    ],
+    [
+     "z2GaFgDf-gs",
+     "The Ocean Calls | SUBLUE Vapor Pro — From Box to Open Sea",
+     "SUBLUE",
+     "2:34"
+    ]
+   ],
+   "instagram": [
+    "https://www.instagram.com/sublueturkey/reel/DgKeTHyNUiz/",
+    "https://www.instagram.com/sublueturkey/reel/DftcgDVN3eq/"
+   ],
+   "igTag": "subluevaporpro",
+   "faq": [
+    {
+     "q": "VAPOR Pro ile VAPOR arasındaki fark nedir?",
+     "a": "VAPOR Pro daha güçlüdür: 249 N itki (VAPOR'da 210 N) ve 6–12 km/s arası dört hız modu (VAPOR'da 6–10 km/s, üç mod). Uygulama üzerinden kablosuz yazılım güncellemesi (OTA) ve tuzu, kalıntıları temizleyen otomatik temizleme özelliği vardır. İkisi de 40 m derinliğe dayanıklıdır."
+    },
+    {
+     "q": "VAPOR Pro'yu uçakla götürebilir miyim?",
+     "a": "Hayır. 384,8 Wh bataryası, yolcu uçaklarında izin verilen 160 Wh sınırının üzerindedir. Tekne, yat, karavan ve otomobille seyahat için tasarlanmıştır."
+    },
+    {
+     "q": "Bir şarjla ne kadar kullanılır, şarj kaç saat sürer?",
+     "a": "Normal kullanımda 60 dakikaya kadar. Hızlı şarj cihazıyla batarya yaklaşık 1,5 saatte dolar; yedek bataryayla biri suda kullanılırken diğeri şarj edilebilir."
+    }
+   ]
+  },
+  {
+   "slug": "vapor",
+   "name": "SUBLUE VAPOR",
+   "cat": "amiral",
+   "tagline": "Yat Maceraları, Rafine.",
+   "card": "https://sublue-statics.oss-us-west-1.aliyuncs.com/sublue/static/img-webp/product-data/bg-vapor.webp",
+   "imgs": [
+    "vapor.webp",
+    "https://sublue.fr/wp-content/uploads/2026/08/DSC03586-1536x1024.jpg",
+    "https://sublue.fr/wp-content/uploads/2026/08/Sublue20Gift-3-1024x768.jpg",
+    "https://sublue.fr/wp-content/uploads/2026/08/Sublue20First20Pick-221-1024x768.jpg",
+    "https://sublue.fr/wp-content/uploads/2026/08/2024-08-06-18-30-26-4500-Canon-EOS-R6-N-1024x683.jpg",
+    "https://sublue.fr/wp-content/uploads/2023/09/adazdad-min-1024x679.jpg",
+    "https://sublue.fr/wp-content/uploads/2026/08/sublue-vapor-aventurine-red.png",
+    "vapor_c4ee958c-080b-4144-a2df-da8cf06d68a7.webp",
+    "Background_Removal_Edit_1.webp",
+    "Background_Removal_Edit_2.webp",
+    "1d63116d-c62d-4c66-bb64-dc7870c4d094.jpg",
+    "123_1c0072f2-1cb6-48cb-9234-1102f1a436ee.jpg"
+   ],
+   "intro": "Pump-jet itki sistemiyle su altında hareket özgürlüğünü yeniden tanımlayan VAPOR; 10 km/s hız, 210 N itki ve bir saatlik kesintisiz keşif sunar.",
+   "highlights": [
+    [
+     "10 km/s",
+     "En yüksek hız"
+    ],
+    [
+     "210 N",
+     "Ham itki"
+    ],
+    [
+     "60 dk",
+     "Çalışma süresi"
+    ],
+    [
+     "40 m",
+     "Dalış derinliği"
+    ]
+   ],
+   "features": [
+    [
+     "10 km/s En Yüksek Hız",
+     "VAPOR maksimum itkiyle su altı hareketliliğini yeniden tanımlar; görünmeyeni yakalamak için her zaman doğru konumda olursunuz."
+    ],
+    [
+     "210 N Ham İtki",
+     "Yüksek torklu fırçasız motor 210 N itkiyi anında verir. Derinliklere ileri düzey hassasiyet ve kontrolle hükmedin."
+    ],
+    [
+     "Üç Hız Modu: 6-8-10 km/s",
+     "Temponuzu ortama göre ayarlayın. 6 km/s'lik sakin keşiften 10 km/s'lik hızlı geçişe kesintisiz geçin."
+    ],
+    [
+     "Kompakt Mimari, Hafif Gövde",
+     "Hareketlilik için tasarlandı. Akıcı tasarım üstün güç/ağırlık oranı sunar; yat dolaplarında ve seyahat çantalarında kolayca taşınır ve saklanır."
+    ],
+    [
+     "Tam Bir Saat Saf Keşif",
+     "Yüksek kapasiteli enerji hücreleri bir saatlik su altı aktivitesine yetecek güç sağlar. Batarya göstergesine değil, manzaraya odaklanın."
+    ],
+    [
+     "Akıllı OLCD Ekran",
+     "Hız, derinlik, batarya, su sıcaklığı ve yönü net, kendinden aydınlatmalı ekranda izleyin."
+    ],
+    [
+     "Derinliklere Güvenle Hükmedin",
+     "Profesyonel güvenlik ipi ve pozitif yüzerlik ile kontrol her zaman sizde. 40 m maksimum dalış derinliği, kritik uyarılar ve derinlik değişimi kontrolü."
+    ],
+    [
+     "Akıllı Teknoloji, Zahmetsiz Bakım",
+     "SUBLUE uygulaması dijital komuta merkeziniz: kablosuz OTA yazılım güncellemeleri ve tek dokunuşla otomatik kendi kendini temizleme."
+    ]
+   ],
+   "colors": [
+    "Aventurin Kırmızı",
+    "Dravit Gri",
+    "Şimşek Sarı",
+    "Aqua Mavi"
+   ],
+   "specs": [
+    [
+     "Boyutlar",
+     "544 × 379 × 288 mm"
+    ],
+    [
+     "Ağırlık (bataryayla)",
+     "8,6 kg"
+    ],
+    [
+     "Maksimum itki",
+     "210 N"
+    ],
+    [
+     "Maksimum derinlik",
+     "40 m"
+    ],
+    [
+     "Maksimum çalışma süresi",
+     "60 dk"
+    ],
+    [
+     "Maksimum hız",
+     "10 km/s"
+    ],
+    [
+     "Batarya kapasitesi",
+     "384,8 Wh"
+    ],
+    [
+     "Şarj süresi",
+     "Hızlı şarj: %0-85 1 saat (opsiyonel), %100 1,5 saat · Standart: 3 saat"
+    ],
+    [
+     "Hız seçenekleri",
+     "3"
+    ]
+   ],
+   "buy": [
+    [
+     "Kırmızı / Siyah",
+     "https://www.sualtiscooter.com/sublue-vapor-su-alti-deniz-scooter-pmu4"
+    ],
+    [
+     "Sarı",
+     "https://www.sualtiscooter.com/sublue-vapor-su-alti-deniz-scooter-sari-pmu103"
+    ],
+    [
+     "Mavi",
+     "https://www.sualtiscooter.com/sublue-vapor-su-alti-deniz-scooter-mavi-pmu104"
+    ]
+   ],
+   "hero": "https://sublue.fr/wp-content/uploads/2026/08/DSC03586-1536x1024.jpg",
+   "summary": "Fırçasız motorlu pump-jet sistemiyle 10 km/s hız ve 210 N itki. Üç hız modu, OLCD ekran, 60 dakika çalışma ve 40 m derinlik; tekne sahiplerinin favorisi.",
+   "modes": [
+    [
+     "6 km/s",
+     1.6666666666666665
+    ],
+    [
+     "8 km/s",
+     2.2222222222222223
+    ],
+    [
+     "10 km/s",
+     2.7777777777777777
+    ]
+   ],
+   "videos": [
+    [
+     "zrgMXTqIIhA",
+     "SUBLUE VAPOR İlk Kez Türkiye’de! | Tüm Özellikler + Sualtı Denemesi",
+     "Sailing Mia",
+     "4:18"
+    ],
+    [
+     "ok1ZCxxRdTk",
+     "SUBLUE Vapor Vs SEABOB F5",
+     "Beyond the trip",
+     "1:02"
+    ],
+    [
+     "WDGiU6Q6HRU",
+     "Sublue Vapor, en hafif en hızlı sea scooter",
+     "Erke Marine",
+     "2:00"
+    ],
+    [
+     "HFU4RmfpHc8",
+     "The Most Powerful Underwater Scooter - Sublue Vapor Review",
+     "Christian Wedoy",
+     "11:01"
+    ],
+    [
+     "kaBJlJHVc3s",
+     "SUBLUE Vapor - The Fastest Way to Explore the Deep!",
+     "SUBLUE",
+     "0:15"
+    ],
+    [
+     "MKvje-6VIWc",
+     "SUBLUE VAPOR PUMP-JET UNDERWATER SCOOTER",
+     "SUBLUE",
+     "1:41"
+    ],
+    [
+     "WgQSrsPd_TE",
+     "Tested: 10 km/h Underwater | SUBLUE Vapor Speed Review & Ocean Test",
+     "SUBLUE",
+     "3:21"
+    ],
+    [
+     "nB4PikfDbc4",
+     "VAPOR - Nouveauté Sublue 2024",
+     "Sublue France",
+     "1:29"
+    ],
+    [
+     "AhAl9-LUf4Y",
+     "SUBLUE VAPOR SCOOTER - UNDERWATER REVIEW",
+     "AbyssTek",
+     "5:28"
+    ]
+   ],
+   "instagram": [
+    "https://www.instagram.com/sublueturkey/reel/DftcgDVN3eq/",
+    "https://www.instagram.com/sublueturkey/reel/DUXF1TRjD7U/",
+    "https://www.instagram.com/sublueturkey/reel/DgKeTHyNUiz/"
+   ],
+   "igTag": "subluevapor",
+   "variants": [
+    {
+     "name": "Kırmızı / Siyah",
+     "url": "https://www.sualtiscooter.com/sublue-vapor-su-alti-deniz-scooter-pmu4",
+     "pmu": "pmu4",
+     "price": 194523.0,
+     "listPrice": 205638.6,
+     "inStock": true,
+     "swatch": "linear-gradient(135deg,#c8102e 50%,#111 50%)"
+    },
+    {
+     "name": "Sarı",
+     "url": "https://www.sualtiscooter.com/sublue-vapor-su-alti-deniz-scooter-sari-pmu103",
+     "pmu": "pmu103",
+     "price": 194523.0,
+     "listPrice": 206750.16,
+     "inStock": true,
+     "swatch": "#f2c200"
+    },
+    {
+     "name": "Gri",
+     "url": "https://www.sualtiscooter.com/sublue-vapor-su-alti-deniz-scooter-gri-pmu102",
+     "pmu": "pmu102",
+     "price": 200080.8,
+     "listPrice": null,
+     "inStock": false,
+     "swatch": "#8a8f96"
+    },
+    {
+     "name": "Mavi",
+     "url": "https://www.sualtiscooter.com/sublue-vapor-su-alti-deniz-scooter-mavi-pmu104",
+     "pmu": "pmu104",
+     "price": 200080.8,
+     "listPrice": 206750.16,
+     "inStock": true,
+     "swatch": "#1d6fd1"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Hangi renk seçenekleri var?",
+     "a": "Kırmızı/Siyah, Sarı, Gri ve Mavi. Her rengin sualtiscooter.com'da kendi sayfası vardır; güncel fiyatı ve stok durumunu sayfadaki renk seçicide görebilirsiniz. Stokta olmayan renk için \"Stoğa girince haber ver\" formunu doldurabilirsiniz."
+    },
+    {
+     "q": "VAPOR'u uçakla götürebilir miyim?",
+     "a": "Hayır. 384,8 Wh bataryası, yolcu uçaklarında izin verilen 160 Wh sınırının üzerindedir. Tekne, yat, karavan ve otomobille seyahat için tasarlanmıştır."
+    },
+    {
+     "q": "Şarj süresi ne kadar?",
+     "a": "Standart şarj cihazıyla yaklaşık 3 saat. Opsiyonel hızlı şarj cihazıyla 1 saatte %85, 1,5 saatte %100 dolar. Tam şarjla 60 dakikaya kadar kullanılır."
+    }
+   ]
+  },
+  {
+   "slug": "navbow-plus",
+   "name": "SUBLUE Navbow+",
+   "cat": "performans",
+   "tagline": "Su Altı Keşfi İçin Tasarlandı.",
+   "card": "https://sublue.fr/wp-content/uploads/2026/08/sublue-accueil-navbowplus-1.jpg",
+   "imgs": [
+    "Navbow_932aaabd-8990-45f4-a668-8a65c5d43ccb.webp",
+    "https://sublue.fr/wp-content/uploads/2024/05/1-min.png",
+    "https://sublue.fr/wp-content/uploads/2026/08/2022-10-04-10-30-02-90-Eric-Barnabe-Photographie-R6-N-1024x683.jpg",
+    "https://sublue.fr/wp-content/uploads/2022/03/banner-navbow-plus-sublue-6-1024x576.jpg",
+    "https://sublue.fr/wp-content/uploads/2026/08/IMG_7007-1024x1536.jpg",
+    "Navbow_a0daa32a-4684-4fb6-bc55-a6fb161a0c94.webp",
+    "DSC01366.jpg",
+    "10_2d1d6e06-f2eb-49d0-a2c9-98cd10c71f1f.jpg",
+    "Navbow_2_2adb3111-881a-47f6-a2b3-7c29e389819f.jpg"
+   ],
+   "intro": "Navbow serisinin gelişmiş modeli. Dahili pusula, derinlik ve sıcaklık sensörleri, özelleştirilebilir derinlik alarmı ve kutudan çıkan 2 saatlik hızlı şarj cihazıyla gelir.",
+   "highlights": [
+    [
+     "2 m/s",
+     "En yüksek hız"
+    ],
+    [
+     "137 N",
+     "İtki"
+    ],
+    [
+     "60 dk",
+     "Çalışma süresi"
+    ],
+    [
+     "40 m",
+     "Dalış derinliği"
+    ]
+   ],
+   "features": [
+    [
+     "2 m/s En Yüksek Hız",
+     "Hızlı hareket eden deniz canlılarına yetişin, aksiyona yakın kalın ve her çekimde hizanızı koruyun."
+    ],
+    [
+     "3 Hız Modu — Akışınızı Belirleyin",
+     "Serbest Mod 1 m/s (resif keşfi), Spor Mod 1,5 m/s (sinematik takip), Turbo Mod 2 m/s (hızlı takip)."
+    ],
+    [
+     "137 N İtki — Akıntılara Hükmedin",
+     "Güçlü itki ve çift motor dengesi sürtünmeyi azaltır, güçlü akıntılarda hassas ve zahmetsiz kontrol sağlar."
+    ],
+    [
+     "Dalışa Hazır",
+     "60 dk çalışma süresi, hızlı değiştirilebilir batarya ve 2 saatlik hızlı şarj (Navbow+ ile birlikte gelir)."
+    ],
+    [
+     "Uçuşa Hazır",
+     "Havayolu kurallarına uygun batarya, kabin bagajı tasarımı. *Havayolu politikaları değişebilir; seyahat öncesi havayolunuza danışın."
+    ],
+    [
+     "Su Altı Fotoğraf Platformunuz",
+     "Aksiyon kamerası, ışık, şamandıra — çekiminiz ne gerektiriyorsa takın."
+    ],
+    [
+     "OLED Ekran",
+     "Hız modu, batarya seviyesi ve kalan süre bir bakışta görünür."
+    ],
+    [
+     "Gelişmiş Sensörler",
+     "Dahili pusula, derinlik ve sıcaklık sensörleri gerçek zamanlı dalış verisi sunar; tüm veriler SUBLUE uygulamasına kaydedilip senkronize edilir."
+    ],
+    [
+     "Güvenle Dalın",
+     "Çok katmanlı batarya koruması ve düşük batarya uyarısı. Navbow+ ayrıca özelleştirilebilir derinlik alarmı ve 40 m'ye kadar titreşimli derinlik uyarısı sunar."
+    ]
+   ],
+   "colors": [
+    "Alev Turuncu (Flame Orange)",
+    "Fantom Gri (Phantom Gray)"
+   ],
+   "specs": [
+    [
+     "Boyutlar",
+     "U327 × G486 × Y177 mm"
+    ],
+    [
+     "Gövde ağırlığı",
+     "3400 g"
+    ],
+    [
+     "Maksimum derinlik",
+     "40 m"
+    ],
+    [
+     "Hız",
+     "Serbest 1 m/s · Spor 1,5 m/s · Turbo 2 m/s"
+    ],
+    [
+     "Çalışma süresi",
+     "60 dk"
+    ],
+    [
+     "Batarya ağırlığı",
+     "1100 g"
+    ],
+    [
+     "Parçalar",
+     "Denge ağırlığı braketi, 3 adet ağırlık, D-halka adaptörü, tek el kullanım ipi, kayıp önleyici güvenlik ipi"
+    ],
+    [
+     "Opsiyonel",
+     "2 saatlik hızlı şarj adaptörü, su altı fotoğraf platformu, özel sırt çantası (ayrı satılır)"
+    ],
+    [
+     "Bağlantı",
+     "2 montaj noktası (aksiyon kamerası veya su altı fotoğraf platformu)"
+    ]
+   ],
+   "buy": [],
+   "summary": "Navbow'un sensörlü versiyonu: dahili pusula, derinlik ve sıcaklık sensörleri, ayarlanabilir derinlik alarmı ve kutudan çıkan 2 saatlik hızlı şarj. Dalgıçlar ve su altı fotoğrafçıları için.",
+   "modes": [
+    [
+     "Serbest",
+     1.0
+    ],
+    [
+     "Spor",
+     1.5
+    ],
+    [
+     "Turbo",
+     2.0
+    ]
+   ],
+   "box": [
+    "Navbow+ ana gövde",
+    "Batarya",
+    "2 saatlik hızlı şarj adaptörü",
+    "Denge ağırlığı desteği ve 3 ağırlık",
+    "D-halka adaptörü",
+    "Tek el kullanım ipi",
+    "Kayıp önleyici güvenlik ipi"
+   ],
+   "videos": [
+    [
+     "hblGA8VO_R4",
+     "SUBLUE NAVBOW - Kutu Açılışı ve Ürün İncelemesi",
+     "Sailing Mia",
+     "9:53"
+    ],
+    [
+     "Gvg8wX4Akm4",
+     "SuBlue Navbow kutu açılışı - Suların ilk Süpermeni Aren!",
+     "Erke Marine",
+     "3:20"
+    ],
+    [
+     "6jzO9GEAaZ0",
+     "Sublue Navbow Günlük Bakım Rehberi | Her Kullanım Sonrası Yapılması Gerekenler",
+     "Erke Marine",
+     "1:26"
+    ],
+    [
+     "qQmhpj0L8Eg",
+     "SuBlue NavBow modeli, Günlük bakımı",
+     "Erke Marine",
+     "7:55"
+    ],
+    [
+     "LafgJ7-Ou0g",
+     "SUBLUE Navbow+ / The Game Changer in Water Sports!",
+     "SUBLUE",
+     "0:14"
+    ],
+    [
+     "bB_aWyyRpZI",
+     "Swimming with Sharks | SUBLUE Navbow Underwater Scooter Adventure",
+     "SUBLUE",
+     "0:15"
+    ],
+    [
+     "TBkvdI5vc0o",
+     "Navbow VS MixPro — Hız Karşılaştırması",
+     "Sublue Korea",
+     "0:21"
+    ],
+    [
+     "fDQZ29EWQLw",
+     "Navbow by Sublue: A Video Compilation",
+     "Sublue Hawaii",
+     "24:07"
+    ],
+    [
+     "nt0Kq_o2Cgk",
+     "Sublue Navbow / Navbow+ Underwater Scooter Review",
+     "Banggood",
+     "0:21"
+    ],
+    [
+     "38YBeVIK4pg",
+     "Maintenance et entretien du Navbow / Navbow+",
+     "Sublue France",
+     "5:43"
+    ],
+    [
+     "4g9LEkcDWm0",
+     "SUBLUE NAVBOW PLUS İncelemesi",
+     "SCUBA BROTHERS",
+     "5:17"
+    ]
+   ],
+   "instagram": [
+    "https://www.instagram.com/sublueturkey/reel/Df1VzC5t50j/"
+   ],
+   "igTag": "subluenavbowplus",
+   "faq": [
+    {
+     "q": "Navbow+ ile Navbow arasındaki fark nedir?",
+     "a": "Hız (2 m/s), itki (137 N), 40 m derinlik ve 60 dakikalık süre aynıdır. Navbow+'ta ek olarak dahili pusula, derinlik ve sıcaklık sensörleri ile ayarlanabilir derinlik alarmı vardır; 2 saatlik hızlı şarj cihazı kutudan çıkar (Navbow'da opsiyoneldir)."
+    },
+    {
+     "q": "Uçakla seyahatte yanıma alabilir miyim?",
+     "a": "Bataryası havayolu kurallarına uygun tasarlanmıştır ve kabin bagajında taşınabilir. 100–160 Wh arasındaki bataryalar için genellikle havayolu onayı gerekir; seyahatten önce havayolunuza danışın."
+    },
+    {
+     "q": "Kamera ve ışık takabilir miyim?",
+     "a": "Evet. İki montaj noktasına aksiyon kamerası veya opsiyonel su altı fotoğraf platformu takılabilir; platforma ışık ve şamandıra da eklenebilir."
+    }
+   ]
+  },
+  {
+   "slug": "navbow",
+   "name": "SUBLUE Navbow",
+   "cat": "performans",
+   "tagline": "Su Altı Keşfi İçin Tasarlandı.",
+   "card": "https://sublue.fr/wp-content/uploads/2026/08/sublue-accueil-navbow-1.jpg",
+   "imgs": [
+    "Navbow.webp",
+    "https://sublue.fr/wp-content/uploads/2022/03/banner-navbow-sublue-11-1536x1024.jpg",
+    "https://sublue.fr/wp-content/uploads/2024/07/DSC3936-2111-min-1024x682.jpg",
+    "https://sublue.fr/wp-content/uploads/2024/07/2022-10-04-10-19-53-82-Eric-Barnabe-Photographie-R6-N-min.jpg",
+    "https://sublue.fr/wp-content/uploads/2022/03/banner-navbow-sublue-2-1024x576.jpg",
+    "https://sublue.fr/wp-content/uploads/2026/08/sublue-navbow-flame-red.jpg",
+    "Navbow_967d3214-9008-469d-93af-84b665592101.webp",
+    "Morgan-Phillips-Photography-4978_c4dea533-8553-4488-8d68-ef29138b2868.jpg",
+    "2021-10-09-11-55-53-37-select-EOS-R6_2ec4789d-2897-442f-aebf-5c946559367f.jpg",
+    "Morgan-Phillips-Photography-4758.jpg"
+   ],
+   "intro": "Çift motorlu, 2 m/s hıza ulaşan, havayolu uyumlu bataryaya sahip Navbow; su altı fotoğrafçılığı ve keşif için ideal platform.",
+   "highlights": [
+    [
+     "2 m/s",
+     "En yüksek hız"
+    ],
+    [
+     "137 N",
+     "İtki"
+    ],
+    [
+     "60 dk",
+     "Çalışma süresi"
+    ],
+    [
+     "3,4 kg",
+     "Gövde ağırlığı"
+    ]
+   ],
+   "features": [
+    [
+     "2 m/s En Yüksek Hız",
+     "Hızlı hareket eden deniz canlılarına yetişin, aksiyona yakın kalın ve her çekimde hizanızı koruyun."
+    ],
+    [
+     "3 Hız Modu",
+     "Serbest Mod 1 m/s, Spor Mod 1,5 m/s, Turbo Mod 2 m/s — temponuzu anın ihtiyacına göre seçin."
+    ],
+    [
+     "137 N İtki",
+     "Güçlü itki ve çift motor dengesiyle güçlü akıntılarda bile hassas kontrol."
+    ],
+    [
+     "Dalışa ve Uçuşa Hazır",
+     "60 dk çalışma süresi, hızlı değiştirilebilir ve havayolu kurallarına uygun batarya. 2 saatlik hızlı şarj cihazı Navbow için opsiyoneldir."
+    ],
+    [
+     "Su Altı Fotoğraf Platformu",
+     "Aksiyon kamerası, ışık ve şamandıra takabileceğiniz iki adet 1/4\"-20 montaj noktası."
+    ],
+    [
+     "OLED Ekran",
+     "Hız modu, batarya seviyesi ve kalan süre bir bakışta görünür."
+    ],
+    [
+     "Güvenle Dalın",
+     "Çok katmanlı batarya koruması ve düşük batarya uyarısı ile beklenmedik güç kaybına karşı koruma."
+    ]
+   ],
+   "colors": [
+    "Alev Kırmızı (Flame Red)",
+    "Aktif Yeşil (Active Green)"
+   ],
+   "specs": [
+    [
+     "Boyutlar",
+     "U327 × G486 × Y177 mm"
+    ],
+    [
+     "Ağırlık",
+     "3,4 kg"
+    ],
+    [
+     "Derinlik",
+     "40 m"
+    ],
+    [
+     "Hız",
+     "Serbest 1 m/s · Spor 1,5 m/s · Turbo 2 m/s"
+    ],
+    [
+     "Dahil aksesuarlar",
+     "Ağırlıklı denge braketi (3), D-halka tokası, çekme ipi, kayıp önleyici kayış"
+    ],
+    [
+     "Gürültü",
+     "≤60 dB"
+    ],
+    [
+     "Bağlantı",
+     "İki adet 1/4\"-20 montaj"
+    ],
+    [
+     "Batarya ağırlığı",
+     "1100 g"
+    ],
+    [
+     "Opsiyonel aksesuarlar",
+     "2 saatlik hızlı şarj cihazı, dalış ağırlık kemeri, hızlı bağlantılı kamera tutucu, su geçirmez sırt çantası, fotoğraf taban plakası"
+    ]
+   ],
+   "buy": [
+    [
+     "Turuncu / Siyah",
+     "https://www.sualtiscooter.com/sublue-navbow-su-alti-sea-scooter-pmu2"
+    ],
+    [
+     "Yeşil",
+     "https://www.sualtiscooter.com/sublue-navbow-su-alti-sea-scooter-yesil-pmu105"
+    ],
+    [
+     "Navbow + Yedek Akü Paketi",
+     "https://www.sualtiscooter.com/sublue-navbow-su-alti-sea-scooter-yedek-aku-pmu101"
+    ]
+   ],
+   "hero": "https://sublue.fr/wp-content/uploads/2022/03/banner-navbow-sublue-11-1536x1024.jpg",
+   "summary": "Çift motorlu, 2 m/s hıza ulaşan, 137 N itkili kompakt scooter. Havayolu uyumlu, hızlı değişen batarya ve iki kamera montaj noktasıyla seyahat eden dalgıçlar için ideal.",
+   "modes": [
+    [
+     "Serbest",
+     1.0
+    ],
+    [
+     "Spor",
+     1.5
+    ],
+    [
+     "Turbo",
+     2.0
+    ]
+   ],
+   "box": [
+    "Navbow ana gövde",
+    "Batarya",
+    "Ağırlıklı denge braketi (3 ağırlık)",
+    "D-halka tokası",
+    "Çekme ipi",
+    "Kayıp önleyici kayış"
+   ],
+   "videos": [
+    [
+     "hblGA8VO_R4",
+     "SUBLUE NAVBOW - Kutu Açılışı ve Ürün İncelemesi",
+     "Sailing Mia",
+     "9:53"
+    ],
+    [
+     "Gvg8wX4Akm4",
+     "SuBlue Navbow kutu açılışı - Suların ilk Süpermeni Aren!",
+     "Erke Marine",
+     "3:20"
+    ],
+    [
+     "qQmhpj0L8Eg",
+     "SuBlue NavBow modeli, Günlük bakımı",
+     "Erke Marine",
+     "7:55"
+    ],
+    [
+     "6jzO9GEAaZ0",
+     "Sublue Navbow Günlük Bakım Rehberi | Her Kullanım Sonrası Yapılması Gerekenler",
+     "Erke Marine",
+     "1:26"
+    ],
+    [
+     "bB_aWyyRpZI",
+     "Swimming with Sharks | SUBLUE Navbow Underwater Scooter Adventure",
+     "SUBLUE",
+     "0:15"
+    ],
+    [
+     "aOiiBOLXA1k",
+     "NAVBOW WhiteShark SUBLUE Underwater Scooter",
+     "SK LIFESTYLE",
+     "13:10"
+    ],
+    [
+     "clH4A0H7MKk",
+     "Sublue Vapor & Sublue Navbow Review - Comprehensive Test",
+     "DIVEIN",
+     "10:01"
+    ],
+    [
+     "Y-nn8hkzHG8",
+     "Sublue Navbow / Navbow Plus Smart Underwater Scooter",
+     "Flash Review",
+     "4:16"
+    ],
+    [
+     "TBkvdI5vc0o",
+     "Navbow VS MixPro — Hız Karşılaştırması",
+     "Sublue Korea",
+     "0:21"
+    ],
+    [
+     "WWwnMXTp0oY",
+     "Sublue Navbow Rotor Cleaning and Maintenance",
+     "underwater australasia",
+     "2:00"
+    ],
+    [
+     "38YBeVIK4pg",
+     "Maintenance et entretien du Navbow / Navbow+",
+     "Sublue France",
+     "5:43"
+    ]
+   ],
+   "instagram": [
+    "https://www.instagram.com/sublueturkey/reel/Df1VzC5t50j/"
+   ],
+   "igTag": "subluenavbow",
+   "variants": [
+    {
+     "name": "Turuncu / Siyah",
+     "url": "https://www.sualtiscooter.com/sublue-navbow-su-alti-sea-scooter-pmu2",
+     "pmu": "pmu2",
+     "price": 73640.85,
+     "listPrice": 83367.0,
+     "inStock": true,
+     "swatch": "linear-gradient(135deg,#f26a1b 50%,#111 50%)"
+    },
+    {
+     "name": "Yeşil",
+     "url": "https://www.sualtiscooter.com/sublue-navbow-su-alti-sea-scooter-yesil-pmu105",
+     "pmu": "pmu105",
+     "price": 73640.85,
+     "listPrice": 83367.0,
+     "inStock": true,
+     "swatch": "#c7d92b"
+    },
+    {
+     "name": "Navbow + Yedek Akü Paketi",
+     "url": "https://www.sualtiscooter.com/sublue-navbow-su-alti-sea-scooter-yedek-aku-pmu101",
+     "pmu": "pmu101",
+     "price": 96427.83,
+     "listPrice": null,
+     "inStock": true,
+     "swatch": "linear-gradient(135deg,#f26a1b 50%,#9aa0a6 50%)"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Hangi renk ve paket seçenekleri var?",
+     "a": "Turuncu/Siyah, Yeşil ve Navbow + Yedek Akü paketi. Her seçenek sualtiscooter.com'daki kendi sayfasına yönlenir; güncel fiyat ve stok sayfadaki seçicide görünür."
+    },
+    {
+     "q": "Uçakla seyahatte yanıma alabilir miyim?",
+     "a": "Bataryası havayolu kurallarına uygun tasarlanmıştır ve kabin bagajında taşınabilir. 100–160 Wh arasındaki bataryalar için genellikle havayolu onayı gerekir; seyahatten önce havayolunuza danışın."
+    },
+    {
+     "q": "Hız modları ve kullanım süresi nedir?",
+     "a": "Serbest 1 m/s, Spor 1,5 m/s ve Turbo 2 m/s olmak üzere üç hız modu vardır. Tek bataryayla 60 dakikaya kadar kullanılır ve ≤60 dB ile sessiz çalışır."
+    }
+   ]
+  },
+  {
+   "slug": "mixpro",
+   "name": "SUBLUE MixPro",
+   "cat": "aile",
+   "tagline": "En İyi Aile Su Oyuncağı.",
+   "card": "https://sublue.fr/wp-content/uploads/2026/08/sublue-accueil-pro-1.jpg",
+   "imgs": [
+    "mixpro_7cdcf9f2-a92e-4762-b564-486161f88014.webp",
+    "https://sublue.fr/wp-content/uploads/2025/01/DSC3907-2-min-1-1536x1024.jpg",
+    "https://sublue.fr/wp-content/uploads/2025/01/2021-10-09-11-55-53-37-min-1-1024x665.jpg",
+    "https://sublue.fr/wp-content/uploads/2022/11/DSC3390-2-1-1024x683.jpg",
+    "https://sublue.fr/wp-content/uploads/2023/03/Capture-decran-2023-03-10-a-15.44.58-min-1024x675.png",
+    "https://sublue.fr/wp-content/uploads/2026/08/sublue-mix-pro-batterie-122wh.jpg",
+    "mixpro_17dd3d6c-9732-4c83-a5f9-c56c3361ecc5.webp",
+    "Background_Removal_Edit_1_ddcc8b7f-54f7-47b0-a939-66ea7bc89795.webp",
+    "Sublue-MixPro---Underwater-10.jpg",
+    "Sublue_MixPro_-_Lifestyle-35.jpg"
+   ],
+   "intro": "Kanıtlanmış çift motorlu platform; daha iyi kontrol, seyahate uygun taşınabilirlik ve daha uzun su altı özgürlüğü. Sadece 3,55 kg ağırlığında, 60 dakikaya kadar çalışma ve 40 m derinlik.",
+   "highlights": [
+    [
+     "1,8 m/s",
+     "En yüksek hız"
+    ],
+    [
+     "60 dk",
+     "Çalışma süresi"
+    ],
+    [
+     "40 m",
+     "Derinlik"
+    ],
+    [
+     "3,55 kg",
+     "Ağırlık"
+    ]
+   ],
+   "features": [
+    [
+     "Kontrol ve Performans",
+     "2026 modelindeki üç hız modu (1,2 / 1,5 / 1,8 m/s) sakin seyirden dinamik keşfe daha yumuşak bir geçiş sağlar."
+    ],
+    [
+     "Seyahate ve Dalışa Hazır",
+     "Kompakt 3,55 kg tasarım, çıkarılabilir şamandıra, 122 Wh batarya, aksiyon kamerası montajı ve 2 saate kadar şarj."
+    ],
+    [
+     "2026 ve Classic",
+     "MixPro Classic, 1,2 / 1,8 m/s iki hızlı orijinal yapısıyla sunulmaya devam ediyor. MixPro 2026 ise 1,5 m/s ara hız ve tek tıkla vites değiştirme ekler."
+    ]
+   ],
+   "colors": [
+    "Beyaz (2026)",
+    "Siyah (2026)",
+    "Siyah (Classic)"
+   ],
+   "specs": [
+    [
+     "Ağırlık",
+     "3,55 kg"
+    ],
+    [
+     "Hız",
+     "1,2 / 1,5 / 1,8 m/s (2026) · 1,2 / 1,8 m/s (Classic)"
+    ],
+    [
+     "Çalışma süresi",
+     "60 dakikaya kadar"
+    ],
+    [
+     "Derinlik",
+     "40 m"
+    ],
+    [
+     "Batarya",
+     "122 Wh, çıkarılabilir"
+    ],
+    [
+     "Şarj",
+     "2 saate kadar (hızlı şarj)"
+    ],
+    [
+     "Yüzerlik",
+     "Çıkarılabilir şamandıra"
+    ]
+   ],
+   "buy": [],
+   "hero": "https://sublue.fr/wp-content/uploads/2025/01/DSC3907-2-min-1-1536x1024.jpg",
+   "summary": "Aile için en çok yönlü model: 3,55 kg, üç hız modu (1,8 m/s'ye kadar), 60 dakika çalışma ve 40 m derinlik. Havuzdan okyanusa her yerde kullanılır.",
+   "modes": [
+    [
+     "Düşük",
+     1.2
+    ],
+    [
+     "Orta",
+     1.5
+    ],
+    [
+     "Yüksek",
+     1.8
+    ]
+   ],
+   "videos": [
+    [
+     "v9ewg2va-CE",
+     "SUBLUE MixPro ile Ailecek Okyanus Keyfi",
+     "Erke Marine",
+     "0:31"
+    ],
+    [
+     "r_Vkuj7hH-I",
+     "Sublue Sualtı Scooter MixPro Bakımı",
+     "Erke Marine",
+     "2:44"
+    ],
+    [
+     "s3Q1fNBw7Z4",
+     "SUBLUE Mix & MixPro | Full Features Explained",
+     "SUBLUE",
+     "1:28"
+    ],
+    [
+     "uPD7K-MyMi8",
+     "Dive Like a Pro | SUBLUE MixPro in Pool & Ocean",
+     "SUBLUE",
+     "0:14"
+    ],
+    [
+     "TBkvdI5vc0o",
+     "Navbow VS MixPro — Hız Karşılaştırması",
+     "Sublue Korea",
+     "0:21"
+    ],
+    [
+     "pKGFGKyjiao",
+     "Sublue – Mix Pro Underwater Scooter",
+     "Vantage Pictures",
+     "1:01"
+    ],
+    [
+     "HPE4IGfFoxk",
+     "SUBLUE MixPro Underwater Scooter Test and Review",
+     "Amazing Reviews",
+     "4:05"
+    ],
+    [
+     "pNxA3Jiv2zM",
+     "Sublue WhiteShark Mix & MixPro Cleaning and Maintenance",
+     "Sublue Korea",
+     "1:44"
+    ],
+    [
+     "-VjcFg6PawI",
+     "Does the Sublue Mix Pro live up to the hype?",
+     "It's the Dave Show",
+     "7:53"
+    ],
+    [
+     "1rPWaOZmw5g",
+     "Test du Sublue Mix Pro",
+     "Sublue France",
+     "0:44"
+    ]
+   ],
+   "instagram": [
+    "https://www.instagram.com/sublueturkey/reel/DgHyibutYRH/",
+    "https://www.instagram.com/sublueturkey/reel/DflqWJaNWLv/"
+   ],
+   "igTag": "subluemixpro",
+   "variants": [
+    {
+     "name": "Beyaz",
+     "url": "https://www.sualtiscooter.com/sublue-whiteshark-mixpro-beyaz-su-alti-deniz-scooter-pmu1",
+     "pmu": "pmu1",
+     "price": 59746.35,
+     "listPrice": 65304.15,
+     "inStock": false,
+     "swatch": "#f4f4f2"
+    },
+    {
+     "name": "Siyah",
+     "url": "https://www.sualtiscooter.com/sublue-whiteshark-mixpro-siyah-su-alti-deniz-scooter-pmu91",
+     "pmu": "pmu91",
+     "price": 59746.35,
+     "listPrice": 65304.15,
+     "inStock": false,
+     "swatch": "#1a1a1a"
+    }
+   ],
+   "faq": [
+    {
+     "q": "MixPro 2026 ile Classic arasındaki fark nedir?",
+     "a": "MixPro 2026'da üç hız (1,2 / 1,5 / 1,8 m/s) ve tek tıkla vites değiştirme vardır; Classic iki hızlıdır (1,2 / 1,8 m/s). Her ikisi de 3,55 kg, 40 m derinlik ve 60 dakikaya kadar kullanım sunar."
+    },
+    {
+     "q": "Çocuklar kullanabilir mi?",
+     "a": "Evet; yetişkin gözetiminde, havuz veya sakin ve sığ sularda, en düşük hızda. Kullanım kılavuzundaki yaş ve ağırlık önerilerine uyun. Çıkarılabilir şamandıra cihazın yüzeyde kalmasına yardımcı olur."
+    },
+    {
+     "q": "Uçakla götürebilir miyim?",
+     "a": "122 Wh bataryası 100–160 Wh grubundadır; havayolu onayıyla kabin bagajında taşınabilir. Yedek bataryalar kayıtlı bagaja verilmez. Seyahatten önce havayolunuza mutlaka danışın."
+    }
+   ]
+  },
+  {
+   "slug": "mix",
+   "name": "SUBLUE Mix",
+   "cat": "aile",
+   "tagline": "Havuz, plaj ve rahat keşif için kompakt eğlence.",
+   "card": "https://sublue.fr/wp-content/uploads/2026/08/sublue-accueil-mix-1.jpg",
+   "imgs": [
+    "mix_d96c33d2-a14c-4fcf-9268-17793392bd7b.webp",
+    "https://sublue.fr/wp-content/uploads/2026/05/Mix2026_202603_Maldives7_P_.jpg",
+    "https://sublue.fr/wp-content/uploads/2026/08/Mix2026_202603_Diving1_P--1155x2048.jpg",
+    "https://sublue.fr/wp-content/uploads/2026/08/Morgan20Phillips20Photography-1570-1024x683.jpg",
+    "https://sublue.fr/wp-content/uploads/2026/05/Mix-2026-white-side-9-1024x683.jpg",
+    "mix_226368b5-01c0-438c-865b-4efcfd34c023.webp",
+    "Background_Removal_Edit.webp",
+    "Sublue-MixPro---Lifestyle-25.jpg",
+    "Sublue-MixPro---Lifestyle-31.jpg"
+   ],
+   "intro": "Orijinal çift motorlu platformu daha esnek hız kontrolü ve daha uzun çalışma süresiyle geliştiren Mix; havuz, plaj ve rahat su altı keşfinin favorisi. Sadece 3,5 kg.",
+   "highlights": [
+    [
+     "1,6 m/s",
+     "En yüksek hız"
+    ],
+    [
+     "45 dk",
+     "Çalışma süresi"
+    ],
+    [
+     "40 m",
+     "Derinlik"
+    ],
+    [
+     "3,5 kg",
+     "Ağırlık"
+    ]
+   ],
+   "features": [
+    [
+     "Kontrol ve Performans",
+     "2026 modelinde çift hız kontrolü (1,2 / 1,6 m/s) ile sakin seyir ve daha hızlı süzülme arasında geçiş yapın."
+    ],
+    [
+     "Seyahate ve Dalışa Hazır",
+     "122 Wh çıkarılabilir batarya, pozitif yüzerlik için sökülebilir şamandıra, aksiyon kamerası uyumluluğu ve hafif, seyahat dostu form."
+    ],
+    [
+     "2026 ve Classic",
+     "Mix Classic, 1,5 m/s tek hızlı orijinal yapısı ve 30 dakikaya kadar çalışma süresiyle sunulmaya devam ediyor. Mix 2026 iki hız ve 45 dakikaya kadar çalışma süresi sunar."
+    ]
+   ],
+   "colors": [
+    "Aqua Mavi (2026)",
+    "Mercan Pembe (2026)",
+    "Arktik Beyaz (2026)"
+   ],
+   "specs": [
+    [
+     "Ağırlık",
+     "3,5 kg"
+    ],
+    [
+     "Hız",
+     "1,2 / 1,6 m/s (2026) · 1,5 m/s (Classic)"
+    ],
+    [
+     "Çalışma süresi",
+     "45 dakikaya kadar (2026) · 30 dk (Classic)"
+    ],
+    [
+     "Derinlik",
+     "40 m"
+    ],
+    [
+     "Batarya",
+     "122 Wh, çıkarılabilir"
+    ]
+   ],
+   "buy": [
+    [
+     "Uzay Mavi",
+     "https://www.sualtiscooter.com/sublue-whiteshark-mix-uzay-mavi-su-alti-deniz-scooter-pmu99"
+    ]
+   ],
+   "summary": "Hafif (3,5 kg) ve kolay kullanımlı çift motorlu scooter. İki hız modu, 45 dakikaya kadar çalışma ve çıkarılabilir batarya; havuz ve plaj tatillerinin vazgeçilmezi.",
+   "modes": [
+    [
+     "Düşük",
+     1.2
+    ],
+    [
+     "Yüksek",
+     1.6
+    ]
+   ],
+   "videos": [
+    [
+     "Ltrt2a81OVI",
+     "We Tested the SUBLUE Mix 2026 in the Pool — Is It Worth It?",
+     "SUBLUE",
+     "8:44"
+    ],
+    [
+     "HAtA9m34NLs",
+     "From Poolside Fun to Ocean Exploration – SUBLUE Mix",
+     "SUBLUE",
+     "0:15"
+    ],
+    [
+     "s3Q1fNBw7Z4",
+     "SUBLUE Mix & MixPro | Full Features Explained",
+     "SUBLUE",
+     "1:28"
+    ],
+    [
+     "7bzwRaYU3qk",
+     "UNDERWATER SCOOTER TEST / White Shark Mix By SUBLUE",
+     "UWA underwater adventures",
+     "4:10"
+    ],
+    [
+     "_LpTlURTzks",
+     "Sublue Mix Underwater Scooter Review 2026",
+     "DOUG and NIKI",
+     "8:47"
+    ],
+    [
+     "Pepvv803ZZM",
+     "Sublue Underwater Scooters Review 2026: Mix vs Navbow Plus vs Vapor!",
+     "DOUG and NIKI",
+     "9:51"
+    ],
+    [
+     "123R40FUuoU",
+     "I Took the Sublue Mix Underwater and I'm Impressed",
+     "Seb & Mich",
+     "6:49"
+    ],
+    [
+     "8M9VjHGurWU",
+     "Sublue Mix Underwater Scooter: Is it worth it?",
+     "WeReviewAmz",
+     "1:34"
+    ],
+    [
+     "2zJAmj7gsmY",
+     "UNDERWATER SCOOTER TEST // White Shark MIX by SUBLUE",
+     "Alicia Mae Hirté",
+     "7:30"
+    ],
+    [
+     "K9oTqiChzp4",
+     "Sublue WhiteShark Mix Vs Sublue SEABOW",
+     "Sublue France",
+     "0:21"
+    ]
+   ],
+   "instagram": [
+    "https://www.instagram.com/sublueturkey/reel/DW28tA-DLHs/",
+    "https://www.instagram.com/sublueturkey/reel/DgHyibutYRH/"
+   ],
+   "igTag": "subluemix",
+   "variants": [
+    {
+     "name": "Uzay Mavi",
+     "url": "https://www.sualtiscooter.com/sublue-whiteshark-mix-uzay-mavi-su-alti-deniz-scooter-pmu99",
+     "pmu": "pmu99",
+     "price": 40016.16,
+     "listPrice": null,
+     "inStock": true,
+     "swatch": "#2a4dbf"
+    },
+    {
+     "name": "Beyaz",
+     "url": "https://www.sualtiscooter.com/sublue-whiteshark-mix-beyaz-su-alti-deniz-scooter-pmu100",
+     "pmu": "pmu100",
+     "price": 40016.16,
+     "listPrice": null,
+     "inStock": false,
+     "swatch": "#f4f4f2"
+    },
+    {
+     "name": "Turkuaz",
+     "url": "https://www.sualtiscooter.com/sublue-whiteshark-mix-turkuaz-su-alti-deniz-scooter-pmu98",
+     "pmu": "pmu98",
+     "price": 40016.16,
+     "listPrice": null,
+     "inStock": false,
+     "swatch": "#2ec4c0"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Mix ile MixPro arasındaki fark nedir?",
+     "a": "Mix 2026 iki hızlıdır (1,2 / 1,6 m/s) ve 45 dakikaya kadar çalışır; MixPro 2026 ise üç hız (1,8 m/s'ye kadar) ve 60 dakikaya kadar kullanım sunar. İkisinde de 122 Wh çıkarılabilir batarya ve 40 m derinlik vardır; Mix daha ekonomiktir."
+    },
+    {
+     "q": "Hangi renk seçenekleri var?",
+     "a": "Uzay Mavi, Beyaz ve Turkuaz. Her rengin sualtiscooter.com'da kendi sayfası vardır; güncel fiyatı ve stok durumunu sayfadaki renk seçicide görebilirsiniz."
+    },
+    {
+     "q": "Uçakla götürebilir miyim?",
+     "a": "122 Wh bataryası 100–160 Wh grubundadır; havayolu onayıyla kabin bagajında taşınabilir. Yedek bataryalar kayıtlı bagaja verilmez. Seyahatten önce havayolunuza mutlaka danışın."
+    }
+   ]
+  },
+  {
+   "slug": "swii",
+   "name": "SUBLUE Swii",
+   "cat": "cocuk",
+   "tagline": "Aile eğlencesi ve yüzme eğitimi için.",
+   "card": "https://sublue-statics.oss-us-west-1.aliyuncs.com/sublue/static/img-webp/product-data/bg-swii.webp",
+   "imgs": [
+    "swii_f111dd5e-36d3-4f1a-938f-2216496eec20.webp",
+    "2G1A6365.jpg",
+    "2G1A7017.jpg",
+    "9_d95e4207-c32d-49a2-a13b-9702a689ae37.jpg",
+    "2G1A7835.jpg"
+   ],
+   "intro": "Yüksek yüzerlikli bir yüzme tahtasının dengesini çift pervaneli yumuşak destekle birleştirir. 100 kg'a kadar kullanıcıyı destekler; havuzda ve sakin suda kolay keyif.",
+   "highlights": [
+    [
+     "1,0 m/s",
+     "En yüksek hız"
+    ],
+    [
+     "2",
+     "Hız modu"
+    ],
+    [
+     "100 kg",
+     "Maks. kullanıcı"
+    ],
+    [
+     "30-45 dk",
+     "Çalışma süresi"
+    ]
+   ],
+   "features": [
+    [
+     "Yüzerlik ve Kontrol",
+     "Dengeli yüzme tahtası tasarımı yüzmeyi yeni öğrenenleri destekler; iki hız modu (0,6 / 1,0 m/s) hafif antrenmandan hızlı eğlenceye uyum sağlar."
+    ],
+    [
+     "Akıllı Güvenlik",
+     "Çok renkli durum ışıkları batarya ve çalışma durumunu gösterir; SublueGo uygulaması hız kontrolü, çocuk kilidi, ışık ayarları ve kendi kendini temizleme sunar."
+    ],
+    [
+     "Batarya ve Çalışma Süresi",
+     "Her standart Swii, 30 dakikaya kadar kullanım sağlayan çıkarılabilir 98 Wh batarya ile gelir. Opsiyonel 158 Wh batarya ile 45 dakikaya kadar kullanım."
+    ]
+   ],
+   "colors": [
+    "Swii 98Wh",
+    "Swii 158Wh"
+   ],
+   "specs": [
+    [
+     "Hız",
+     "0,6 / 1,0 m/s"
+    ],
+    [
+     "Maksimum kullanıcı ağırlığı",
+     "100 kg"
+    ],
+    [
+     "Batarya",
+     "98 Wh (standart) · 158 Wh (opsiyonel)"
+    ],
+    [
+     "Çalışma süresi",
+     "30 dk (98 Wh) · 45 dk (158 Wh)"
+    ],
+    [
+     "Kontrol",
+     "İki elle kullanım"
+    ],
+    [
+     "Uygulama",
+     "SublueGo"
+    ]
+   ],
+   "buy": [],
+   "summary": "Yüzme tahtası formunda, çift pervaneli destek. 100 kg'a kadar kullanıcı, çocuk kilidi ve renkli durum ışıkları; çocuklar ve yüzme eğitimi için güvenli eğlence.",
+   "modes": [
+    [
+     "Düşük",
+     0.6
+    ],
+    [
+     "Yüksek",
+     1.0
+    ]
+   ],
+   "videos": [
+    [
+     "uTVREbyvLMw",
+     "Sea scooter Sublue SWII",
+     "MOVESEA",
+     "1:03"
+    ],
+    [
+     "Wscap55p2ss",
+     "Sublue Swii — Havuz Eğlencesi",
+     "Sublue Korea",
+     "1:01"
+    ],
+    [
+     "zzsk_jGVg9w",
+     "Sublue Swii — Havuzun Yıldızı",
+     "Sublue Korea",
+     "4:20"
+    ],
+    [
+     "Qg1-nOx2i3g",
+     "Sublue Swii Cleaning and Maintenance",
+     "Sublue Korea",
+     "1:34"
+    ],
+    [
+     "0SZMT6_qGhw",
+     "Tuto planche motorisée Swii de Sublue",
+     "Sublue France",
+     "2:28"
+    ],
+    [
+     "4rAXI8oipWk",
+     "Swii",
+     "Sublue France",
+     "1:31"
+    ],
+    [
+     "hFW3IBtIpwk",
+     "SublueGo - The Bluetooth app for Navbow and Swii",
+     "Sublue France",
+     "0:18"
+    ],
+    [
+     "fhbWw5VOFNw",
+     "Sublue Swii Electronic Kickboard",
+     "Elko Marine",
+     "4:09"
+    ]
+   ],
+   "instagram": [
+    "https://www.instagram.com/sublueturkey/reel/DflqWJaNWLv/"
+   ],
+   "igTag": "blueswii",
+   "faq": [
+    {
+     "q": "Swii kimler için uygun?",
+     "a": "Yüzmeyi yeni öğrenen çocuklar ve havuzda eğlenmek isteyen aileler için. Yüksek yüzerlikli tahta tasarımı yüzeyde kalır ve 100 kg'a kadar kullanıcıyı destekler. Her zaman yetişkin gözetiminde kullanılmalıdır."
+    },
+    {
+     "q": "Ebeveyn kontrolü var mı?",
+     "a": "Evet. SublueGo uygulamasıyla hız kontrolü, çocuk kilidi ve ışık ayarları yapılabilir. İki hız modu vardır: 0,6 ve 1,0 m/s."
+    },
+    {
+     "q": "Bir şarjla ne kadar kullanılır?",
+     "a": "Standart 98 Wh bataryayla 30 dakikaya kadar, opsiyonel 158 Wh bataryayla 45 dakikaya kadar. Batarya çıkarılabilir."
+    }
+   ]
+  },
+  {
+   "slug": "hagul-ez",
+   "name": "SUBLUE Hagul EZ",
+   "cat": "cocuk",
+   "tagline": "Kolay, sezgisel eğlence.",
+   "card": "https://sublue-statics.oss-us-west-1.aliyuncs.com/sublue/static/img-webp/product-data/bg-hagul-ez.webp",
+   "imgs": [
+    "ez.webp",
+    "5511a624-db0b-4cf5-86f0-cc79ab0f3e8d.jpg",
+    "1054679.jpg",
+    "hagul_60835040-02a7-4eb9-be65-0f0957020331.png",
+    "1067667.jpg"
+   ],
+   "intro": "Havuzlarda ve sakin sularda kolay ve sezgisel eğlence için tasarlandı. Kompakt 3,5 kg gövde, entegre tasarım, rahat çift el kontrolü ve iki hız seviyesi.",
+   "highlights": [
+    [
+     "1,4 m/s",
+     "En yüksek hız"
+    ],
+    [
+     "15 m",
+     "Derinlik"
+    ],
+    [
+     "50 dk",
+     "Kesintili kullanım"
+    ],
+    [
+     "3,5 kg",
+     "Ağırlık"
+    ]
+   ],
+   "features": [
+    [
+     "Kolay İki Hızlı Kontrol",
+     "1,1 veya 1,4 m/s seçin; çift düğmeyle başlatın, düğmelerden biri bırakıldığında anında durur."
+    ],
+    [
+     "Çalışma Süresi",
+     "Normal, aralıklı kullanımda 50 dakikaya kadar; sürekli kullanımda düşük hızda 25, yüksek hızda 18 dakikaya kadar."
+    ],
+    [
+     "Entegre ve Seyahate Hazır",
+     "Dahili 92,88 Wh lityum batarya, yaklaşık 2,5 saat şarj ve kolay seyahat için kompakt form."
+    ],
+    [
+     "Bir Bakışta Güvenlik",
+     "Çift LED gösterge hız modunu, batarya ve çalışma durumunu gösterir; sızdırmaz tasarım 15 m'ye kadar kullanımı destekler."
+    ]
+   ],
+   "colors": [],
+   "specs": [
+    [
+     "Ağırlık",
+     "3,5 kg"
+    ],
+    [
+     "Hız",
+     "1,1 / 1,4 m/s"
+    ],
+    [
+     "Derinlik",
+     "15 m"
+    ],
+    [
+     "Batarya",
+     "Dahili 92,88 Wh lityum"
+    ],
+    [
+     "Şarj süresi",
+     "Yaklaşık 2,5 saat"
+    ],
+    [
+     "Çalışma süresi",
+     "50 dk'ya kadar (aralıklı) · 25 dk düşük / 18 dk yüksek hız (sürekli)"
+    ]
+   ],
+   "buy": [],
+   "summary": "Yeni başlayanlar için en kolay scooter: iki hız, çift düğme güvenliği, 15 m derinlik ve 50 dakikaya kadar aralıklı kullanım. Kompakt ve seyahate uygun.",
+   "modes": [
+    [
+     "Düşük",
+     1.1
+    ],
+    [
+     "Yüksek",
+     1.4
+    ]
+   ],
+   "videos": [
+    [
+     "-bu8mtRAvvI",
+     "SUBLUE HAGUL - Kutu Açılışı ve Ürün İncelemesi",
+     "Sailing Mia",
+     "3:23"
+    ],
+    [
+     "MBSY-3HEM98",
+     "SuBlue Hagul Modeli Seascooter, Kutu Açımı",
+     "Erke Marine",
+     "2:00"
+    ],
+    [
+     "Sr1Hz_Fog74",
+     "SUBLUE Hagul EZ: Your Underwater Superpower!",
+     "SUBLUE",
+     "0:17"
+    ],
+    [
+     "nStjB63CAj4",
+     "HAGUL EZ Tanıtım Videosu (SUBLUE Japan)",
+     "SUBLUE JAPAN",
+     "1:26"
+    ],
+    [
+     "dOY_o3YA4zs",
+     "Sublue Hagul EZ Maintenance Guide Video",
+     "Sublue Korea",
+     "1:40"
+    ],
+    [
+     "AwRTl2Ynmjg",
+     "New Underwater Scooter Sublue Hagul EZ",
+     "MOVESEA",
+     "1:18"
+    ],
+    [
+     "XCTSGtMDxQo",
+     "Sublue Hagul: Is This Compact Underwater Scooter Actually Worth It?",
+     "Best Top Tech",
+     "2:44"
+    ]
+   ],
+   "instagram": [
+    "https://www.instagram.com/sublueturkey/reel/DflqWJaNWLv/"
+   ],
+   "igTag": "subluehagul",
+   "variants": [
+    {
+     "name": "Hagul",
+     "url": "https://www.sualtiscooter.com/sublue-hagul-su-alti-deniz-scooter-pmu3",
+     "pmu": "pmu3",
+     "price": 28900.56,
+     "listPrice": null,
+     "inStock": false,
+     "swatch": "linear-gradient(135deg,#fff 50%,#ff6b35 50%)"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Ne kadar derine inebilir?",
+     "a": "Sızdırmaz tasarımı 15 m'ye kadar kullanımı destekler. Havuz ve sakin sular için idealdir."
+    },
+    {
+     "q": "Bir şarjla ne kadar kullanılır?",
+     "a": "Aralıklı normal kullanımda 50 dakikaya kadar; sürekli kullanımda düşük hızda 25, yüksek hızda 18 dakikaya kadar. Dahili bataryası yaklaşık 2,5 saatte şarj olur."
+    },
+    {
+     "q": "Bataryası değiştirilebilir mi?",
+     "a": "Hayır. 92,88 Wh lityum batarya gövdeye entegredir; bu sayede cihaz kompakt ve sızdırmaz kalır. Yedek bataryayla uzun kullanım istiyorsanız çıkarılabilir bataryalı Mix veya MixPro'ya bakabilirsiniz."
+    }
+   ]
+  },
+  {
+   "slug": "h1-plus",
+   "name": "SUBLUE H1+ Akıllı Su Geçirmez Telefon Kılıfı",
+   "short": "H1+",
+   "cat": "goruntuleme",
+   "tagline": "Görüntü kontrolü ve gerçek zamanlı dalış verisi.",
+   "card": "https://sublue-statics.oss-us-west-1.aliyuncs.com/sublue/static/img-webp/product-data/bg-h1-plus.webp",
+   "imgs": [
+    "film_im_phtoto3_2bb1a4eb-d892-4ccc-b7f3-3d4a656eeb74.png",
+    "https://sublue.fr/wp-content/uploads/2022/05/h1-plus-etui-etanche-et-connecte-pour-telephone-sublue-11-1024x683.jpg",
+    "https://sublue.fr/wp-content/uploads/2022/11/H1-plus-sublue-2-1024x577.jpg",
+    "https://sublue.fr/wp-content/uploads/2023/11/H1-Pic19-min-jpg.webp",
+    "camera_im_10m_53622ce7-7262-4a03-8618-6bd361d1abe5.png",
+    "SUBLUE-05056.jpg",
+    "SUBLUE-05253.jpg",
+    "structure_im_photo2.png"
+   ],
+   "intro": "Hem görüntü kontrolü hem de gerçek zamanlı dalış bilgisi isteyen su altı içerik üreticileri için. Yüksek şeffaflıkta DURABIO™ gövde, Bluetooth kontrol, SublueGo ve entegre derinlik/sıcaklık sensörü.",
+   "highlights": [
+    [
+     "4K",
+     "Video"
+    ],
+    [
+     "10 m",
+     "Su geçirmezlik"
+    ],
+    [
+     "8 saat",
+     "Kumanda kullanımı"
+    ],
+    [
+     "AI",
+     "Renk düzeltme"
+    ]
+   ],
+   "features": [
+    [
+     "Su Altı Görüntüleme",
+     "30 fps 4K / 1080p video, geniş açı, zoom, selfie modu, profesyonel kontroller ve kayıt sırasında fotoğraf çekimi."
+    ],
+    [
+     "Gerçek Zamanlı Dalış Verisi",
+     "Derinlik, su sıcaklığı ve aktivite süresi anlık gösterilir; veriler fotoğraf ve videolara eklenebilir."
+    ],
+    [
+     "Bağlantılı Dalış Kayıtları",
+     "SublueGo su altı aktivite verilerini kaydeder ve dalış günlükleri oluşturur; gerçek zamanlı AI renk düzeltme ve kamera kontrolü."
+    ],
+    [
+     "H1+ ve H1",
+     "Her iki model de aynı 10 m su geçirmez görüntüleme platformunu paylaşır. H1+ ek olarak derinlik, sıcaklık ve aktivite süresi verisi ile dalış günlükleri sunar."
+    ]
+   ],
+   "colors": [],
+   "specs": [
+    [
+     "Video",
+     "4K / 1080p, 30 fps"
+    ],
+    [
+     "Su geçirmezlik",
+     "10 m"
+    ],
+    [
+     "Gövde",
+     "DURABIO™ yüksek şeffaflık"
+    ],
+    [
+     "Sensörler",
+     "Derinlik, sıcaklık"
+    ],
+    [
+     "Kumanda süresi",
+     "Yaklaşık 8 saat"
+    ],
+    [
+     "Uygulama",
+     "SublueGo"
+    ]
+   ],
+   "buy": [],
+   "summary": "Telefonunuzu 4K su altı kamerasına dönüştüren akıllı kılıf; derinlik, sıcaklık ve dalış süresini görüntüye ekler, dalış günlüğü tutar. 10 m su geçirmez.",
+   "videos": [
+    [
+     "hv8zZgH_R6g",
+     "Akıllı Su Geçirmez Telefon Kılıfı H1+",
+     "Sublue Korea",
+     "1:01"
+    ],
+    [
+     "DCX7jxGHj6E",
+     "Smart Waterproof Phone Case H1 Sublue",
+     "MOVESEA",
+     "2:17"
+    ],
+    [
+     "THiYsb3tUfk",
+     "Sublue H1 Smart Waterproof Case Is The Best Way To Film Underwater",
+     "Gadget Star Reviews",
+     "2:28"
+    ],
+    [
+     "rtUf23IaW2w",
+     "Filming underwater with a smartphone: Testing the Sublue H1",
+     "Monsport06",
+     "13:24"
+    ],
+    [
+     "dZliMZ7k_oc",
+     "Unboxing du boîtier smartphone Sublue H1",
+     "Sublue France",
+     "2:38"
+    ]
+   ],
+   "instagram": [],
+   "igTag": "sublueh1",
+   "faq": [
+    {
+     "q": "H1+ ile H1 arasındaki fark nedir?",
+     "a": "İkisi de 10 m su geçirmezlik, 30 fps 4K / 1080p çekim, Bluetooth kumanda ve SublueGo ile AI renk düzeltme sunar. H1+ ek olarak derinlik ve sıcaklık sensörüyle dalış süresi verisini gösterir ve dalış günlükleri oluşturur."
+    },
+    {
+     "q": "Dalış verileri videoya eklenebilir mi?",
+     "a": "Evet. Derinlik, su sıcaklığı ve aktivite süresi anlık olarak gösterilir ve fotoğraf ile videolara eklenebilir; SublueGo bu verilerle dalış günlüğü oluşturur."
+    },
+    {
+     "q": "Telefonum uyumlu mu?",
+     "a": "H1 serisi uyumlu akıllı telefonlarla çalışır. Satın almadan önce telefon modelinizi WhatsApp'tan bize yazın, kılıfa uyup uymadığını sizin için teyit edelim."
+    }
+   ]
+  },
+  {
+   "slug": "h1",
+   "name": "SUBLUE H1 Akıllı Su Geçirmez Telefon Kılıfı",
+   "short": "H1",
+   "cat": "goruntuleme",
+   "tagline": "Telefonunuzu su altı kamerasına dönüştürün.",
+   "card": "https://sublue-statics.oss-us-west-1.aliyuncs.com/sublue/static/img-webp/product-data/bg-h1.webp",
+   "imgs": [
+    "1_be47d6a9-7dea-4d1a-8a21-2925ee737829.png",
+    "https://sublue.fr/wp-content/uploads/2023/11/H1-Pic19-min-jpg.webp",
+    "https://sublue.fr/wp-content/uploads/2022/11/H1-Pic8--1024x679.png",
+    "https://sublue.fr/wp-content/uploads/2022/11/H1-plus-sublue-2-1024x577.jpg",
+    "5_1b477713-5762-4a31-9a3d-d2747ec332da.png",
+    "2_16d9936b-c6bf-436c-8f60-9a034648995a.png",
+    "2021-10-25-13-24-24-26-Canon_EOS_R6.jpg",
+    "10_10a8ad39-931f-4024-98ac-7f1840d49b4f.jpg"
+   ],
+   "intro": "Uyumlu bir akıllı telefonu sezgisel bir su altı kamerasına dönüştürmek için tasarlandı. Yüksek şeffaflıkta DURABIO™ gövde, Bluetooth kontrol ve SublueGo görüntüleme araçları.",
+   "highlights": [
+    [
+     "4K",
+     "Video"
+    ],
+    [
+     "10 m",
+     "Su geçirmezlik"
+    ],
+    [
+     "%92",
+     "Geçirgenlik"
+    ],
+    [
+     "8 saat",
+     "Kumanda kullanımı"
+    ]
+   ],
+   "features": [
+    [
+     "Su Altı Görüntüleme",
+     "30 fps 4K / 1080p video, geniş açı, zoom, selfie modu, profesyonel kontroller ve kayıt sırasında fotoğraf çekimi."
+    ],
+    [
+     "AI Renk Düzeltme",
+     "SublueGo su altı renklerini gerçek zamanlı olarak daha doğal hale getirir, sonradan düzenleme ihtiyacını azaltır."
+    ],
+    [
+     "Su İçin Üretildi",
+     "10 m su geçirmezlik, %92 kılıf geçirgenliği, BLE 5.0 kontrol, manyetik şarj ve yaklaşık 8 saat kumanda kullanımı."
+    ]
+   ],
+   "colors": [],
+   "specs": [
+    [
+     "Video",
+     "4K / 1080p, 30 fps"
+    ],
+    [
+     "Su geçirmezlik",
+     "10 m"
+    ],
+    [
+     "Geçirgenlik",
+     "%92"
+    ],
+    [
+     "Bağlantı",
+     "BLE 5.0"
+    ],
+    [
+     "Şarj",
+     "Manyetik"
+    ],
+    [
+     "Kumanda süresi",
+     "Yaklaşık 8 saat"
+    ]
+   ],
+   "buy": [],
+   "summary": "Bluetooth kumandalı akıllı su geçirmez telefon kılıfı. 4K video, AI renk düzeltme ve %92 geçirgenlik; 10 metreye kadar net su altı fotoğrafları.",
+   "videos": [
+    [
+     "THiYsb3tUfk",
+     "Sublue H1 Smart Waterproof Case Is The Best Way To Film Underwater",
+     "Gadget Star Reviews",
+     "2:28"
+    ],
+    [
+     "DCX7jxGHj6E",
+     "Smart Waterproof Phone Case H1 Sublue",
+     "MOVESEA",
+     "2:17"
+    ],
+    [
+     "rtUf23IaW2w",
+     "Filming underwater with a smartphone: Testing the Sublue H1",
+     "Monsport06",
+     "13:24"
+    ],
+    [
+     "dZliMZ7k_oc",
+     "Unboxing du boîtier smartphone Sublue H1",
+     "Sublue France",
+     "2:38"
+    ],
+    [
+     "hv8zZgH_R6g",
+     "Akıllı Su Geçirmez Telefon Kılıfı H1+",
+     "Sublue Korea",
+     "1:01"
+    ]
+   ],
+   "instagram": [],
+   "igTag": "sublueh1",
+   "faq": [
+    {
+     "q": "Kaç metreye kadar su geçirmez?",
+     "a": "10 m. Her kullanımdan önce kılıfı telefonsuz olarak kısa süre suda test etmenizi ve contaları kum ve saçtan temiz tutmanızı öneririz."
+    },
+    {
+     "q": "H1 ile H1+ arasındaki fark nedir?",
+     "a": "İkisi de 10 m su geçirmezlik, 30 fps 4K / 1080p çekim, Bluetooth kumanda ve SublueGo ile AI renk düzeltme sunar. H1+ ek olarak derinlik ve sıcaklık sensörüyle dalış süresi verisini gösterir ve dalış günlükleri oluşturur."
+    },
+    {
+     "q": "Telefonum uyumlu mu?",
+     "a": "H1 serisi uyumlu akıllı telefonlarla çalışır. Satın almadan önce telefon modelinizi WhatsApp'tan bize yazın, kılıfa uyup uymadığını sizin için teyit edelim."
+    }
+   ]
+  },
+  {
+   "slug": "bn-pro",
+   "name": "SUBLUE BN Pro",
+   "cat": "havuz",
+   "tagline": "Üstün Rota Planlama, Eşsiz Temizlik.",
+   "card": "https://sublue-statics.oss-us-west-1.aliyuncs.com/sublue/static/img-webp/product-data/bg-bnpro.webp",
+   "imgs": [
+    "1_30323c55-5e33-413d-ab50-c53214fc7811.jpg",
+    "1_7c69bda1-b4fa-43df-b6db-6d0f833d428d.jpg"
+   ],
+   "intro": "Dünyanın ilk “önce haritala, sonra temizle” havuz robotu. Kızılötesi ve ultrasonik sensörlerle havuzu GeoGuru™ AI algoritmasıyla haritalar, en verimli rotayı bulur ve temizliğe başlar.",
+   "highlights": [
+    [
+     "21 m³/saat",
+     "Emiş"
+    ],
+    [
+     "100 W",
+     "Motor"
+    ],
+    [
+     "180 dk",
+     "Çalışma süresi"
+    ],
+    [
+     "400 m²",
+     "Havuz alanı"
+    ]
+   ],
+   "features": [
+    [
+     "Havuz Haritalama ve Navigasyon",
+     "7 tür sensörü birleştiren GeoGuru™ sistemi ultrason ve kızılötesi lazer teknolojisini bir araya getirir; geleneksel robotlara göre 3 kattan fazla verimlilik."
+    ],
+    [
+     "Akıllı Tanıma, Engelden Kaçınma",
+     "Çoklu sensörler engelleri tanır, havuz duvarına zarar vermemek için önceden yavaşlar ve yön değiştirir."
+    ],
+    [
+     "Üstün Rota Planlama",
+     "Spiral temizlik rotası tekrarı ortadan kaldırır; Çift Akıllı Rota teknolojisi ve S-rota planlaması tüm havuz tiplerine uygundur."
+    ],
+    [
+     "Fırçala, Em, Filtrele: 3'ü 1 Arada",
+     "Çift ön yüksek hızlı fırça; 100 W motor 21 m³/saat emiş gücüyle 3 cm çapında taşları ve 20 cm uzunluğunda yaprakları kolayca emer."
+    ],
+    [
+     "Çift Katmanlı Filtre",
+     "70 μm'ye kadar ince parçacıkları yakalar; 4,5 L büyük kapasiteli üstten erişimli filtre sepeti."
+    ],
+    [
+     "Paletli Tekerlekler",
+     "Çift sürüş motoru ve esnek paletler 3 cm'ye kadar engelleri aşar, basamakları ve dik eğimleri temizler."
+    ],
+    [
+     "Kablosuz Tasarım",
+     "Kablo serme, dolanma ve uzunluk sınırı derdi yok; daha kompakt saklama."
+    ],
+    [
+     "Akıllı Uygulama",
+     "SUBLUE ROBOT uygulamasıyla WiFi uzaktan kontrol, gerçek zamanlı temizlik haritası, zamanlama, bildirimler ve temizlik kayıtları."
+    ],
+    [
+     "Su Hattında Park",
+     "Temizlik bittiğinde veya batarya %5'in altına düştüğünde otomatik olarak havuz kenarına yanaşır."
+    ],
+    [
+     "5 Temizlik Modu",
+     "Harita Temizliği, Zemin, Duvar, Her Yönlü ve Uzaktan Kumanda modları."
+    ],
+    [
+     "Üstün Batarya",
+     "28600 mAh lityum batarya, 180 dk çalışma; tek şarj ev havuzu için bir haftaya yeter. 3,5 saatte tam şarj."
+    ]
+   ],
+   "colors": [],
+   "specs": [
+    [
+     "Robot boyutları",
+     "38,2 × 46,3 × 25,5 cm"
+    ],
+    [
+     "Robot ağırlığı",
+     "11,5 kg"
+    ],
+    [
+     "Maksimum havuz alanı",
+     "≤400 m²"
+    ],
+    [
+     "Koruma sınıfı",
+     "IPX8"
+    ],
+    [
+     "Çalışma su derinliği",
+     "0,4-3 m"
+    ],
+    [
+     "Ortam çalışma sıcaklığı",
+     "5-45 °C"
+    ],
+    [
+     "Şamandıra kablo uzunluğu",
+     "3,3 m"
+    ],
+    [
+     "Maksimum güç",
+     "140 W"
+    ],
+    [
+     "Filtre hassasiyeti",
+     "70 μm / 180 μm"
+    ],
+    [
+     "Batarya kapasitesi",
+     "28600 mAh / 10,95 V"
+    ],
+    [
+     "Çalışma süresi",
+     "Güçlü: 3 saat · ECO (sadece zemin): 7 saat"
+    ],
+    [
+     "Pompa debisi",
+     "21 m³/saat"
+    ],
+    [
+     "Şarj süresi",
+     "Yaklaşık 3,5 saat"
+    ],
+    [
+     "Filtre kutusu",
+     "4,5 L"
+    ]
+   ],
+   "buy": [],
+   "summary": "Önce haritalayıp sonra temizleyen kablosuz havuz robotu. 21 m³/saat emiş, paletli tekerlekler, 5 temizlik modu ve 400 m²'ye kadar havuzlar için 3 saat çalışma.",
+   "videos": [
+    [
+     "GpTbRkUeq_I",
+     "SUBLUE BN Pro Achieves Next-Level Pool Cleaning!",
+     "SUBLUE",
+     "0:17"
+    ],
+    [
+     "4YgprL79WDg",
+     "Dive into the future of pool cleaning with the BlueNexus Pro!",
+     "SUBLUE",
+     "3:27"
+    ],
+    [
+     "1mTaCDVecVk",
+     "SUBLUE BN Pro Cordless Robotic Pool Vacuum Cleaner Review",
+     "Stuart Dunn",
+     "4:09"
+    ],
+    [
+     "TUEV9RlbrD8",
+     "SUBLUE BN Pro — Intelligent Navigation and Path Planning",
+     "JKT Reviews",
+     "4:47"
+    ],
+    [
+     "uDPXORqVeJs",
+     "SUBLUE BN Pro Pool Robotic Cleaner — Mapping",
+     "Vimily",
+     "3:54"
+    ],
+    [
+     "KOSZ-f5_S1s",
+     "Sublue BlueNexus Pro Ultimate Pool Robotic Vacuum",
+     "Shane Starnes",
+     "7:03"
+    ],
+    [
+     "hOw-3F4oDeA",
+     "Sublue BN Pro Pool Cleaner (Korea)",
+     "Sublue Korea",
+     "1:56"
+    ],
+    [
+     "fki4y6d7AoU",
+     "Sublue BN Pro Review — Great for Larger Pools",
+     "JKT Reviews",
+     "1:38"
+    ]
+   ],
+   "instagram": [],
+   "igTag": "subluebnpro",
+   "faq": [
+    {
+     "q": "Hangi büyüklükteki havuzlar için uygun?",
+     "a": "400 m²'ye kadar havuzlar ve 0,4–3 m su derinliği için. Güçlü modda 3 saat, yalnızca zemini temizleyen ECO modda 7 saate kadar çalışır."
+    },
+    {
+     "q": "BlueNexus ile farkı nedir?",
+     "a": "BN Pro 400 m²'ye kadar havuzları temizler (BlueNexus 200 m²), emişi daha yüksektir (21 m³/saat; BlueNexus'ta 17 m³/saat) ve 7 saate kadar çalışan ECO moduna sahiptir. İkisi de havuzu haritalayıp temizlik rotası planlar."
+    },
+    {
+     "q": "Filtre ne sıklıkla temizlenmeli?",
+     "a": "Her çalışmadan sonra 4,5 L'lik filtre sepetini boşaltıp tatlı suyla durulayın. 70 μm ve 180 μm filtre seçenekleri vardır; yaprak döneminde 180 μm filtre daha geç tıkanır."
+    }
+   ]
+  },
+  {
+   "slug": "bluenexus",
+   "name": "SUBLUE BlueNexus",
+   "cat": "havuz",
+   "tagline": "Kablosuz, Akıllı ve Kusursuz Temizlik.",
+   "card": "https://sublue-statics.oss-us-west-1.aliyuncs.com/sublue/static/img-webp/product-data/bg-bn.webp",
+   "imgs": [],
+   "intro": "Gerçek akıllı rota planlamasıyla hiçbir köşeyi kirli bırakmayın. Bırakın işi BlueNexus yapsın, siz zahmetsizce tertemiz bir havuzun keyfini çıkarın.",
+   "highlights": [
+    [
+     "17 m³/saat",
+     "Emiş"
+    ],
+    [
+     "12",
+     "Sensör"
+    ],
+    [
+     "180 dk",
+     "Çalışma süresi"
+    ],
+    [
+     "200 m²",
+     "Havuz alanı"
+    ]
+   ],
+   "features": [
+    [
+     "Kablosuz Tasarım",
+     "Kablo olmadığı için saklama hacmi azalır; dolanma, düğümlenme ve kablo uzunluğu sınırı derdi ortadan kalkar."
+    ],
+    [
+     "GEOGURU™ Su Altı Haritalama",
+     "Sektörün ilk entegre ultrasonik ve lazer sensörü, santimetre düzeyinde haritalama hassasiyeti. 7 türde 12 sensör ile havuzun tamamını otonom haritalar."
+    ],
+    [
+     "WSLAM Navigasyon",
+     "Kendi geliştirdiği su altı konumlandırma algoritması en uygun temizlik rotasını planlar; spiral rota eksiksiz kapsama sağlar."
+    ],
+    [
+     "Süper Emiş",
+     "100 W yüksek performanslı motor, 17 m³/saat temizlik hızı ve siklon vakum teknolojisi."
+    ],
+    [
+     "4,5 L Filtre Bölmesi",
+     "180 mikron yüksek hassasiyetli filtre ile küçük kalıntıları yakalar."
+    ],
+    [
+     "Her Havuza Uyum",
+     "Vinil, fayans, beton ve fiberglas yüzeyler; duvar, basamak ve su hattı temizliği."
+    ],
+    [
+     "5 Temizlik Modu",
+     "Akıllı, Zemin, Duvar, Her Yönlü ve Uzaktan Kumanda modları."
+    ],
+    [
+     "Güvenli Lityum Batarya",
+     "28600 mAh dahili batarya, 180 dakikaya kadar çalışma, yaklaşık 3,5 saat şarj; tek şarj bir haftalık havuz temizliğine yeter."
+    ],
+    [
+     "Akıllı Uygulama ve OTA",
+     "Sublue Robot uygulamasıyla WiFi uzaktan kontrol; OTA güncellemelerle sürekli gelişen özellikler."
+    ]
+   ],
+   "colors": [],
+   "specs": [
+    [
+     "Robot boyutları",
+     "38,2 × 46,3 × 25,5 cm"
+    ],
+    [
+     "Robot ağırlığı",
+     "11,5 kg"
+    ],
+    [
+     "Maksimum havuz alanı",
+     "≤200 m²"
+    ],
+    [
+     "Koruma sınıfı",
+     "IPX8"
+    ],
+    [
+     "Çalışma su derinliği",
+     "0,4-3 m"
+    ],
+    [
+     "Maksimum güç",
+     "140 W"
+    ],
+    [
+     "Filtre hassasiyeti",
+     "180 μm (70 μm opsiyonel)"
+    ],
+    [
+     "Batarya kapasitesi",
+     "28600 mAh / 10,95 V"
+    ],
+    [
+     "Çalışma süresi",
+     "3 saat"
+    ],
+    [
+     "Pompa debisi",
+     "17 m³/saat"
+    ],
+    [
+     "Şarj süresi",
+     "Yaklaşık 3,5 saat"
+    ],
+    [
+     "Filtre kutusu",
+     "4,5 L"
+    ]
+   ],
+   "buy": [],
+   "summary": "12 sensörlü, santimetre hassasiyetinde haritalama yapan kablosuz havuz robotu. 17 m³/saat emiş, spiral rota ve 200 m²'ye kadar havuzlar için 3 saat çalışma.",
+   "videos": [
+    [
+     "c-YZCyJVHVE",
+     "Meet The BlueNexus, The Future Of Pool Cleaners",
+     "SUBLUE",
+     "2:42"
+    ],
+    [
+     "RXYP-Uxlusg",
+     "BlueNexus operates very differently from a conventional pool cleaner",
+     "SUBLUE",
+     "1:01"
+    ],
+    [
+     "Tb6KmgH9ZHY",
+     "BlueNexus' smart cleaning mode",
+     "SUBLUE",
+     "2:01"
+    ],
+    [
+     "Dx091ERXNPU",
+     "With BlueNexus, embrace the future of pool care",
+     "SUBLUE",
+     "3:03"
+    ],
+    [
+     "yZ7vq8HmO6s",
+     "Sublue BlueNexus Review: Revolutionary Pool Cleaning Robot!",
+     "TechMagnet",
+     "19:12"
+    ],
+    [
+     "qr4cmV5y0_M",
+     "Introducing: Sublue BlueNexus Robotic Pool Cleaner",
+     "The Traveling Merman",
+     "4:10"
+    ],
+    [
+     "4lsW9Fpdyhk",
+     "SUBLUE BlueNexus — Geoguru Pool Mapping Technology",
+     "Shopping with Amy",
+     "7:12"
+    ],
+    [
+     "OCAiQEFgxXY",
+     "SUBLUE BLUE NEXUS ROBOTIC POOL CLEANER REVIEW",
+     "NRG SPORTS",
+     "10:36"
+    ]
+   ],
+   "instagram": [],
+   "igTag": "sublue",
+   "faq": [
+    {
+     "q": "Hangi havuzlarda kullanılır?",
+     "a": "200 m²'ye kadar ve 0,4–3 m derinlikteki havuzlarda; vinil, fayans, beton ve fiberglas yüzeylerde. Zemin, duvar, basamak ve su hattını temizler."
+    },
+    {
+     "q": "Kablo gerekiyor mu?",
+     "a": "Hayır, kablosuzdur. 28600 mAh dahili bataryasıyla 3 saate kadar çalışır ve yaklaşık 3,5 saatte şarj olur; dolanan kablo derdi yoktur."
+    },
+    {
+     "q": "BN Pro ile farkı nedir?",
+     "a": "BN Pro daha büyük havuzlar (400 m²'ye kadar) ve daha uzun çalışma (ECO modda 7 saat) için tasarlanmıştır; emişi de daha yüksektir (21 m³/saat). Konut havuzlarının çoğu için BlueNexus yeterlidir."
+    }
+   ]
+  }
+ ],
+ "instagramGeneral": [
+  "https://www.instagram.com/sublueturkey/reel/DflqWJaNWLv/",
+  "https://www.instagram.com/sublueturkey/reel/Df1VzC5t50j/",
+  "https://www.instagram.com/sublueturkey/reel/DW28tA-DLHs/",
+  "https://www.instagram.com/sublueturkey/reel/DftcgDVN3eq/"
+ ]
+}

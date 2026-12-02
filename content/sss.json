@@ -1,0 +1,140 @@
+{
+ "_aciklama": "Sıkça sorulan sorular: gruplar ve soru/cevaplar. Sayfa ve Google FAQ verisi buradan üretilir.",
+ "groups": [
+  {
+   "name": "Ürün seçimi",
+   "items": [
+    {
+     "q": "Hangi SUBLUE scooter bana uygun?",
+     "a": "Kullanım alanınıza göre seçim yapmanızı öneririz. Tekne ve yat sahipleri için pump-jet itkili VAPOR (10 km/s) ve VAPOR Pro (12 km/s, çift batarya) en güçlü seçeneklerdir. Serbest dalış, şnorkel ve su altı çekimi için çift motorlu, 2 m/s hıza ulaşan ve kamera montajlı Navbow; derinlik, pusula ve sıcaklık verisi ile derinlik alarmı isteyenler için Navbow+ öne çıkar. Aile tatilleri ve havuz için 3,5 kg civarındaki Mix ve MixPro; çocuklar ve yeni başlayanlar için yüzme tahtası formundaki Swii ile iki hızlı Hagul EZ idealdir. Ana sayfadaki Model Bulucu'yu kullanabilir veya Karşılaştırma sayfasında tüm değerleri yan yana görebilirsiniz."
+    },
+    {
+     "q": "VAPOR ile VAPOR Pro arasındaki fark nedir?",
+     "a": "Her ikisi de pump-jet itkili, 40 m derinliğe dayanıklı ve 60 dakikaya kadar çalışan amiral gemisi modellerdir. VAPOR Pro'da en yüksek hız 12 km/s'ye (VAPOR'da 10 km/s), itki 249 N'a (VAPOR'da 210 N) çıkar; dört hız modu sunar ve çift 384,8 Wh batarya ile gelir. VAPOR ise üç hız modu ve tek batarya ile daha uygun bir başlangıç noktasıdır."
+    },
+    {
+     "q": "Navbow ile Navbow+ arasındaki fark nedir?",
+     "a": "İki model aynı gövde, hız (1 / 1,5 / 2 m/s), 137 N itki ve 60 dakika çalışma süresine sahiptir. Navbow+ ek olarak dahili pusula, derinlik ve sıcaklık sensörleri, uygulamaya kaydedilen dalış verileri, ayarlanabilir titreşimli derinlik alarmı ve kutudan çıkan 2 saatlik hızlı şarj cihazı sunar."
+    },
+    {
+     "q": "Mix ile MixPro arasındaki fark nedir?",
+     "a": "Mix 2026 iki hız modu (1,2 / 1,6 m/s) ve 45 dakikaya kadar çalışma süresi sunar; havuz ve plaj için hafif ve kolaydır. MixPro 2026 üç hız modu (1,2 / 1,5 / 1,8 m/s), 60 dakikaya kadar çalışma süresi ve daha geniş kullanım alanı sunar. İkisi de 40 m derinliğe dayanıklıdır ve 122 Wh çıkarılabilir batarya kullanır."
+    },
+    {
+     "q": "Çocuklar SUBLUE scooter kullanabilir mi?",
+     "a": "Swii, yüksek yüzerlikli yüzme tahtası formu, 0,6 / 1,0 m/s'lik iki yumuşak hız modu ve SublueGo uygulamasındaki çocuk kilidi ile çocuklar ve yüzme öğrenenler için tasarlanmıştır. Hagul EZ ise düğmelerden biri bırakıldığında anında duran çift düğme sistemiyle yeni başlayanlar için uygundur. Çocukların her zaman bir yetişkin gözetiminde kullanmasını öneririz."
+    }
+   ]
+  },
+  {
+   "name": "Satın alma, kargo ve teslimat",
+   "items": [
+    {
+     "q": "Nasıl satın alabilirim?",
+     "a": "Stokta olan ürünlerde “Satın Al” düğmesi sizi sualtiscooter.com'daki ilgili ürüne veya modelin stoktaki tüm renk ve paket seçeneklerinin listelendiği sayfaya yönlendirir; sipariş ve ödeme orada güvenle tamamlanır. Stokta olmayan ürünler için “WhatsApp'tan Talep Et” düğmesiyle bize yazabilirsiniz."
+    },
+    {
+     "q": "Kargo ne kadar sürer?",
+     "a": "Türkiye'nin her yerine aynı gün kargo yapılır. Siparişiniz aynı gün kargoya teslim edilir; teslim süresi bulunduğunuz şehre ve kargo firmasına göre değişir."
+    },
+    {
+     "q": "İzmir'de aynı gün teslimat var mı?",
+     "a": "Evet. İzmir Bornova, Bayraklı, Karşıyaka, Çiğli, Konak ve Buca'ya aynı gün teslimat yapılır. Diğer ilçeler için WhatsApp'tan bize yazabilirsiniz."
+    },
+    {
+     "q": "Ürün stokta yoksa ne yapmalıyım?",
+     "a": "Ürün sayfasındaki “WhatsApp'tan Talep Et” düğmesiyle bize yazın; ürün stoğa girdiğinde size haber verelim ve tahmini temin süresini paylaşalım."
+    },
+    {
+     "q": "İade ve değişim nasıl yapılır?",
+     "a": "İade ve değişim talepleri, siparişin verildiği sualtiscooter.com üzerindeki Arıza / İade Formu ile iletilir. Süreçle ilgili sorularınız için WhatsApp hattımıza yazabilirsiniz."
+    }
+   ]
+  },
+  {
+   "name": "Garanti ve servis",
+   "items": [
+    {
+     "q": "Garanti süresi ne kadar?",
+     "a": "Tüm ürünlerimiz 2 yıl resmi dağıtıcı garantilidir. Garanti, Sublue Türkiye Dağıtıcısı Erke Marine güvencesiyle sağlanır."
+    },
+    {
+     "q": "Servis ve teknik destek için kime başvurmalıyım?",
+     "a": "Bakım, onarım, yedek parça ve garanti işlemleri için menüdeki “Servis” bağlantısından yetkili servise ulaşabilirsiniz. Hızlı ön bilgi için WhatsApp hattımıza (+90 532 171 48 64) yazabilirsiniz."
+    },
+    {
+     "q": "Yedek batarya ve aksesuar bulabilir miyim?",
+     "a": "Evet. VAPOR / VAPOR Pro, Navbow / Navbow+ ve Mix / MixPro yedek bataryaları ile şarj cihazı, sırt çantası ve çekim aksesuarlarını Aksesuarlar sayfasında bulabilirsiniz. Stokta olmayan aksesuarlar için WhatsApp'tan talep bırakabilirsiniz."
+    }
+   ]
+  },
+  {
+   "name": "Kullanım ve bakım",
+   "items": [
+    {
+     "q": "Scooter'lar ne kadar derine inebilir?",
+     "a": "VAPOR Pro, VAPOR, Navbow, Navbow+, MixPro ve Mix 40 metreye kadar derinlikte kullanılabilir. Hagul EZ 15 metreye kadar derinlik için tasarlanmıştır. Swii yüzey ve havuz kullanımı içindir. Navbow+ ve VAPOR serisinde derinlik uyarıları sınırı aşmadan önce sizi uyarır."
+    },
+    {
+     "q": "Deniz suyunda kullandıktan sonra bakım nasıl yapılır?",
+     "a": "Her kullanımdan sonra ürünü tatlı suyla durulamanızı, pervane ve ızgara bölgesindeki kum ve yosunları temizlemenizi, ardından gölgede kurutmanızı öneririz. VAPOR ve VAPOR Pro'da SUBLUE uygulamasındaki tek dokunuşla Otomatik Temizleme özelliği tuz ve kalıntıları kendiliğinden temizler. Ürün sayfalarındaki bakım videolarında adım adım anlatım bulabilirsiniz."
+    },
+    {
+     "q": "Kamera takabilir miyim?",
+     "a": "Navbow ve Navbow+ üzerinde aksiyon kamerası, ışık ve şamandıra takılabilen iki adet 1/4\"-20 montaj noktası vardır; fotoğraf taban plakası ve aksesuar kitiyle daha gelişmiş düzenekler kurabilirsiniz. Mix ve MixPro aksiyon kamerası montajını destekler. Telefonunuzla çekim için H1 ve H1+ su geçirmez kılıfları 10 metreye kadar 4K video çeker."
+    },
+    {
+     "q": "Scooter elimden kaçarsa batar mı?",
+     "a": "VAPOR ve VAPOR Pro pozitif yüzerliğe sahiptir; bırakıldığında yüzeye çıkar. Mix ve MixPro çıkarılabilir şamandıra ile pozitif yüzerlik sağlar. Tüm modellerde kayıp önleyici güvenlik ipini kullanmanızı öneririz."
+    }
+   ]
+  },
+  {
+   "name": "Batarya ve şarj",
+   "items": [
+    {
+     "q": "Bir şarjla ne kadar kullanılır?",
+     "a": "VAPOR, VAPOR Pro, Navbow, Navbow+ ve MixPro'da 60 dakikaya kadar; Mix 2026'da 45 dakikaya kadar; Hagul EZ'de aralıklı kullanımda 50 dakikaya kadar; Swii'de batarya tipine göre 30–45 dakika. Süre seçilen hız moduna, akıntıya ve kullanıcının ağırlığına göre değişir; uzun dalışlar için yedek batarya önerilir."
+    },
+    {
+     "q": "Şarj süresi ne kadar?",
+     "a": "VAPOR / VAPOR Pro hızlı şarjla yaklaşık 1 saatte %85'e, 1,5 saatte %100'e; standart şarjla 3 saatte dolar. Navbow serisi 2 saatlik hızlı şarjı destekler (Navbow+ ile birlikte gelir), standart şarjla yaklaşık 3,5 saattir. Mix / MixPro hızlı şarjla yaklaşık 2 saat, Hagul EZ yaklaşık 2,5 saat, havuz robotları yaklaşık 3,5 saattir."
+    },
+    {
+     "q": "Uçakta yanımda götürebilir miyim?",
+     "a": "Navbow serisinin bataryası havayolu kurallarına uygun, kabin bagajında taşınacak şekilde tasarlanmıştır. Ancak 158 Wh bataryalar için birçok havayolu önceden onay ister; yolculuktan önce mutlaka havayolunuzun lityum batarya kurallarını kontrol edin. Bataryayı kabin bagajında, kutup uçları korumalı olarak taşıyın."
+    }
+   ]
+  },
+  {
+   "name": "Havuz robotları",
+   "items": [
+    {
+     "q": "Havuz robotları hangi havuzlara uygun?",
+     "a": "BN Pro 400 m²'ye, BlueNexus 200 m²'ye kadar havuzlar için önerilir. Her ikisi de 0,4–3 m su derinliğinde çalışır; vinil, fayans, beton ve fiberglas yüzeylerde zemin, duvar ve su hattını temizler. Tuzlu su havuzlarında BN Pro için opsiyonel ağırlık gerekir."
+    },
+    {
+     "q": "Robotun kablosu var mı, nasıl çıkarılır?",
+     "a": "BN Pro ve BlueNexus tamamen kablosuzdur; dolanma veya kablo uzunluğu sınırı yoktur. Temizlik bittiğinde ya da batarya %5'in altına düştüğünde havuz duvarına yanaşır, tek düğmeyle su hattına tırmanarak kolayca alınır."
+    },
+    {
+     "q": "Tek şarj kaç temizliğe yeter?",
+     "a": "Üretici verilerine göre 28600 mAh batarya, haftada 3 kez yapılan ev havuzu temizliği için yaklaşık bir hafta yeter. BN Pro güçlü modda 3 saat, yalnızca zemin ECO modunda 7 saate kadar çalışır."
+    }
+   ]
+  },
+  {
+   "name": "İletişim",
+   "items": [
+    {
+     "q": "Çalışma saatleriniz nedir?",
+     "a": "Hafta İçi 09.00-17.00. WhatsApp'tan bu saatler dışında da yazabilirsiniz; ilk mesai saatinde dönüş yapılır."
+    },
+    {
+     "q": "Mağazanızı ziyaret edebilir miyim?",
+     "a": "Adresimiz: Mansuroğlu Mah. 288 Sokak No:31A, Bayraklı / İzmir. Ziyaret öncesinde ürünün stokta olduğundan emin olmak için WhatsApp'tan (+90 532 171 48 64) bilgi almanızı öneririz. Yol tarifi İletişim sayfasında."
+    }
+   ]
+  }
+ ]
+}
