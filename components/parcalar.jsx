@@ -98,7 +98,7 @@ export function Shell({ cat, waMsg = 'Merhaba, SUBLUE ürünleri hakkında bilgi
         <button type="button" className="totop" aria-label="Yukarı çık">↑</button>
         <div className="ck" role="dialog" aria-live="polite" aria-label="Çerez tercihleri" hidden>
           <div className="ck-in">
-            <div><b>Çerezler</b><p>Sitemiz temel işlevler için zorunlu çerezleri; Instagram, Google Haritalar ve YouTube gibi harici içerikler ile anonim ziyaret istatistikleri (Google Analytics) için ise yalnızca onay verirseniz üçüncü taraf çerezlerini kullanır. Ayrıntılar: <a className="ck-l" href="/cerez-politikasi">Çerez Politikası</a></p></div>
+            <div><b>Çerezler</b><p>Zorunlu çerezler kullanıyoruz. YouTube, Instagram, harita ve anonim istatistik çerezleri yalnızca onayınızla yüklenir. <a className="ck-l" href="/cerez-politikasi">Çerez Politikası</a></p></div>
             <div className="ck-b"><button type="button" className="btn ck-all">Tümünü Kabul Et</button><button type="button" className="btn btn-ghost2 ck-nec">Yalnızca Zorunlu</button></div>
           </div>
         </div>

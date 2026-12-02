@@ -408,3 +408,11 @@ dl.gloss dt{font-weight:800;padding-right:16px}
 .cta .vstock,.cta .vqty,.cta .voos,.cta .note{text-align:center}
 .cta .vbox .trust{max-width:none}
 .cta .vnotify{text-align:left}
+/* v12 — çerez onayı küçük ve sade (tüm ekranlar) */
+.ck{left:12px;right:12px;bottom:12px}
+.ck-in{max-width:720px;padding:10px 14px;gap:14px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.28)}
+.ck-in b{font-size:12.5px;margin-right:6px}.ck-in p{display:inline;font-size:12px;line-height:1.45;margin:0}
+.ck-b{gap:6px}.ck-b .btn{padding:7px 12px;font-size:12px;border-radius:8px;min-height:0}
+@media(max-width:760px){.ck{left:8px;right:8px;bottom:8px}.ck-in{flex-direction:column;align-items:stretch;gap:8px;padding:9px 12px}.ck-in p{font-size:11.5px}.ck-b .btn{flex:1;padding:8px 10px}}
+.ck-in>div:first-child{font-size:12px;line-height:1.4}.ck-in a.ck-l{font-size:inherit;padding:0;display:inline}
+@media(max-width:1100px){body:has(.ck:not([hidden])) .wa-float{bottom:84px}}@media(max-width:760px){body:has(.ck:not([hidden])) .wa-float{bottom:128px}}
