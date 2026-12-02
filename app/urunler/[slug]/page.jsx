@@ -25,13 +25,14 @@ export default async function Urun({ params }) {
   const p = cat.PM[slug];
   if (!p) notFound();
 
-  const gal = p.imgs.length ? p.imgs.map(img) : [img(p.card)];
+  // galeri: büyük görsel 1600 px, küçük önizleme 160 px, büyütme penceresi 2400 px
+  const gal = (p.imgs.length ? p.imgs : [p.card]).map((u) => ({ main: img(u, 1600), thumb: img(u, 160), zoom: img(u, 2400) }));
   const vs = cat.VARIANTS[p.slug];
   const rel = cat.PRODUCTS.filter((q) => q.cat === p.cat && q.slug !== p.slug);
   const ins = cat.isIn(p);
   const nv = (p.videos || []).length;
 
-  const pld = { '@context': 'https://schema.org', '@type': 'Product', name: p.name, brand: { '@type': 'Brand', name: 'SUBLUE' }, description: p.intro, category: CATN[p.cat], image: gal.slice(0, 3) };
+  const pld = { '@context': 'https://schema.org', '@type': 'Product', name: p.name, brand: { '@type': 'Brand', name: 'SUBLUE' }, description: p.intro, category: CATN[p.cat], image: gal.slice(0, 3).map((g) => g.main) };
   if (vs) {
     pld.offers = vs.map((v) => ({ '@type': 'Offer', name: v.n, url: v.u, price: v.p.toFixed(2), priceCurrency: 'TRY',
       availability: 'https://schema.org/' + (v.s ? 'InStock' : 'OutOfStock'), seller: { '@type': 'Organization', name: 'Su Altı Scooter (Batı Teknoloji)' } }));
@@ -68,8 +69,9 @@ export default async function Urun({ params }) {
       </section>
       <section className="wrap pd">
         <div className="gal">
-          <img id="main-img" className="zoomable" src={gal[0]} alt={p.name} title="Büyütmek için tıklayın" />
-          <div className="thumbs">{gal.length > 1 && gal.map((u, i) => <img key={u + i} src={u} alt={`${p.name} görsel ${i + 1}`} />)}</div>
+          <img id="main-img" className="zoomable" src={gal[0].main} alt={p.name} title="Büyütmek için tıklayın" data-zoom={gal[0].zoom} />
+          <div className="thumbs">{gal.length > 1 && gal.map((g, i) => (
+            <img key={i} src={g.thumb} data-full={g.main} data-zoom={g.zoom} loading={i > 5 ? 'lazy' : undefined} width="72" height="72" alt={`${p.name} görsel ${i + 1}`} />))}</div>
         </div>
         <div className="info">
           <div className="hl">{p.highlights.map(([a, b], i) => <div key={i}><Ic n={pickIcon(b + ' ' + a)} size={28} /><b>{a}</b><span>{b}</span></div>)}</div>

@@ -18,6 +18,7 @@ import manifest from '../app/manifest.js';
 import * as Fiyat from '../app/api/fiyat/route.js';
 import * as Talep from '../app/api/talep/route.js';
 import * as Saglik from '../app/saglik/route.js';
+import * as Gorsel from '../app/api/gorsel/route.js';
 import { middleware, config as mwConfig } from '../middleware.js';
 import { wrapRequest } from './shim/next-server.js';
 import { calls as revalidateCalls } from './shim/next-cache.js';
@@ -60,4 +61,4 @@ export async function renderRoute(mod, params, { notFoundPage = false } = {}) {
 
 export async function renderNotFound() { return renderRoute(NF, {}); }
 
-export { sitemap, robots, manifest, Fiyat, Talep, Saglik, middleware, mwConfig, wrapRequest, revalidateCalls, register, Urun, Reh };
+export { sitemap, robots, manifest, Fiyat, Talep, Saglik, Gorsel, middleware, mwConfig, wrapRequest, revalidateCalls, register, Urun, Reh };

@@ -23,7 +23,7 @@ export default function Home() {
     <Shell cat={cat}>
       <section className="hero">
         {hero.map((p) => (
-          <a key={p.slug} className="slide" href={`/urunler/${p.slug}`} style={{ backgroundImage: `url('${img(p.hero || p.imgs[0])}')` }}>
+          <a key={p.slug} className="slide" href={`/urunler/${p.slug}`} style={{ backgroundImage: `url('${img(p.hero || p.imgs[0], 2000)}')` }}>
             <div><small>{CATN[p.cat]}</small><h2>{p.name}</h2><p>{p.tagline}</p><span className="btn">Keşfet</span></div>
           </a>
         ))}

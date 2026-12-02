@@ -106,16 +106,16 @@
   var main = document.getElementById('main-img');
   if (main) {
     var thumbs = Array.prototype.slice.call(document.querySelectorAll('.thumbs img'));
-    var srcs = thumbs.length ? thumbs.map(function (t) { return t.src; }) : [main.src];
+    var srcs = thumbs.length ? thumbs.map(function (t) { return t.dataset.zoom || t.dataset.full || t.src; }) : [main.dataset.zoom || main.src];
     var cur = 0;
-    thumbs.forEach(function (t, i) { t.addEventListener('click', function () { cur = i; main.src = t.src; }); });
+    thumbs.forEach(function (t, i) { t.addEventListener('click', function () { cur = i; main.src = t.dataset.full || t.src; }); });
     var lb = document.createElement('div');
     lb.className = 'lb'; lb.hidden = true;
     lb.innerHTML = '<button class="lb-x" aria-label="Kapat">×</button><button class="lb-p" aria-label="Önceki">‹</button><img alt=""><button class="lb-n" aria-label="Sonraki">›</button>';
     document.body.appendChild(lb);
     var im = lb.querySelector('img');
     var set = function (i) { cur = (i + srcs.length) % srcs.length; im.src = srcs[cur]; };
-    var open = function () { set(srcs.indexOf(main.src) >= 0 ? srcs.indexOf(main.src) : cur); lb.hidden = false; };
+    var open = function () { set(cur); lb.hidden = false; };
     var close = function () { lb.hidden = true; };
     main.addEventListener('click', open);
     lb.querySelector('.lb-x').addEventListener('click', close);

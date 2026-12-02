@@ -65,7 +65,7 @@ export function server(H, pages, dir) {
         const rw = mw.headers.get('x-middleware-rewrite');
         if (rw) { pathname = new URL(rw).pathname; request = H.wrapRequest(new Request(rw, { method: request.method, headers, body: ['GET', 'HEAD'].includes(nreq.method) ? undefined : body })); }
       }
-      const route = { '/api/fiyat': H.Fiyat, '/api/talep': H.Talep, '/saglik': H.Saglik }[pathname];
+      const route = { '/api/fiyat': H.Fiyat, '/api/talep': H.Talep, '/api/gorsel': H.Gorsel, '/saglik': H.Saglik }[pathname];
       if (route) {
         const fn = route[nreq.method];
         if (!fn) return sendResp(new Response('İzin verilmeyen yöntem', { status: 405 }));

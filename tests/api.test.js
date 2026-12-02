@@ -10,11 +10,13 @@ import { bundle, prerender, server } from './onizleme.mjs';
 let feedSrv, smtpSrv, app, BASE, dataDir, H; const mails = [];
 before(async () => {
   const { li, m2 } = feeds();
-  feedSrv = http.createServer((q, s) => { const b = q.url.includes('local_inventory') ? li : q.url.includes('merchant2') ? m2 : null; s.writeHead(b ? 200 : 404); s.end(b || ''); });
+  feedSrv = http.createServer((q, s) => {
+    if (q.url.startsWith('/products.json')) { s.writeHead(200, { 'Content-Type': 'application/json' }); return s.end(JSON.stringify({ products: [] })); }
+    const b = q.url.includes('local_inventory') ? li : q.url.includes('merchant2') ? m2 : null; s.writeHead(b ? 200 : 404); s.end(b || ''); });
   await new Promise((r) => feedSrv.listen(0, '127.0.0.1', r));
   smtpSrv = smtpServer(mails); await new Promise((r) => smtpSrv.listen(0, '127.0.0.1', r));
   dataDir = tmp();
-  Object.assign(process.env, { DATA_DIR: dataDir, SUBLUE_KEY: KEY, NO_PRICE_TIMER: '1', FEED_BASE: `http://127.0.0.1:${feedSrv.address().port}`,
+  Object.assign(process.env, { DATA_DIR: dataDir, SUBLUE_KEY: KEY, NO_PRICE_TIMER: '1', FEED_BASE: `http://127.0.0.1:${feedSrv.address().port}`, STORE_BASE: `http://127.0.0.1:${feedSrv.address().port}`,
     SMTP_HOST: '127.0.0.1', SMTP_PORT: String(smtpSrv.address().port), SMTP_PLAIN: '1', SMTP_USER: 'kullanici', SMTP_PASS: 'sifre' });
   H = await bundle();
   const dir = path.join(tmp(), 'site');
@@ -78,4 +80,13 @@ test('/api/talep: stok bildirimi formu (13 senaryo) + CSV + e-posta', async () =
   assert.match(csv, /xAyşe/); assert.ok(!/Bot/.test(csv)); assert.ok(!/<script>/.test(csv));
   await new Promise((r) => setTimeout(r, 300));
   assert.ok(mails.some((m) => /Telefon: 05321714864/.test(m) && /wa\.me\/905321714864/.test(m)), 'e-posta SMTP ile gitmeli');
+});
+
+test('/api/gorsel: yetki, rapor, hemen kontrol', async () => {
+  assert.strictEqual((await req('/api/gorsel?durum=yanlis')).status, 403);
+  assert.strictEqual((await req('/api/gorsel?kontrol=yanlis')).status, 403);
+  assert.match(await (await req('/api/gorsel?durum=' + KEY)).text(), /henüz yapılmadı/);
+  const r = await req('/api/gorsel?kontrol=' + KEY);
+  assert.strictEqual(r.status, 200);
+  assert.match(await r.text(), /Kontrol edilen adres : \d+/);
 });

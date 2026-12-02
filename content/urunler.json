@@ -39,19 +39,18 @@
    "name": "SUBLUE VAPOR Pro",
    "cat": "amiral",
    "tagline": "Yat Maceraları, Bir Üst Seviyede.",
-   "card": "https://sublue-statics.oss-us-west-1.aliyuncs.com/sublue/static/img-webp/product-data/bg-vaporpro.webp",
+   "card": "Sublue-Product-Photos-75_cf39e93c-4d4a-4963-a864-8b058c410a82.jpg",
    "imgs": [
-    "vaporpro.webp",
-    "https://sublue.fr/wp-content/uploads/2026/08/Capture-decran-2026-08-14-a-11.47.16-1536x1020.png",
-    "https://sublue.fr/wp-content/uploads/2026/08/Capture-decran-2026-08-14-a-11.47.54-1024x636.png",
-    "https://sublue.fr/wp-content/uploads/2026/08/Capture-decran-2026-08-14-a-11.48.18-1024x724.png",
-    "https://sublue.fr/wp-content/uploads/2026/08/Capture-decran-2026-08-14-a-11.52.24-1024x706.png",
-    "https://sublue.fr/wp-content/uploads/2026/08/Capture-decran-2026-08-14-a-11.53.22-1024x760.png",
-    "https://sublue.fr/wp-content/uploads/2026/08/sublue-vapor-pro-azure-silver-studio.jpg",
-    "vaporpro_004e538a-3a1f-47de-87b8-7cc0330a5f23.webp",
+    "xx1.png",
+    "xx2.png",
     "14_7844adc3-34a9-410f-bd23-6d974d49150f.jpg",
+    "13_cf7f1add-9669-4988-9054-b83ceb0f29e5.jpg",
     "Sublue-Product-Photos-75_cf39e93c-4d4a-4963-a864-8b058c410a82.jpg",
-    "Sublue-Product-Photos-57.jpg"
+    "SublueMayDrone-01.jpg",
+    "Sublue-Product-Photos-28_b1a0b2d7-ffcd-4186-9fa7-ffb0964b8475.jpg",
+    "Sublue-May-Underwater-15.jpg",
+    "Sublue-May-Underwater-23.jpg",
+    "Sublue-May-Underwater-04.jpg"
    ],
    "intro": "SUBLUE'nun pump-jet teknolojili amiral gemisi. 12 km/s hız, 249 N itki ve tek elle taşınabilen 8,7 kg gövde ile yat ve tekne maceralarına profesyonel güç getirir.",
    "highlights": [
@@ -153,7 +152,7 @@
     ]
    ],
    "buy": [],
-   "hero": "https://sublue.fr/wp-content/uploads/2026/08/Capture-decran-2026-08-14-a-11.47.16-1536x1020.png",
+   "hero": "SublueMayDrone-01.jpg",
    "summary": "Pump-jet itkili amiral gemisi. 12 km/s hız, 249 N itki ve çift 384,8 Wh batarya ile yatlarda ve açık denizde profesyonel performans; 8,7 kg gövdesi tek elle taşınır.",
    "modes": [
     [
@@ -223,27 +222,28 @@
      "q": "Bir şarjla ne kadar kullanılır, şarj kaç saat sürer?",
      "a": "Normal kullanımda 60 dakikaya kadar. Hızlı şarj cihazıyla batarya yaklaşık 1,5 saatte dolar; yedek bataryayla biri suda kullanılırken diğeri şarj edilebilir."
     }
-   ]
+   ],
+   "storeHandle": "vapor-pro"
   },
   {
    "slug": "vapor",
    "name": "SUBLUE VAPOR",
    "cat": "amiral",
    "tagline": "Yat Maceraları, Rafine.",
-   "card": "https://sublue-statics.oss-us-west-1.aliyuncs.com/sublue/static/img-webp/product-data/bg-vapor.webp",
+   "card": "Sublue-First-Pick-176.jpg",
    "imgs": [
-    "vapor.webp",
-    "https://sublue.fr/wp-content/uploads/2026/08/DSC03586-1536x1024.jpg",
-    "https://sublue.fr/wp-content/uploads/2026/08/Sublue20Gift-3-1024x768.jpg",
-    "https://sublue.fr/wp-content/uploads/2026/08/Sublue20First20Pick-221-1024x768.jpg",
-    "https://sublue.fr/wp-content/uploads/2026/08/2024-08-06-18-30-26-4500-Canon-EOS-R6-N-1024x683.jpg",
-    "https://sublue.fr/wp-content/uploads/2023/09/adazdad-min-1024x679.jpg",
-    "https://sublue.fr/wp-content/uploads/2026/08/sublue-vapor-aventurine-red.png",
-    "vapor_c4ee958c-080b-4144-a2df-da8cf06d68a7.webp",
-    "Background_Removal_Edit_1.webp",
-    "Background_Removal_Edit_2.webp",
-    "1d63116d-c62d-4c66-bb64-dc7870c4d094.jpg",
-    "123_1c0072f2-1cb6-48cb-9234-1102f1a436ee.jpg"
+    "vapor-red_43cc6223-335a-4df2-bddc-99a361fab569.jpg",
+    "vapor_27323ea4-9263-4a0f-ba5f-ba745015277b.png",
+    "vapor_256d20ce-7a4b-4c81-8f1f-99ee58a9ee6b.png",
+    "1_7d220f3f-a903-4332-aeb6-c2d146dcaba3.jpg",
+    "SublueFirstPick-268.jpg",
+    "IMG_0959.jpg",
+    "Sublue-First-Pick-176.jpg",
+    "SublueFirstPick-331.jpg",
+    "SublueFirstPick-315.jpg",
+    "18102024_Tenerife_-_Tabaiba_Wreck_-_Uli_Scooter_14_-_Alberto_Diaz.jpg",
+    "Sublue_First_Pick-008.png",
+    "2024-07-08-17-58-28-9900-Eric_Barnabe_Photographie_R3.jpg"
    ],
    "intro": "Pump-jet itki sistemiyle su altında hareket özgürlüğünü yeniden tanımlayan VAPOR; 10 km/s hız, 210 N itki ve bir saatlik kesintisiz keşif sunar.",
    "highlights": [
@@ -356,7 +356,7 @@
      "https://www.sualtiscooter.com/sublue-vapor-su-alti-deniz-scooter-mavi-pmu104"
     ]
    ],
-   "hero": "https://sublue.fr/wp-content/uploads/2026/08/DSC03586-1536x1024.jpg",
+   "hero": "https://www.sublue.cn/Uploads/images/2026-03-10/69af823ebdbda.jpg",
    "summary": "Fırçasız motorlu pump-jet sistemiyle 10 km/s hız ve 210 N itki. Üç hız modu, OLCD ekran, 60 dakika çalışma ve 40 m derinlik; tekne sahiplerinin favorisi.",
    "modes": [
     [
@@ -485,24 +485,26 @@
      "q": "Şarj süresi ne kadar?",
      "a": "Standart şarj cihazıyla yaklaşık 3 saat. Opsiyonel hızlı şarj cihazıyla 1 saatte %85, 1,5 saatte %100 dolar. Tam şarjla 60 dakikaya kadar kullanılır."
     }
-   ]
+   ],
+   "storeHandle": "vapor"
   },
   {
    "slug": "navbow-plus",
    "name": "SUBLUE Navbow+",
    "cat": "performans",
    "tagline": "Su Altı Keşfi İçin Tasarlandı.",
-   "card": "https://sublue.fr/wp-content/uploads/2026/08/sublue-accueil-navbowplus-1.jpg",
+   "card": "2021-10-09-11-27-00-01-selectEOSR6.jpg",
    "imgs": [
-    "Navbow_932aaabd-8990-45f4-a668-8a65c5d43ccb.webp",
-    "https://sublue.fr/wp-content/uploads/2024/05/1-min.png",
-    "https://sublue.fr/wp-content/uploads/2026/08/2022-10-04-10-30-02-90-Eric-Barnabe-Photographie-R6-N-1024x683.jpg",
-    "https://sublue.fr/wp-content/uploads/2022/03/banner-navbow-plus-sublue-6-1024x576.jpg",
-    "https://sublue.fr/wp-content/uploads/2026/08/IMG_7007-1024x1536.jpg",
-    "Navbow_a0daa32a-4684-4fb6-bc55-a6fb161a0c94.webp",
-    "DSC01366.jpg",
-    "10_2d1d6e06-f2eb-49d0-a2c9-98cd10c71f1f.jpg",
-    "Navbow_2_2adb3111-881a-47f6-a2b3-7c29e389819f.jpg"
+    "Navbow_2_2adb3111-881a-47f6-a2b3-7c29e389819f.jpg",
+    "Navbow_1_63ff59bc-dd52-49ea-af35-a78b09d9f8da.jpg",
+    "IMG_9838.jpg",
+    "2021-10-09-11-18-12-01-selectEOSR6.jpg",
+    "2021-10-09-11-37-41-72-selectEOSR6.jpg",
+    "2021-10-09-11-27-00-01-selectEOSR6.jpg",
+    "2021-10-09-13-34-57-00-select-EOS-R6.jpg",
+    "20210716155746_9125be5c-e828-4233-80cc-c2d82f5ee785.png",
+    "2021-10-25-13-24-24-26-CanonEOSR6.jpg",
+    "2021-10-09-11-17-38-63-select_EOS_R6.jpg"
    ],
    "intro": "Navbow serisinin gelişmiş modeli. Dahili pusula, derinlik ve sıcaklık sensörleri, özelleştirilebilir derinlik alarmı ve kutudan çıkan 2 saatlik hızlı şarj cihazıyla gelir.",
    "highlights": [
@@ -713,25 +715,28 @@
      "q": "Kamera ve ışık takabilir miyim?",
      "a": "Evet. İki montaj noktasına aksiyon kamerası veya opsiyonel su altı fotoğraf platformu takılabilir; platforma ışık ve şamandıra da eklenebilir."
     }
-   ]
+   ],
+   "hero": "2021-10-09-11-27-00-01-selectEOSR6.jpg",
+   "storeHandle": "navbow-plus"
   },
   {
    "slug": "navbow",
    "name": "SUBLUE Navbow",
    "cat": "performans",
    "tagline": "Su Altı Keşfi İçin Tasarlandı.",
-   "card": "https://sublue.fr/wp-content/uploads/2026/08/sublue-accueil-navbow-1.jpg",
+   "card": "9S2A1389.jpg",
    "imgs": [
-    "Navbow.webp",
-    "https://sublue.fr/wp-content/uploads/2022/03/banner-navbow-sublue-11-1536x1024.jpg",
-    "https://sublue.fr/wp-content/uploads/2024/07/DSC3936-2111-min-1024x682.jpg",
-    "https://sublue.fr/wp-content/uploads/2024/07/2022-10-04-10-19-53-82-Eric-Barnabe-Photographie-R6-N-min.jpg",
-    "https://sublue.fr/wp-content/uploads/2022/03/banner-navbow-sublue-2-1024x576.jpg",
-    "https://sublue.fr/wp-content/uploads/2026/08/sublue-navbow-flame-red.jpg",
-    "Navbow_967d3214-9008-469d-93af-84b665592101.webp",
-    "Morgan-Phillips-Photography-4978_c4dea533-8553-4488-8d68-ef29138b2868.jpg",
-    "2021-10-09-11-55-53-37-select-EOS-R6_2ec4789d-2897-442f-aebf-5c946559367f.jpg",
-    "Morgan-Phillips-Photography-4758.jpg"
+    "Navbow_3.jpg",
+    "Navbow_3_bd767abf-8ab6-496b-96fe-19de48017dcd.jpg",
+    "navbow06.png",
+    "Morgan-Phillips-Photography-4758.jpg",
+    "2021-10-09-13-23-11-06-select_EOS_R6.jpg",
+    "9S2A1389.jpg",
+    "2021-10-09-13-26-29-34-selectEOSR6.jpg",
+    "AT9A8024_afa2219a-acc1-46d8-91a4-c8989984543d.jpg",
+    "Morgan-Phillips-Photography-5783.jpg",
+    "2021-10-09-11-54-43-22-selectEOSR6.jpg",
+    "AT9A8018_540b86fb-c8a8-4cbb-b38c-8952caff48e6.jpg"
    ],
    "intro": "Çift motorlu, 2 m/s hıza ulaşan, havayolu uyumlu bataryaya sahip Navbow; su altı fotoğrafçılığı ve keşif için ideal platform.",
    "highlights": [
@@ -838,7 +843,7 @@
      "https://www.sualtiscooter.com/sublue-navbow-su-alti-sea-scooter-yedek-aku-pmu101"
     ]
    ],
-   "hero": "https://sublue.fr/wp-content/uploads/2022/03/banner-navbow-sublue-11-1536x1024.jpg",
+   "hero": "2021-10-09-13-26-29-34-selectEOSR6.jpg",
    "summary": "Çift motorlu, 2 m/s hıza ulaşan, 137 N itkili kompakt scooter. Havayolu uyumlu, hızlı değişen batarya ve iki kamera montaj noktasıyla seyahat eden dalgıçlar için ideal.",
    "modes": [
     [
@@ -976,25 +981,27 @@
      "q": "Hız modları ve kullanım süresi nedir?",
      "a": "Serbest 1 m/s, Spor 1,5 m/s ve Turbo 2 m/s olmak üzere üç hız modu vardır. Tek bataryayla 60 dakikaya kadar kullanılır ve ≤60 dB ile sessiz çalışır."
     }
-   ]
+   ],
+   "storeHandle": "navbow"
   },
   {
    "slug": "mixpro",
    "name": "SUBLUE MixPro",
    "cat": "aile",
    "tagline": "En İyi Aile Su Oyuncağı.",
-   "card": "https://sublue.fr/wp-content/uploads/2026/08/sublue-accueil-pro-1.jpg",
+   "card": "DSC3963-2.jpg",
    "imgs": [
-    "mixpro_7cdcf9f2-a92e-4762-b564-486161f88014.webp",
-    "https://sublue.fr/wp-content/uploads/2025/01/DSC3907-2-min-1-1536x1024.jpg",
-    "https://sublue.fr/wp-content/uploads/2025/01/2021-10-09-11-55-53-37-min-1-1024x665.jpg",
-    "https://sublue.fr/wp-content/uploads/2022/11/DSC3390-2-1-1024x683.jpg",
-    "https://sublue.fr/wp-content/uploads/2023/03/Capture-decran-2023-03-10-a-15.44.58-min-1024x675.png",
-    "https://sublue.fr/wp-content/uploads/2026/08/sublue-mix-pro-batterie-122wh.jpg",
-    "mixpro_17dd3d6c-9732-4c83-a5f9-c56c3361ecc5.webp",
-    "Background_Removal_Edit_1_ddcc8b7f-54f7-47b0-a939-66ea7bc89795.webp",
-    "Sublue-MixPro---Underwater-10.jpg",
-    "Sublue_MixPro_-_Lifestyle-35.jpg"
+    "DSC02925.png",
+    "DSC03489.png",
+    "DSC03485-_-1.png",
+    "2021-10-09-13-20-15-48-select_EOS_R6.jpg",
+    "DSC3963-2.jpg",
+    "2021-10-09-13-30-04-10-select_EOS_R6_1_5396d997-e517-4e7e-817b-c8e94c6f5427.jpg",
+    "DSC09955Edit.webp",
+    "3_9bc53b57-c232-4159-a46e-8af933ec370a.png",
+    "DSC3434-2_a9daa03d-b1f6-45a6-80ba-7bdd3d0404de.jpg",
+    "DSC3783-3_1cc3abbd-8d95-42c8-a316-8e5145140504.jpg",
+    "DSC3943-2.jpg"
    ],
    "intro": "Kanıtlanmış çift motorlu platform; daha iyi kontrol, seyahate uygun taşınabilirlik ve daha uzun su altı özgürlüğü. Sadece 3,55 kg ağırlığında, 60 dakikaya kadar çalışma ve 40 m derinlik.",
    "highlights": [
@@ -1065,7 +1072,7 @@
     ]
    ],
    "buy": [],
-   "hero": "https://sublue.fr/wp-content/uploads/2025/01/DSC3907-2-min-1-1536x1024.jpg",
+   "hero": "2021-10-09-13-30-04-10-select_EOS_R6_1_5396d997-e517-4e7e-817b-c8e94c6f5427.jpg",
    "summary": "Aile için en çok yönlü model: 3,55 kg, üç hız modu (1,8 m/s'ye kadar), 60 dakika çalışma ve 40 m derinlik. Havuzdan okyanusa her yerde kullanılır.",
    "modes": [
     [
@@ -1181,24 +1188,27 @@
      "q": "Uçakla götürebilir miyim?",
      "a": "122 Wh bataryası 100–160 Wh grubundadır; havayolu onayıyla kabin bagajında taşınabilir. Yedek bataryalar kayıtlı bagaja verilmez. Seyahatten önce havayolunuza mutlaka danışın."
     }
-   ]
+   ],
+   "storeHandle": "mixpro"
   },
   {
    "slug": "mix",
    "name": "SUBLUE Mix",
    "cat": "aile",
    "tagline": "Havuz, plaj ve rahat keşif için kompakt eğlence.",
-   "card": "https://sublue.fr/wp-content/uploads/2026/08/sublue-accueil-mix-1.jpg",
+   "card": "Morgan-Phillips-Photography-3700.png",
    "imgs": [
-    "mix_d96c33d2-a14c-4fcf-9268-17793392bd7b.webp",
-    "https://sublue.fr/wp-content/uploads/2026/05/Mix2026_202603_Maldives7_P_.jpg",
-    "https://sublue.fr/wp-content/uploads/2026/08/Mix2026_202603_Diving1_P--1155x2048.jpg",
-    "https://sublue.fr/wp-content/uploads/2026/08/Morgan20Phillips20Photography-1570-1024x683.jpg",
-    "https://sublue.fr/wp-content/uploads/2026/05/Mix-2026-white-side-9-1024x683.jpg",
-    "mix_226368b5-01c0-438c-865b-4efcfd34c023.webp",
-    "Background_Removal_Edit.webp",
-    "Sublue-MixPro---Lifestyle-25.jpg",
-    "Sublue-MixPro---Lifestyle-31.jpg"
+    "DSC02706_24f55791-0459-41d7-95e8-cd1abf9c5dec.jpg",
+    "DSC02636_22d07c33-01e5-4a49-a9f7-b3267ca58054.jpg",
+    "DSC02499_1780e51c-def2-425d-9404-9bcecb7c1f8b.jpg",
+    "Sublue_MixPro_-_Lifestyle-21.jpg",
+    "Morgan-Phillips-Photography-3700.png",
+    "2024-07-08-14-52-31-6000-Eric_Barnabe_Photographie_R6_693e2bc4-5f3d-4ba4-9f3d-2ce0a7b4a6a7.jpg",
+    "Mix2026_202603_Maldives5_P.jpg",
+    "Mix2026_202603_Diving5_P.jpg",
+    "R6A8891.jpg",
+    "Morgan-Phillips-Photography-1570.jpg",
+    "2G1A8883.png"
    ],
    "intro": "Orijinal çift motorlu platformu daha esnek hız kontrolü ve daha uzun çalışma süresiyle geliştiren Mix; havuz, plaj ve rahat su altı keşfinin favorisi. Sadece 3,5 kg.",
    "highlights": [
@@ -1386,20 +1396,27 @@
      "q": "Uçakla götürebilir miyim?",
      "a": "122 Wh bataryası 100–160 Wh grubundadır; havayolu onayıyla kabin bagajında taşınabilir. Yedek bataryalar kayıtlı bagaja verilmez. Seyahatten önce havayolunuza mutlaka danışın."
     }
-   ]
+   ],
+   "hero": "Morgan-Phillips-Photography-1570.jpg",
+   "storeHandle": "mix"
   },
   {
    "slug": "swii",
    "name": "SUBLUE Swii",
    "cat": "cocuk",
    "tagline": "Aile eğlencesi ve yüzme eğitimi için.",
-   "card": "https://sublue-statics.oss-us-west-1.aliyuncs.com/sublue/static/img-webp/product-data/bg-swii.webp",
+   "card": "BC3A0730.jpg",
    "imgs": [
-    "swii_f111dd5e-36d3-4f1a-938f-2216496eec20.webp",
-    "2G1A6365.jpg",
-    "2G1A7017.jpg",
-    "9_d95e4207-c32d-49a2-a13b-9702a689ae37.jpg",
-    "2G1A7835.jpg"
+    "e347d65af0d3145daadeba8a67f84aae.jpg",
+    "BC3A0730.jpg",
+    "BC3A0747.jpg",
+    "2G1A6597.jpg",
+    "2G1A6940.jpg",
+    "2G1A7396.jpg",
+    "2G1A9007.jpg",
+    "R6A8382_a7e009dc-40c7-492a-bae9-9341e3a254a6.jpg",
+    "dd8626c2db9976d8ef4735222e5d7ae.jpg",
+    "8_9f1d0e09-e441-450c-a801-8555dc01be0d.jpg"
    ],
    "intro": "Yüksek yüzerlikli bir yüzme tahtasının dengesini çift pervaneli yumuşak destekle birleştirir. 100 kg'a kadar kullanıcıyı destekler; havuzda ve sakin suda kolay keyif.",
    "highlights": [
@@ -1543,20 +1560,27 @@
      "q": "Bir şarjla ne kadar kullanılır?",
      "a": "Standart 98 Wh bataryayla 30 dakikaya kadar, opsiyonel 158 Wh bataryayla 45 dakikaya kadar. Batarya çıkarılabilir."
     }
-   ]
+   ],
+   "storeHandle": "swii"
   },
   {
    "slug": "hagul-ez",
    "name": "SUBLUE Hagul EZ",
    "cat": "cocuk",
    "tagline": "Kolay, sezgisel eğlence.",
-   "card": "https://sublue-statics.oss-us-west-1.aliyuncs.com/sublue/static/img-webp/product-data/bg-hagul-ez.webp",
+   "card": "1066985.jpg",
    "imgs": [
-    "ez.webp",
-    "5511a624-db0b-4cf5-86f0-cc79ab0f3e8d.jpg",
-    "1054679.jpg",
-    "hagul_60835040-02a7-4eb9-be65-0f0957020331.png",
-    "1067667.jpg"
+    "hagul_f06f9556-7e62-47c6-b99b-6f8a961a2b2e.jpg",
+    "1_8bbcd4ec-4586-4a43-8c0f-2239a56f9da9.png",
+    "5_aca72f4c-fb6a-4249-9848-f209bfb93be2.jpg",
+    "1066985.jpg",
+    "1054976.jpg",
+    "1054668.jpg",
+    "NEW_3519.jpg",
+    "NEW_3678.jpg",
+    "1054658.jpg",
+    "EZ_final.00_01_08_10.Still008.jpg",
+    "1054974.jpg"
    ],
    "intro": "Havuzlarda ve sakin sularda kolay ve sezgisel eğlence için tasarlandı. Kompakt 3,5 kg gövde, entegre tasarım, rahat çift el kontrolü ve iki hız seviyesi.",
    "highlights": [
@@ -1706,7 +1730,8 @@
      "q": "Bataryası değiştirilebilir mi?",
      "a": "Hayır. 92,88 Wh lityum batarya gövdeye entegredir; bu sayede cihaz kompakt ve sızdırmaz kalır. Yedek bataryayla uzun kullanım istiyorsanız çıkarılabilir bataryalı Mix veya MixPro'ya bakabilirsiniz."
     }
-   ]
+   ],
+   "storeHandle": "sublue-ez"
   },
   {
    "slug": "h1-plus",
@@ -1714,16 +1739,19 @@
    "short": "H1+",
    "cat": "goruntuleme",
    "tagline": "Görüntü kontrolü ve gerçek zamanlı dalış verisi.",
-   "card": "https://sublue-statics.oss-us-west-1.aliyuncs.com/sublue/static/img-webp/product-data/bg-h1-plus.webp",
+   "card": "SUBLUE-05056.jpg",
    "imgs": [
+    "188.png",
+    "IMG_1362.jpg",
+    "IMG_1356.jpg",
+    "IMG_1363.jpg",
     "film_im_phtoto3_2bb1a4eb-d892-4ccc-b7f3-3d4a656eeb74.png",
-    "https://sublue.fr/wp-content/uploads/2022/05/h1-plus-etui-etanche-et-connecte-pour-telephone-sublue-11-1024x683.jpg",
-    "https://sublue.fr/wp-content/uploads/2022/11/H1-plus-sublue-2-1024x577.jpg",
-    "https://sublue.fr/wp-content/uploads/2023/11/H1-Pic19-min-jpg.webp",
-    "camera_im_10m_53622ce7-7262-4a03-8618-6bd361d1abe5.png",
     "SUBLUE-05056.jpg",
     "SUBLUE-05253.jpg",
-    "structure_im_photo2.png"
+    "SUBLUE-00080.jpg",
+    "Photos-4_082c8355-2509-4ecd-bad4-da0ce3e66382.jpg",
+    "SUBLUE-00159_042c6704-d68f-4b36-a739-41fa6e021f8a.jpg",
+    "SUBLUE-08768.jpg"
    ],
    "intro": "Hem görüntü kontrolü hem de gerçek zamanlı dalış bilgisi isteyen su altı içerik üreticileri için. Yüksek şeffaflıkta DURABIO™ gövde, Bluetooth kontrol, SublueGo ve entegre derinlik/sıcaklık sensörü.",
    "highlights": [
@@ -1838,7 +1866,8 @@
      "q": "Telefonum uyumlu mu?",
      "a": "H1 serisi uyumlu akıllı telefonlarla çalışır. Satın almadan önce telefon modelinizi WhatsApp'tan bize yazın, kılıfa uyup uymadığını sizin için teyit edelim."
     }
-   ]
+   ],
+   "storeHandle": "h1-plus-smart-waterproof-phone-case"
   },
   {
    "slug": "h1",
@@ -1846,16 +1875,19 @@
    "short": "H1",
    "cat": "goruntuleme",
    "tagline": "Telefonunuzu su altı kamerasına dönüştürün.",
-   "card": "https://sublue-statics.oss-us-west-1.aliyuncs.com/sublue/static/img-webp/product-data/bg-h1.webp",
+   "card": "1_be47d6a9-7dea-4d1a-8a21-2925ee737829.png",
    "imgs": [
+    "1_bb6639b8-bc2c-40ec-823d-4f82b07bfe58.jpg",
+    "IMG_9934.jpg",
+    "1_520c7839-844d-471d-8ae9-974d0922b81b.jpg",
+    "10_10a8ad39-931f-4024-98ac-7f1840d49b4f.jpg",
     "1_be47d6a9-7dea-4d1a-8a21-2925ee737829.png",
-    "https://sublue.fr/wp-content/uploads/2023/11/H1-Pic19-min-jpg.webp",
-    "https://sublue.fr/wp-content/uploads/2022/11/H1-Pic8--1024x679.png",
-    "https://sublue.fr/wp-content/uploads/2022/11/H1-plus-sublue-2-1024x577.jpg",
-    "5_1b477713-5762-4a31-9a3d-d2747ec332da.png",
-    "2_16d9936b-c6bf-436c-8f60-9a034648995a.png",
     "2021-10-25-13-24-24-26-Canon_EOS_R6.jpg",
-    "10_10a8ad39-931f-4024-98ac-7f1840d49b4f.jpg"
+    "2_16d9936b-c6bf-436c-8f60-9a034648995a.png",
+    "4_c5a50ff1-93e5-4136-95a4-595c129efd9a.png",
+    "3_9c608427-ea77-4dff-a51c-bcd8cc407eb4.png",
+    "structure_im_photo-1_46913624-d44b-4838-8b97-86b19c0aaee6.png",
+    "11_abbe662c-8422-4036-9bf4-c5e158dd88bf.jpg"
    ],
    "intro": "Uyumlu bir akıllı telefonu sezgisel bir su altı kamerasına dönüştürmek için tasarlandı. Yüksek şeffaflıkta DURABIO™ gövde, Bluetooth kontrol ve SublueGo görüntüleme araçları.",
    "highlights": [
@@ -1966,17 +1998,26 @@
      "q": "Telefonum uyumlu mu?",
      "a": "H1 serisi uyumlu akıllı telefonlarla çalışır. Satın almadan önce telefon modelinizi WhatsApp'tan bize yazın, kılıfa uyup uymadığını sizin için teyit edelim."
     }
-   ]
+   ],
+   "storeHandle": "h1-smart-waterproof-phone-case"
   },
   {
    "slug": "bn-pro",
    "name": "SUBLUE BN Pro",
    "cat": "havuz",
    "tagline": "Üstün Rota Planlama, Eşsiz Temizlik.",
-   "card": "https://sublue-statics.oss-us-west-1.aliyuncs.com/sublue/static/img-webp/product-data/bg-bnpro.webp",
+   "card": "DSC08053.jpg",
    "imgs": [
-    "1_30323c55-5e33-413d-ab50-c53214fc7811.jpg",
-    "1_7c69bda1-b4fa-43df-b6db-6d0f833d428d.jpg"
+    "1_7c69bda1-b4fa-43df-b6db-6d0f833d428d.jpg",
+    "bn-pro.jpg",
+    "BNpro2.png",
+    "DSC08053.jpg",
+    "DSC08365.jpg",
+    "DSC06903.jpg",
+    "DSC01715.jpg",
+    "DSC01714.jpg",
+    "DSC06865.jpg",
+    "1_30323c55-5e33-413d-ab50-c53214fc7811.jpg"
    ],
    "intro": "Dünyanın ilk “önce haritala, sonra temizle” havuz robotu. Kızılötesi ve ultrasonik sensörlerle havuzu GeoGuru™ AI algoritmasıyla haritalar, en verimli rotayı bulur ve temizliğe başlar.",
    "highlights": [
@@ -2169,15 +2210,22 @@
      "q": "Filtre ne sıklıkla temizlenmeli?",
      "a": "Her çalışmadan sonra 4,5 L'lik filtre sepetini boşaltıp tatlı suyla durulayın. 70 μm ve 180 μm filtre seçenekleri vardır; yaprak döneminde 180 μm filtre daha geç tıkanır."
     }
-   ]
+   ],
+   "storeHandle": "bn-pro"
   },
   {
    "slug": "bluenexus",
    "name": "SUBLUE BlueNexus",
    "cat": "havuz",
    "tagline": "Kablosuz, Akıllı ve Kusursuz Temizlik.",
-   "card": "https://sublue-statics.oss-us-west-1.aliyuncs.com/sublue/static/img-webp/product-data/bg-bn.webp",
-   "imgs": [],
+   "card": "https://sublue.fr/wp-content/uploads/2024/09/bluenexus4-min.jpg",
+   "imgs": [
+    "https://sublue.fr/wp-content/uploads/2024/09/bluenexus4-min.jpg",
+    "https://sublue.fr/wp-content/uploads/2024/09/bluenexus-min.jpg",
+    "https://sublue.fr/wp-content/uploads/2024/09/bluenexus3-min.jpg",
+    "https://sublue.fr/wp-content/uploads/2024/09/bluenexus2-min.jpg",
+    "https://sublue.fr/wp-content/uploads/2024/09/bluenexus5-min.jpg"
+   ],
    "intro": "Gerçek akıllı rota planlamasıyla hiçbir köşeyi kirli bırakmayın. Bırakın işi BlueNexus yapsın, siz zahmetsizce tertemiz bir havuzun keyfini çıkarın.",
    "highlights": [
     [

@@ -20,7 +20,7 @@ export default function Aksesuarlar() {
             const pm = a.url ? a.url.split('-').pop() : '';
             return (
               <div key={a.title} className="acc">
-                <img loading="lazy" src={img(a.img)} alt={a.title} /><h3>{a.title}</h3>
+                <img loading="lazy" src={img(a.img, 600)} alt={a.title} /><h3>{a.title}</h3>
                 {pm in cat.accPrice && <p className="acc-price" data-acc-pmu={pm}>{tl(cat.accPrice[pm])}</p>}
                 <p>{a.desc}</p>
                 {a.url ? (

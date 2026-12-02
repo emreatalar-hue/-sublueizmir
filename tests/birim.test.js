@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createPriceService, parseFeed } from '../lib/fiyat.js';
 import { smtpSend } from '../lib/mail.js';
+import { createImageWatch } from '../lib/gorsel.js';
 import { B, ROOT, tmp, feeds, fakeFetch, smtpServer } from './yardimci.mjs';
 import { bundle, prerender } from './onizleme.mjs';
 
@@ -169,4 +170,51 @@ test('statik kontroller: 43 sayfa, kırık link/anchor yok, tek h1, alt, JSON-LD
   assert.strictEqual(Object.keys(pages).length, 43);
   assert.ok(n > 2000, 'iç link sayısı ' + n);
   assert.deepStrictEqual(errs, []);
+});
+
+// =============== görsel bakımı
+const imgFetch = (map, store) => async (url, o = {}) => {
+  if (url.includes('/products.json')) return { ok: true, status: 200, json: async () => (url.includes('page=1') ? store() : { products: [] }) };
+  const st = typeof map[url] === 'function' ? map[url]() : (map[url] ?? 200);
+  if (st === 'ag') throw new Error('ağ hatası');
+  return { ok: st < 400, status: st, body: null };
+};
+const storeOf = (imgs) => () => ({ products: [{ handle: 'vapor', title: 'VAPOR', images: imgs.map(([n, w]) => ({ src: `https://cdn.shopify.com/x/${n}?v=1`, width: w, height: w })) }] });
+
+test('görsel bakımı: kırık adres 2 kontrolde gizlenir, ağ hatası alarm vermez, geri gelince açılır', async () => {
+  const st = { 'https://a/1.jpg': 200, 'https://a/2.jpg': 404, 'https://a/3.jpg': 'ag' };
+  const sent = []; const w = createImageWatch({ dataDir: tmp(), handles: {}, mailer: { send: async (s) => sent.push(s) }, fetchImpl: imgFetch(st, () => ({ products: [] })) });
+  const urls = Object.keys(st);
+  await w.run(urls); assert.strictEqual(w.broken().size, 0, 'tek 404 yetmez');
+  await w.run(urls); assert.deepStrictEqual([...w.broken()], ['https://a/2.jpg']);
+  assert.strictEqual(sent.filter((x) => /kaldırılmış/.test(x)).length, 1);
+  st['https://a/2.jpg'] = 'ag'; await w.run(urls); assert.ok(w.broken().has('https://a/2.jpg'), 'ağ hatasında durum korunur');
+  st['https://a/2.jpg'] = 200; await w.run(urls); assert.strictEqual(w.broken().size, 0, 'geri gelen görsel yeniden gösterilir');
+});
+
+test('görsel bakımı: resmi mağazadaki yeni yüksek çözünürlüklü fotoğraflar bildirilir (bir kez)', async () => {
+  let imgs = [['a.jpg', 3000], ['b.jpg', 3000]];
+  const sent = []; const d = tmp();
+  const w = createImageWatch({ dataDir: d, handles: { vapor: 'vapor' }, mailer: { send: async (s, t) => sent.push(s + '\n' + t) }, fetchImpl: imgFetch({}, () => storeOf(imgs)()) });
+  await w.run(['https://cdn.shopify.com/x/a.jpg?width=1600']);
+  assert.strictEqual(sent.length, 0, 'ilk tarama yalnızca kaydeder');
+  imgs = [...imgs, ['yeni.jpg', 5000], ['kucuk.jpg', 800]];
+  await w.run(['https://cdn.shopify.com/x/a.jpg?width=1600']);
+  const m = sent.find((x) => /yeni fotoğraf/.test(x));
+  assert.ok(m && m.includes('yeni.jpg') && !m.includes('kucuk.jpg') && !m.includes('b.jpg'), m);
+  assert.match(w.report(), /vapor: https:\/\/cdn\.shopify\.com\/x\/yeni\.jpg/);
+  // siteye eklenince listeden düşer
+  await w.run(['https://cdn.shopify.com/x/a.jpg?width=1600', 'https://cdn.shopify.com/x/yeni.jpg?width=1600']);
+  assert.ok(!/yeni\.jpg/.test(w.report()));
+});
+
+test('kırık görsel sitede gizlenir, kart ilk sağlam fotoğrafa düşer', async () => {
+  const { catalog, img } = await import('../lib/site.js');
+  const base = catalog(null);
+  const v = base.PM.vapor;
+  const c = catalog(null, new Set([img(v.card), img(v.imgs[0])]));
+  const kalan = v.imgs.filter((u) => u !== v.card && u !== v.imgs[0]);
+  assert.deepStrictEqual(c.PM.vapor.imgs, kalan);
+  assert.strictEqual(c.PM.vapor.card, kalan[0]);
+  assert.strictEqual(catalog(null).PM.vapor.imgs.length, v.imgs.length, 'kırık yoksa dokunulmaz');
 });

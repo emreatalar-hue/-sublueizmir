@@ -66,6 +66,8 @@ Testler Next.js sunucusuna ihtiyaç duymaz: `tests/onizleme.mjs`, sayfaları ve 
 | `GET /api/fiyat?durum=KEY` | Okunabilir sağlık raporu |
 | `GET /api/fiyat?yenile=KEY[&onayla=1]` | Önbelleği hemen yenile ve tüm sayfaları tazele (`onayla=1`: %50 üstü fiyat değişimini kabul et) |
 | `POST /api/talep` | Form: `ad`, `tel`, `urun`, `renk`, `kvkk`, `website` (bot tuzağı) → `{ok, error}` |
+| `GET /api/gorsel?durum=KEY` | Görsel bakım raporu: kırık görseller, resmi mağazadaki yeni fotoğraflar |
+| `GET /api/gorsel?kontrol=KEY` | Görsel kontrolünü hemen çalıştır |
 | `GET /saglik` | `{ok: true}` |
 
 `/api/fiyat.php` ve `/api/talep.php` geriye dönük uyumluluk için çalışır.
@@ -80,6 +82,16 @@ Testler Next.js sunucusuna ihtiyaç duymaz: `tests/onizleme.mjs`, sayfaları ve 
 Fiyat 500–2.000.000 TL dışındaysa veya önceki fiyattan %50'den fazla saparsa yayınlanmaz. Bu durumda, kaynaklar 6 saati aşkın süredir okunamıyorsa, yeni bir ürün çıktıysa ya da bir ürün kaybolduysa `MAIL_TO` adresine e-posta gider (konu başına günde en fazla 1).
 
 Stok açıldığında (ör. sualtiscooter.com'da bir rengi stoğa aldığınızda) sayfalar **en geç 40 dakikada** güncellenir (30 dk besleme + 10 dk ISR). Beklemek istemezseniz: `https://sublueizmir.com/api/fiyat?yenile=SUBLUE_KEY`.
+
+## Ürün fotoğrafları
+
+Fotoğraflar SUBLUE'nun resmi küresel mağazasından (store.sublue.com, Shopify CDN) alınır. Orijinalleri 6000 px'e kadar çıkar ve CDN her yer için uygun boyutta, otomatik WebP/AVIF olarak sunar: galeri 1600 px, büyütme 2400 px, küçük önizleme 160 px, kart 800 px, vitrin 2000 px (`img(dosya, genişlik)`, `lib/site.js`). BlueNexus resmi mağazada olmadığı için onun fotoğrafları sublue.fr'den, VAPOR vitrini sublue.cn'den alınır.
+
+**Sürekli bakım (otomatik, günde bir kez, `lib/gorsel.js`):**
+- Sitedeki her görsel adresi kontrol edilir. Kaynağından kaldırılan görsel, art arda iki kontrolde 404 verirse sitede otomatik gizlenir; kart ve vitrin galerideki ilk sağlam fotoğrafa geçer. Görsel geri gelirse yeniden gösterilir. Bu durumda e-posta gelir.
+- Resmi mağaza taranır. Takip edilen ürünlere (`storeHandle`) eklenen **yeni, en az 1200 px** fotoğraflar ve mağazaya eklenen yeni ürünler e-postayla bildirilir. Seçtiklerinizin dosya adını ilgili ürünün `imgs` listesine eklemeniz yeterli.
+
+Fotoğraf listesi: `content/urunler.json` → her ürünün `imgs` (galeri sırası; ilki ana görsel), `card` (ürün kartı) ve `hero` (ana sayfa vitrini). Shopify görsellerinde yalnızca dosya adı yazılır; başka sitelerden görseller tam adresle yazılır.
 
 ## Yeni renk / ürün ekleme
 

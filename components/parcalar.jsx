@@ -303,7 +303,7 @@ export function Card({ p, cat }) {
   const ins = cat.isIn(p);
   return (
     <a className="card" href={`/urunler/${p.slug}`}>
-      <div className="card-img"><img loading="lazy" src={img(p.card)} alt={p.name} /></div>
+      <div className="card-img"><img loading="lazy" src={img(p.card, 800)} alt={p.name} /></div>
       <div className="card-body">
         <span className={`pill${ins ? ' on' : ''}`}>{ins ? 'Stokta · Aynı gün teslim' : 'Stokta yok'}</span>
         <h3>{short(p)}</h3><PriceFrom p={p} cat={cat} /><p className="tagl">{p.tagline}</p><p>{p.summary || ''}</p><span className="more">İncele →</span>
