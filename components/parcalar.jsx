@@ -2,7 +2,7 @@
 // Hepsi sunucu bileşenidir; etkileşimler public/assets/app.js tarafından eklenir (aynı sınıf adları).
 import { Fragment } from 'react';
 import { tl, pyRound, quote } from '@/lib/util';
-import { CATEGORIES, CONTACT, SERVIS, INSTAGRAM, IG_HANDLE, SS, SITE, GUIDES, GCATN, OOS_TXT, DISTRICTS, short, wa, img } from '@/lib/site';
+import { CATEGORIES, CONTACT, SERVIS, INSTAGRAM, IG_HANDLE, SS, SITE, GUIDES, GCATN, OOS_TXT, DISTRICTS, YORUMLAR, trDate, short, wa, img } from '@/lib/site';
 import { Logo, IgIcon, Truck, Pin, Shield, Chat, Ic } from './ikonlar';
 
 /** <script> içine güvenle gömülecek JSON */
@@ -318,6 +318,38 @@ export function GuideCard({ g }) {
       <div className="gc-img"><img loading="lazy" src={g.img} alt="" /></div>
       <div className="gc-b"><span className="gc-c">{GCATN[g.cat]} · {g.mins} dk okuma</span><h3>{g.title}</h3><p>{g.desc}</p><span className="more">Oku →</span></div>
     </a>
+  );
+}
+
+const DIL = { en: 'İngilizce', de: 'Almanca', fr: 'Fransızca', es: 'İspanyolca', it: 'İtalyanca', ru: 'Rusça', ar: 'Arapça', nl: 'Felemenkçe', pl: 'Lehçe' };
+const Stars = ({ n }) => <span className="ystar" aria-label={`5 üzerinden ${n}`}>{'★★★★★'.slice(0, n)}<i>{'★★★★★'.slice(n)}</i></span>;
+
+/**
+ * Gerçek kullanıcı yorumları (content/yorumlar.json). Her yorum kaynağına bağlantı verir.
+ * Not: Başka sitelerden alınan yorumlar için yapılandırılmış veri (AggregateRating) eklenmez; Google kurallarına aykırıdır.
+ */
+export function Yorumlar({ p }) {
+  const ys = [...(YORUMLAR[p.slug] || [])].sort((a, b) => (a.tarih < b.tarih ? 1 : -1));
+  if (!ys.length) return null;
+  const ort = ys.reduce((s, y) => s + y.puan, 0) / ys.length;
+  return (
+    <section className="wrap sec yorumlar" id="yorumlar" aria-labelledby="yorum-h">
+      <div className="y-head">
+        <h2 id="yorum-h">Kullanıcı yorumları</h2>
+        <div className="y-ort"><b>{ort.toFixed(1).replace('.', ',')}</b><Stars n={Math.round(ort)} /><span>{ys.length} yorum</span></div>
+      </div>
+      <div className="y-list">
+        {ys.slice(0, 12).map((y, i) => (
+          <figure key={i} className="y">
+            <div className="y-top"><Stars n={y.puan} /><time dateTime={y.tarih}>{trDate(y.tarih)}</time></div>
+            <blockquote>{y.metin}</blockquote>
+            {y.ceviri && y.orijinal && <details className="y-or"><summary>Orijinal ({DIL[y.ceviri] || y.ceviri})</summary><p lang={y.ceviri}>{y.orijinal}</p></details>}
+            <figcaption><b>{y.ad}</b> · <a href={y.url} {...ext}>{y.kaynak}</a>{y.ceviri ? ` · ${DIL[y.ceviri] || y.ceviri} dilinden çevrildi` : ''}</figcaption>
+          </figure>
+        ))}
+      </div>
+      <p className="y-not">Yorumlar belirtilen kaynaklardan alınmıştır; çevrilenler işaretlidir. İçerikleri yazarlarına aittir.</p>
+    </section>
   );
 }
 

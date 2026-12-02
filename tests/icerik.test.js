@@ -1,0 +1,116 @@
+// İçerik denetimi: otomatik görevlerin (ve insanların) content/ klasörüne eklediği her şey yayından ÖNCE buradan geçer.
+// Bir kural bozulursa test düşer, GitHub Actions yayını durdurur ve site eski hâliyle çalışmaya devam eder.
+// Kurallar OTOMASYON.md ile aynıdır.
+import { test } from 'node:test';
+import assert from 'node:assert';
+import fs from 'node:fs';
+import path from 'node:path';
+import { ROOT } from './yardimci.mjs';
+
+const C = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'content', f), 'utf8'));
+const URUN = C('urunler.json');
+const SLUGS = new Set(URUN.products.map((p) => p.slug));
+const SIRA = C('rehber/_sira.json');
+const CATS = new Set(SIRA.categories.map((c) => c.key));
+const YT = new Set(URUN.products.flatMap((p) => (p.videos || []).map((v) => v[0])));
+const today = new Date(Date.now() + 3 * 3600e3).toISOString().slice(0, 10); // İstanbul
+const ISO = /^\d{4}-\d{2}-\d{2}$/;
+const validDate = (d) => ISO.test(d) && !Number.isNaN(Date.parse(d)) && d >= '2020-01-01' && d <= today;
+const IMG_HOSTS = ['cdn.shopify.com', 'sublue.fr', 'www.sublue.fr', 'www.sublue.cn', 'sublue.cn', 'www.sublue.com', 'sublue-statics.oss-us-west-1.aliyuncs.com'];
+const imgOk = (u) => (u.startsWith('https://') ? IMG_HOSTS.includes(new URL(u).host) : /^[\w.%()-]+\.(jpe?g|png|webp)$/i.test(u));
+const IG = /^https:\/\/www\.instagram\.com\/(sublueturkey|sublue\.global)\/(p|reel)\/[A-Za-z0-9_-]{5,}\/$/;
+const BAD = [/lorem ipsum/i, /\bTODO\b/, /yapay zek[aâ] olarak/i, /as an ai/i, /\{\{|\}\}/, /\[(?:ürün|link|kaynak|isim)[^\]]*\]/i, /undefined|NaN/];
+// 2 Aralık 2026'ya kadar yazılmış ilk 22 yazı; bunlardan sonra eklenen her yazı "yeni" kuralına tabidir (tarih zorunlu, ≥700 kelime)
+const ILK = new Set(['sublue-kimdir', 'su-alti-scooter-nedir', 'model-secim-rehberi', 'guvenli-kullanim', 'cocuklar-ve-aile', 'batarya-ve-bakim', 'ucakla-seyahat', 'su-alti-cekim',
+  'izmir-ve-ege-kullanim', 'dalis-teknikleri', 'havuz-robotu-rehberi', 'garanti-ve-servis', 'ilk-gun-adim-adim', 'yuzerlik-ve-trim', 'teknede-scooter', 'fiyat-ve-butce-rehberi',
+  'ege-su-alti-canlilari', 'snorkel-ekipmani', 'serbest-dalis-ve-scooter', 'havuz-bakimi-101', 'efsaneler-ve-gercekler', 'scooter-sozlugu']);
+const words = (h) => h.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
+
+test('rehber yazıları: dosyalar ve sıra listesi birebir', () => {
+  const files = fs.readdirSync(path.join(ROOT, 'content', 'rehber')).filter((f) => f.endsWith('.html')).map((f) => f.slice(0, -5)).sort();
+  assert.deepStrictEqual([...SIRA.order].sort(), files, 'content/rehber/_sira.json "order" listesi ile .html dosyaları aynı olmalı');
+  assert.strictEqual(new Set(SIRA.order).size, SIRA.order.length, 'tekrarlanan slug');
+});
+
+test('rehber yazıları: ön bilgi, uzunluk, güvenlik, kalite', () => {
+  const errs = []; const titles = new Set();
+  for (const slug of SIRA.order) {
+    const raw = fs.readFileSync(path.join(ROOT, 'content', 'rehber', slug + '.html'), 'utf8');
+    const e = (m) => errs.push(`${slug}: ${m}`);
+    if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug)) e('slug yalnızca küçük harf, rakam ve tire içermeli');
+    const m = raw.match(/^<!--\n([\s\S]*?)\n-->/);
+    if (!m) { e('ön bilgi (<!-- {json} -->) yok'); continue; }
+    let g; try { g = JSON.parse(m[1]); } catch { e('ön bilgi JSON hatalı'); continue; }
+    const body = raw.slice(m[0].length);
+    if (typeof g.title !== 'string' || g.title.length < 20 || g.title.length > 95) e('title 20–95 karakter olmalı');
+    if (titles.has(g.title)) e('aynı başlıkta başka yazı var'); titles.add(g.title);
+    if (typeof g.desc !== 'string' || g.desc.length < 80 || g.desc.length > 220) e('desc 80–220 karakter olmalı');
+    if (!CATS.has(g.cat)) e('cat geçersiz: ' + g.cat);
+    if (!Number.isInteger(g.mins) || g.mins < 3 || g.mins > 30) e('mins 3–30 tam sayı olmalı');
+    if (typeof g.img !== 'string' || !g.img.startsWith('https://') || !imgOk(g.img)) e('img izinli bir kaynaktan https adres olmalı');
+    if (!Array.isArray(g.related) || g.related.some((r) => !SLUGS.has(r))) e('related içinde olmayan ürün var');
+    if (g.videos && (!Array.isArray(g.videos) || g.videos.some((v) => !YT.has(v)))) e('videos: önce videoyu ilgili ürünün "videos" listesine ekleyin');
+    if (g.date !== undefined && !validDate(g.date)) e('date YYYY-AA-GG ve bugünden ileri olmamalı');
+    if (g.updated !== undefined && !validDate(g.updated)) e('updated tarihi geçersiz');
+    const n = words(body); const yeni = !ILK.has(slug);
+    if (yeni && !g.date) e('yeni yazıda "date" (yayın tarihi) zorunlu');
+    if (n < (yeni ? 700 : 250)) e(`çok kısa (${n} kelime; en az ${yeni ? 700 : 250})`);
+    if ((body.match(/<h2>/g) || []).length < 3) e('en az 3 ara başlık (<h2>) olmalı');
+    if (/<(script|iframe|style|object|embed|form|input|link|meta)\b/i.test(body)) e('izin verilmeyen etiket (script/iframe/style/form…)');
+    if (/\son[a-z]+\s*=/i.test(body) || /javascript:/i.test(body)) e('olay özniteliği veya javascript: bağlantısı');
+    if (/<h1[\s>]/i.test(body)) e('gövdede <h1> olmamalı (başlık otomatik)');
+    for (const re of BAD) if (re.test(body) || re.test(g.title) || re.test(g.desc)) e('yer tutucu/kalitesiz ifade: ' + re);
+    for (const h of body.matchAll(/href="([^"]+)"/g)) if (!/^(https:\/\/|\.\.\/|[a-z0-9-]+\.html|#)/.test(h[1])) e('bağlantı biçimi: ' + h[1]);
+    const opens = (body.match(/<(p|ul|ol|li|h2|h3|div|table|tr|td|th|blockquote|strong|em|b|i|a)\b/g) || []).length;
+    const closes = (body.match(/<\/(p|ul|ol|li|h2|h3|div|table|tr|td|th|blockquote|strong|em|b|i|a)>/g) || []).length;
+    if (opens !== closes) e(`etiketler dengesiz (${opens} açılış / ${closes} kapanış)`);
+  }
+  assert.deepStrictEqual(errs, []);
+});
+
+test('ürünler: fotoğraf, YouTube ve Instagram kayıtları', () => {
+  const errs = [];
+  for (const p of URUN.products) {
+    const e = (m) => errs.push(`${p.slug}: ${m}`);
+    if (!Array.isArray(p.imgs) || p.imgs.length < 1 || p.imgs.length > 16) e('imgs 1–16 görsel olmalı');
+    for (const u of [...p.imgs, p.card, ...(p.hero ? [p.hero] : [])]) if (!imgOk(u)) e('izinsiz görsel kaynağı/biçimi: ' + u);
+    if (new Set(p.imgs).size !== p.imgs.length) e('tekrarlanan görsel');
+    const vs = p.videos || [];
+    for (const v of vs) {
+      if (!Array.isArray(v) || v.length !== 4 || !/^[A-Za-z0-9_-]{11}$/.test(v[0]) || !v[1] || !v[2] || !/^\d{1,2}(:\d{2}){1,2}$/.test(v[3])) e('video biçimi [id, başlık, kanal, süre]: ' + JSON.stringify(v));
+    }
+    if (new Set(vs.map((v) => v[0])).size !== vs.length) e('tekrarlanan video');
+    if (vs.length > 20) e('en fazla 20 video');
+    const ig = p.instagram || [];
+    for (const u of ig) if (!IG.test(u)) e('Instagram adresi biçimi/hesabı: ' + u);
+    if (new Set(ig).size !== ig.length || ig.length > 8) e('Instagram: tekrar yok, en fazla 8');
+  }
+  for (const u of URUN.instagramGeneral || []) if (!IG.test(u)) errs.push('instagramGeneral: ' + u);
+  assert.deepStrictEqual(errs, []);
+});
+
+test('kullanıcı yorumları: yalnızca kaynağı belli gerçek yorumlar', () => {
+  const Y = C('yorumlar.json').yorumlar || {};
+  const KAYNAK = { 'sualtiscooter.com': ['sualtiscooter.com', 'www.sualtiscooter.com'], 'store.sublue.com': ['store.sublue.com'], 'Google': ['www.google.com', 'maps.google.com', 'g.co', 'maps.app.goo.gl', 'goo.gl'], 'Trendyol': ['www.trendyol.com'], 'Hepsiburada': ['www.hepsiburada.com'], 'Amazon': ['www.amazon.com.tr', 'www.amazon.com', 'www.amazon.de'], 'YouTube': ['www.youtube.com', 'youtu.be'], 'Instagram': ['www.instagram.com'] };
+  const errs = []; const seen = new Set();
+  for (const [slug, list] of Object.entries(Y)) {
+    if (!SLUGS.has(slug)) { errs.push('olmayan ürün: ' + slug); continue; }
+    if (!Array.isArray(list)) { errs.push(slug + ': liste olmalı'); continue; }
+    list.forEach((y, i) => {
+      const e = (m) => errs.push(`${slug}#${i}: ${m}`);
+      if (typeof y.ad !== 'string' || y.ad.length < 2 || y.ad.length > 40) e('ad 2–40 karakter');
+      if (!Number.isInteger(y.puan) || y.puan < 1 || y.puan > 5) e('puan 1–5 tam sayı');
+      if (typeof y.metin !== 'string' || y.metin.length < 15 || y.metin.length > 1500) e('metin 15–1500 karakter');
+      if (/<|>/.test(y.metin || '') || /<|>/.test(y.ad || '')) e('HTML içeremez');
+      if (!validDate(y.tarih || '')) e('tarih YYYY-AA-GG, gelecekte olamaz');
+      const hosts = KAYNAK[y.kaynak];
+      if (!hosts) e('kaynak izinli listede değil: ' + y.kaynak);
+      let h = ''; try { h = new URL(y.url).host; } catch { e('url geçersiz'); }
+      if (hosts && h && (!y.url.startsWith('https://') || !hosts.includes(h))) e('url, kaynak sitesine ait olmalı: ' + y.url);
+      if (y.ceviri !== undefined && (!/^[a-z]{2}$/.test(y.ceviri) || typeof y.orijinal !== 'string' || y.orijinal.length < 15)) e('çeviri yorumda dil kodu ve orijinal metin zorunlu');
+      const key = (y.metin || '').toLowerCase().replace(/\s+/g, ' ').trim();
+      if (seen.has(key)) e('aynı yorum iki kez'); seen.add(key);
+    });
+  }
+  assert.deepStrictEqual(errs, []);
+});

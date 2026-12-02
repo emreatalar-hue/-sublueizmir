@@ -2,7 +2,7 @@ import { notFound } from 'next/navigation';
 import { CATN, SITE, SERVIS, SLUGS, IG_GENERAL, DISTRICTS, short, wa, img } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
-import { Shell, BuyBlock, Card, Videos, Insta, Modes, Share, StickyBar, RecentlyViewed, JsonLd, InlineScript, js, ext } from '@/components/parcalar';
+import { Shell, BuyBlock, Card, Videos, Insta, Modes, Share, StickyBar, RecentlyViewed, Yorumlar, JsonLd, InlineScript, js, ext } from '@/components/parcalar';
 import { Ic, pickIcon, Truck, Pin, Shield } from '@/components/ikonlar';
 
 export const revalidate = 600;
@@ -92,6 +92,7 @@ export default async function Urun({ params }) {
         <div className="tabbar" role="tablist">{tabs.map(([k, lbl], i) => <button key={k} type="button" role="tab" data-t={k} className={i === 0 ? 'on' : undefined}>{lbl}</button>)}</div>
         {tabs.map(([k, lbl, c]) => <div key={k} className="pane" id={`t-${k}`} data-t={k}><h2 className="pane-h">{lbl}</h2>{c}</div>)}
       </section>
+      <Yorumlar p={p} />
       <section className="wrap sec cta reveal"><BuyBlock p={p} cat={cat} /></section>
       {rel.length > 0 && <section className="wrap sec"><h2>Aynı kategoride</h2><div className="grid">{rel.map((q) => <Card key={q.slug} p={q} cat={cat} />)}</div></section>}
       <section className="wrap sec reveal">

@@ -1,4 +1,4 @@
-import { CATEGORIES, CATN, CONTACT, HOME, INSTAGRAM, IG_HANDLE, GUIDES, ORG, WA, wa, img } from '@/lib/site';
+import { CATEGORIES, CATN, CONTACT, HOME, INSTAGRAM, IG_HANDLE, ORG, WA, wa, img, newestGuides } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, Card, GuideCard, RecentlyViewed, JsonLd, InlineScript, js, ext } from '@/components/parcalar';
@@ -51,7 +51,7 @@ export default function Home() {
       <section className="wrap sec reveal">
         <div className="sec-h"><h2>Rehber &amp; Bilgi</h2><a className="more-l" href="/rehber">Tüm yazılar →</a></div>
         <p className="lead">Satın almadan önce ve sonra bilmeniz gereken her şey: model seçimi, güvenlik, batarya bakımı, seyahat ve çekim.</p>
-        <div className="gcards">{[GUIDES[0], GUIDES[2], GUIDES[3]].map((g) => <GuideCard key={g.slug} g={g} />)}</div>
+        <div className="gcards">{newestGuides(3).map((g) => <GuideCard key={g.slug} g={g} />)}</div>
       </section>
       <RecentlyViewed />
       <section className="wrap sec">

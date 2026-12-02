@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { GUIDES, GCATN, SITE, YTALL, wa } from '@/lib/site';
+import { GUIDES, GCATN, SITE, YTALL, wa, trDate } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, Card, GuideCard, Player, JsonLd, ext } from '@/components/parcalar';
@@ -47,7 +47,7 @@ export default async function Rehber({ params }) {
   const nxt = GUIDES[(gi + 1) % GUIDES.length];
 
   const ald = { '@context': 'https://schema.org', '@type': 'Article', headline: g.title, description: g.desc, inLanguage: 'tr',
-    datePublished: '2026-11-29', dateModified: '2026-11-29', wordCount: g.words,
+    datePublished: g.date, dateModified: g.updated || g.date, wordCount: g.words,
     author: { '@type': 'Organization', name: 'SUBLUE İzmir' }, publisher: { '@type': 'Organization', name: 'Batı Teknoloji Elektronik Ticaret Ltd. Şti.' },
     mainEntityOfPage: `${SITE}/rehber/${g.slug}`, image: g.img };
   const gbc = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -63,7 +63,7 @@ export default async function Rehber({ params }) {
           <div className="wrap">
             <nav className="bc"><a href="/">Ana Sayfa</a> › <a href="/rehber">Rehber</a> › <span>{GCATN[g.cat]}</span></nav>
             <h1>{g.title}</h1><p>{g.desc}</p>
-            <div className="gmeta"><Ic n="book" size={16} /> {g.mins} dk okuma · {g.words} kelime · Güncelleme: 29.11.2026 · SUBLUE İzmir</div>
+            <div className="gmeta"><Ic n="book" size={16} /> {g.mins} dk okuma · {g.words} kelime · {g.updated ? 'Güncelleme' : 'Yayın'}: {trDate(g.updated || g.date)} · SUBLUE İzmir</div>
           </div>
         </header>
         <div className="wrap glay">
