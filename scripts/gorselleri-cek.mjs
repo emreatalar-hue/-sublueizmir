@@ -16,7 +16,8 @@ const site = await import(path.join(ROOT, 'lib', 'site.js'));
 
 const OUT = path.join(ROOT, 'public', 'img');
 const MAN = path.join(OUT, 'manifest.json');
-const WIDTHS = [480, 960, 1600];
+const WIDTHS = [480, 960, 1600, 2400]; // 2400: ürün görselini büyütme (zoom) penceresi için yüksek çözünürlük
+const SURUM = 2; // biçim değişince eski kayıtlar yeniden üretilir (2: 2400 px eklendi, kaynakların tam boyutlu orijinali)
 const IMG_RE = /https?:\/\/[^\s"'()<>]+?\.(?:jpe?g|png|webp|gif|avif)(?:\?[^\s"'()<>]*)?/gi;
 
 fs.mkdirSync(OUT, { recursive: true });
@@ -32,7 +33,8 @@ for (const f of walk(path.join(ROOT, 'content'))) {
   for (const m of fs.readFileSync(f, 'utf8').matchAll(IMG_RE)) urls.add(m[0].replace(/&amp;/g, '&'));
 }
 // YouTube küçük resimleri ve kendi alanımız hariç
-const todo = [...urls].filter((u) => /^https?:/.test(u) && !/ytimg\.com|youtube\.com|sublueizmir\.com/.test(u) && !man.images[u]);
+const eski = (u) => man.images[u] && (man.images[u].v || 1) < SURUM;
+const todo = [...urls].filter((u) => /^https?:/.test(u) && !/ytimg\.com|youtube\.com|sublueizmir\.com/.test(u) && (!man.images[u] || eski(u)));
 console.log(`kullanılan görsel: ${urls.size} · zaten yerelde: ${Object.keys(man.images).length} · indirilecek: ${todo.length}`);
 
 const id = (u) => crypto.createHash('sha1').update(u).digest('hex').slice(0, 12);
@@ -50,19 +52,50 @@ async function fetchBuf(u) {
   }
 }
 
+/**
+ * En yüksek çözünürlüklü kaynak adayları (sırayla denenir, en büyük görsel kullanılır):
+ *  - WordPress (sublue.fr): "-1024x576.jpg" gibi küçültülmüş kopyanın orijinali ("…​.jpg")
+ *  - Shopify (store.sublue.com CDN): adres zaten orijinali verir; boyut parametreleri kaldırılır
+ */
+function adaylar(u) {
+  const c = [];
+  const wp = u.match(/^(https?:\/\/[^?#]+?)-\d{2,4}x\d{2,4}(\.(?:jpe?g|png|webp))(\?.*)?$/i);
+  if (wp) { c.push(wp[1] + wp[2]); c.push(wp[1].replace(/-min$/, '') + wp[2]); }
+  if (/cdn\.shopify\.com/.test(u)) c.push(u.replace(/([?&])(width|height|crop)=[^&]*/g, '$1').replace(/[?&]+$/, ''));
+  c.push(u);
+  return [...new Set(c)];
+}
+async function enIyi(u) {
+  let best = null;
+  for (const a of adaylar(u)) {
+    try {
+      const buf = await fetchBuf(a);
+      const meta = await sharp(buf, { failOn: 'none' }).metadata();
+      if (!meta.width) continue;
+      if (!best || meta.width > best.meta.width) best = { buf, meta, src: a };
+    } catch { /* aday yoksa sıradakine */ }
+  }
+  if (!best) throw new Error('hiçbir kaynaktan indirilemedi');
+  return best;
+}
+
 let ok = 0, bad = 0;
 async function one(u) {
   try {
-    const buf = await fetchBuf(u);
-    const meta = await sharp(buf, { failOn: 'none' }).metadata();
+    const { buf, meta: m0, src: kaynak } = await enIyi(u);
+    const meta = m0;
+    // çok büyük/bozuk dosyalara karşı sınır (piksel bombası)
+    if ((meta.width || 0) * (meta.height || 0) > 80e6) throw new Error('görsel çok büyük: ' + meta.width + 'x' + meta.height);
     const k = id(u), ws = [];
     for (const w of WIDTHS) {
       // küçük orijinal büyütülmez: orijinalden geniş boyut üretilmez (en küçük boyut her zaman üretilir)
       if (ws.length && meta.width && w > meta.width * 1.15) break;
-      await sharp(buf, { failOn: 'none' }).rotate().resize({ width: w, withoutEnlargement: true }).webp({ quality: 80 }).toFile(path.join(OUT, `${k}-${w}.webp`));
+      await sharp(buf, { failOn: 'none', limitInputPixels: 80e6 }).rotate().resize({ width: w, withoutEnlargement: true }).webp({ quality: 80 }).toFile(path.join(OUT, `${k}-${w}.webp`));
       ws.push(w);
     }
-    man.images[u] = { id: k, w: ws, ow: meta.width || null, oh: meta.height || null, alindi: new Date().toISOString().slice(0, 10) };
+    // eski sürümden kalan, artık üretilmeyen boyut dosyaları silinir
+    for (const w of (man.images[u] && man.images[u].w) || []) if (!ws.includes(w)) fs.rmSync(path.join(OUT, `${k}-${w}.webp`), { force: true });
+    man.images[u] = { id: k, w: ws, ow: meta.width || null, oh: meta.height || null, v: SURUM, kaynak: kaynak !== u ? kaynak : undefined, alindi: new Date().toISOString().slice(0, 10) };
     delete man.failed[u]; ok++;
   } catch (e) {
     man.failed[u] = String(e.message || e).slice(0, 120); bad++;
