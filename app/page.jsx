@@ -1,4 +1,4 @@
-import { CATEGORIES, CATN, CONTACT, HOME, INSTAGRAM, IG_HANDLE, ORG, ORG_ID, SITE, WA, wa, img, newestGuides } from '@/lib/site';
+import { CATEGORIES, CATN, CONTACT, HOME, INSTAGRAM, IG_HANDLE, ORG, ORG_ID, SITE, srcset, WA, wa, img, newestGuides } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, Card, GuideCard, RecentlyViewed, JsonLd, InlineScript, js, ext } from '@/components/parcalar';
@@ -22,11 +22,17 @@ export default function Home() {
   return (
     <Shell cat={cat}>
       <section className="hero">
-        {hero.map((p) => (
-          <a key={p.slug} className="slide" href={`/urunler/${p.slug}`} style={{ backgroundImage: `url('${img(p.hero || p.imgs[0], 2000)}')` }}>
-            <div><small>{CATN[p.cat]}</small><h2>{p.name}</h2><p>{p.tagline}</p><span className="btn">Keşfet</span></div>
-          </a>
-        ))}
+        {hero.map((p, i) => {
+          const s = p.hero || p.imgs[0];
+          // gerçek <img>: tarayıcı ilk görseli erkenden ve ekrana uygun boyutta yükler (LCP)
+          return (
+            <a key={p.slug} className="slide" href={`/urunler/${p.slug}`}>
+              <img className="slide-bg" src={img(s, 1600)} srcSet={srcset(s)} sizes="(max-width: 860px) 100vw, 50vw" alt=""
+                decoding="async" fetchPriority={i === 0 ? 'high' : undefined} loading={i < 2 ? 'eager' : 'lazy'} />
+              <div><small>{CATN[p.cat]}</small><p className="slide-t">{p.name}</p><p>{p.tagline}</p><span className="btn">Keşfet</span></div>
+            </a>
+          );
+        })}
       </section>
       <section className="wrap intro">
         <h1>SUBLUE İzmir — Su Altı Scooter ve Havuz Robotları</h1>
@@ -80,7 +86,7 @@ export default function Home() {
           <span className="btn btn-ig">Instagram&apos;da Takip Et</span>
         </a>
       </section>
-      <section className="wrap sec acc-cta"><h2>Aksesuarlar</h2><p className="lead">Bataryalar, şarj cihazları, sırt çantaları ve çekim aksesuarları.</p><a className="btn" href="/aksesuarlar">Tüm Aksesuarlar</a></section>
+      <section className="wrap sec acc-cta dusk-sec"><h2>Aksesuarlar</h2><p className="lead">Bataryalar, şarj cihazları, sırt çantaları ve çekim aksesuarları.</p><a className="btn" href="/aksesuarlar">Tüm Aksesuarlar</a></section>
       <InlineScript code={`window.FINDER=${js(FD)};window.WA=${js(WA)};`} />
       <JsonLd data={ORG} /><JsonLd data={{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'SUBLUE İzmir', url: SITE + '/', inLanguage: 'tr-TR', publisher: { '@id': ORG_ID } }} />
     </Shell>

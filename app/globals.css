@@ -454,3 +454,33 @@ dl.gloss dt{font-weight:800;padding-right:16px}
 .kbody p{margin:0 0 14px}.kbody ul,.kbody ol{margin:0 0 14px;padding-left:22px}.kbody li{margin:4px 0}.kbody h3{margin:18px 0 8px;font-size:18px}
 .kbody a{color:var(--sea);text-decoration:underline}
 .kbody table{width:100%;border-collapse:collapse;margin:0 0 16px;font-size:14px}.kbody th,.kbody td{border:1px solid var(--line);padding:8px 10px;text-align:left}
+
+/* ===== Kyoto dusk: lacivert → mavi → şeftali → turuncu (marka renkleriyle aynı aile) =====
+   Metin her zaman koyu bölgede veya düz zeminde kalır; desen (rakam dokusu) çok hafif ve yalnızca kutuların kenarında. */
+:root{--dusk-0:#0a1222;--dusk-1:#13284f;--dusk-2:#2b5ba3;--dusk-3:#9bb0c9;--dusk-4:#f2b27c;--dusk-5:#e8721c;
+  --dusk:linear-gradient(180deg,var(--dusk-0) 0%,var(--dusk-1) 30%,var(--dusk-2) 58%,var(--dusk-3) 76%,var(--dusk-4) 90%,var(--dusk-5) 100%);
+  --digits:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Cg fill='white' font-family='ui-monospace,Menlo,monospace' font-size='9'%3E%3Ctext x='3' y='11'%3E0%3C/text%3E%3Ctext x='25' y='11'%3E1%3C/text%3E%3Ctext x='14' y='33'%3E7%3C/text%3E%3Ctext x='36' y='33'%3E3%3C/text%3E%3C/g%3E%3C/svg%3E")}
+/* hero: gerçek görseller, aralarda ve altta dusk geçişi */
+.hero{background:var(--dusk);position:relative}
+.slide{overflow:hidden;background:var(--dusk-0)}
+.slide-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.slide:before{z-index:1;background:linear-gradient(180deg,rgba(10,18,34,0) 25%,rgba(10,18,34,.5) 60%,rgba(19,40,79,.88))}
+.slide:after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;z-index:2;background:linear-gradient(90deg,var(--dusk-2),var(--dusk-4),var(--dusk-5))}
+.slide>div{position:relative;z-index:2}
+.slide-t{font-size:clamp(24px,3vw,38px);line-height:1.15;margin:4px 0;font-weight:700}
+.slide small{color:var(--dusk-4)}
+/* bölüm geçişi 1: hero'dan içeriğe sıcak, yumuşak bir ışık */
+.intro{background:linear-gradient(180deg,#fdeee2 0,rgba(253,238,226,0) 180px)}
+/* model bulucu: derinden yüzeye dusk + köşede gün batımı ışığı */
+.finder{background:radial-gradient(120% 90% at 100% 115%,rgba(242,178,124,.5),rgba(242,178,124,0) 55%),linear-gradient(160deg,var(--dusk-0),var(--dusk-1) 45%,var(--dusk-2))}
+/* rakam dokusu: yalnızca kutuların sağ kenarına doğru, çok hafif */
+.finder,.ig-box,.wa-box{position:relative;overflow:hidden;isolation:isolate}
+.finder:after,.ig-box:after,.wa-box:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:var(--digits);opacity:.08;
+  -webkit-mask-image:linear-gradient(90deg,transparent 35%,#000);mask-image:linear-gradient(90deg,transparent 35%,#000)}
+.ig-box{background:linear-gradient(120deg,var(--dusk-1),var(--dusk-2) 55%,#c2570c)}
+.btn-ig{color:#13284f}
+/* bölüm geçişi 2: aksesuar çağrısı yüzey ışığında, alt bilgi derinlikte */
+.dusk-sec{background:linear-gradient(180deg,rgba(242,178,124,0),rgba(242,178,124,.22));border-radius:24px;padding-bottom:40px}
+.ftr{background:linear-gradient(180deg,var(--dusk-1),var(--dusk-0) 260px);position:relative}
+.ftr:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--dusk-2),var(--dusk-4),var(--dusk-5))}
+@media(prefers-reduced-transparency:reduce){.finder:after,.ig-box:after,.wa-box:after{display:none}}

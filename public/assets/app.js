@@ -7,8 +7,11 @@
   if ('IntersectionObserver' in window && !reduce) {
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
-    }, { threshold: 0.12 });
+    }, { threshold: 0, rootMargin: '0px 0px -40px 0px' });
     rv.forEach(function (el) { el.classList.add('pre'); io.observe(el); });
+    // hızlı kaydırmada (ya da sayfa sonuna atlayınca) gözden kaçan bloklar: ekranın üstünde kalmışsa hemen göster
+    var sweep = function () { rv.forEach(function (el) { if (!el.classList.contains('in') && el.getBoundingClientRect().top < innerHeight) { el.classList.add('in'); io.unobserve(el); } }); };
+    var st; addEventListener('scroll', function () { clearTimeout(st); st = setTimeout(sweep, 120); }, { passive: true });
   }
 
   // --- Model bulucu
