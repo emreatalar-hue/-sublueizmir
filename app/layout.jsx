@@ -6,6 +6,8 @@ export const metadata = {
   metadataBase: new URL(SITE),
   icons: { icon: [{ url: '/assets/favicon.svg', type: 'image/svg+xml' }], apple: '/assets/icon-192.png' },
   manifest: '/manifest.webmanifest',
+  // Google Search Console doğrulaması (isteğe bağlı; DNS ile doğrulandıysa gerekmez)
+  ...(process.env.GOOGLE_SITE_VERIFICATION ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION.trim() } } : {}),
 };
 
 export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#0b1622' };

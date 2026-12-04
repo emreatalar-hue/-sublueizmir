@@ -148,6 +148,14 @@
   document.querySelectorAll('.dd-btn').forEach(function (b) {
     b.addEventListener('click', function (ev) { ev.stopPropagation(); var dd = b.parentNode; var o = dd.classList.toggle('open'); b.setAttribute('aria-expanded', o); });
   });
+  // Masaüstünde fare menüden çıkınca hemen kapanmasın (çapraz/aşağı hareket için kısa tolerans)
+  if (window.matchMedia && window.matchMedia('(hover: hover) and (min-width: 1025px)').matches) {
+    document.querySelectorAll('.dd').forEach(function (dd) {
+      var t;
+      dd.addEventListener('mouseenter', function () { clearTimeout(t); dd.classList.add('hov'); });
+      dd.addEventListener('mouseleave', function () { clearTimeout(t); t = setTimeout(function () { dd.classList.remove('hov'); }, 300); });
+    });
+  }
   document.addEventListener('click', function (ev) { document.querySelectorAll('.dd.open').forEach(function (d) { if (!d.contains(ev.target)) d.classList.remove('open'); }); });
   document.querySelectorAll('.nav a').forEach(function (a) { a.addEventListener('click', function () { document.body.classList.remove('menu-open'); document.querySelectorAll('.dd.open').forEach(function (d) { d.classList.remove('open'); }); }); });
 

@@ -40,6 +40,7 @@ GA_ID=
 - `SUBLUE_KEY` üretmek için herhangi bir bilgisayarda: `node -e "console.log(require('crypto').randomBytes(24).toString('hex'))"` (ya da 32 karakterlik rastgele bir parola).
 - SMTP boş bırakılırsa e-postalar `/app/data/giden-posta.log` dosyasına yazılır; site yine çalışır.
 - `GA_ID`: Google Analytics ölçüm kimliği (`G-XXXXXXX`), isteğe bağlı. Analitik yalnızca ziyaretçi çerezleri kabul ederse yüklenir.
+- `GOOGLE_SITE_VERIFICATION`: Search Console'da "HTML etiketi" yöntemi seçilirse `content="..."` içindeki kod, isteğe bağlı. Önerilen yöntem DNS (Alan adı mülkü) doğrulamasıdır; o zaman bu değişken gerekmez.
 - `PORT`, `DATA_DIR`, `NODE_ENV` görüntüde zaten ayarlıdır; girmeyin.
 
 **DNS:** `sublueizmir.com` ve `www.sublueizmir.com` için A kaydı Easypanel sunucusunun IP'sine. SSL sertifikasını Easypanel DNS yönlendikten sonra otomatik alır.

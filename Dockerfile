@@ -15,6 +15,9 @@ COPY . .
 # Google Analytics kimliği derlemede de okunur (Easypanel ortam değişkeni GA_ID)
 ARG GA_ID=""
 ENV GA_ID=${GA_ID}
+# Search Console HTML etiketi kodu (isteğe bağlı)
+ARG GOOGLE_SITE_VERIFICATION=""
+ENV GOOGLE_SITE_VERIFICATION=${GOOGLE_SITE_VERIFICATION}
 RUN npm run build
 
 FROM node:22-bookworm-slim AS run

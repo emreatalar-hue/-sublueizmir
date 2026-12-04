@@ -100,6 +100,13 @@ test('etkileşimler', { skip }, async () => {
   await pg.click('.dd-btn'); await pg.waitForTimeout(150);
   const tops = await pg.evaluate(() => [...document.querySelectorAll('.mcol')].map((c) => Math.round(c.querySelector('a').getBoundingClientRect().top)));
   assert.strictEqual(new Set(tops).size, 1, 'mega menü hizalı olmalı ' + tops); await pg.keyboard.press('Escape');
+  // fare ile menü: düğmeden aşağı inip bir ürüne tıklanabilmeli (aradaki boşlukta kapanmamalı)
+  await pg.goto(BASE + '/'); await pg.mouse.move(5, 500);
+  const bb = await pg.locator('.dd-btn').boundingBox(); await pg.mouse.move(bb.x + bb.width / 2, bb.y + bb.height / 2); await pg.waitForTimeout(150);
+  const link = pg.locator('.mega .mcol a:not(.mcat)').first(); const lb = await link.boundingBox();
+  await pg.mouse.move(bb.x + bb.width / 2, lb.y + lb.height / 2, { steps: 25 }); await pg.mouse.move(lb.x + 10, lb.y + lb.height / 2, { steps: 25 });
+  assert.ok(await link.isVisible(), 'fare aşağı inerken mega menü açık kalmalı');
+  const hedef = await link.getAttribute('href'); await pg.mouse.down(); await pg.mouse.up(); await pg.waitForURL('**' + hedef);
   // model bulucu
   await pg.goto(BASE + '/');
   for (let i = 0; i < 3; i++) { const b = await pg.$$('.f-step:not([hidden]) .f-opts button'); if (!b.length) break; await b[0].click(); await pg.waitForTimeout(450); }
