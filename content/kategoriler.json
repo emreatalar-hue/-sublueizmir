@@ -2,9 +2,9 @@
  "pages": [
   {
    "slug": "su-alti-scooter",
-   "title": "Su Altı Scooter Modelleri ve Fiyatları | SUBLUE İzmir",
-   "desc": "VAPOR Pro'dan Swii'ye tüm SUBLUE su altı scooter modelleri: kime hangisi uygun, hız, süre ve batarya. Garanti belgeli; servis Erke Marine üzerinden.",
-   "h1": "Su Altı Scooter Modelleri",
+   "title": "Su Altı Scooter (Deniz Scooter) Modelleri ve Fiyatları",
+   "desc": "Su altı scooter, deniz scooter ve sea scooter modelleri: VAPOR'dan Swii'ye hız, süre ve batarya karşılaştırması. Garanti belgeli, İzmir bayisi.",
+   "h1": "Su Altı Scooter (Deniz Scooter) Modelleri",
    "intro": "<p>Su altı scooter'ı (sea scooter), elinizle tuttuğunuz ve sizi su içinde çeken elektrikli bir itki cihazıdır. Paletle uzun sürede ve yorularak geçeceğiniz mesafeyi rahatça geçmenizi, koy koy dolaşmanızı, çocuklarınızla havuzda yeni bir oyun keşfetmenizi ya da dalış noktasına enerjinizi harcamadan ulaşmanızı sağlar. Bu sayfada SUBLUE'nun Türkiye'de sunulan tüm scooter modellerini dört grupta topladık ve hangisinin size uygun olduğunu bulmanız için kısa bir yol haritası hazırladık.</p><p>Tüm ürünler SUBLUE'nun Türkiye distribütörü Erke Marine üzerinden gelir; garanti belgeli, 2 yıl yasal garanti ile satılır ve servis Erke Marine üzerinden yürütülür. Satın Al düğmeleri sizi sualtiscooter.com'daki ilgili ürün sayfasına götürür; sualtiscooter.com, bu siteyi işleten Batı Teknoloji'nin satış sitesidir.</p>",
    "sections": [
     {
@@ -63,6 +63,10 @@
    ],
    "faq": [
     {
+     "q": "Su altı scooter, deniz scooter ve sea scooter aynı şey mi?",
+     "a": "Evet. Üçü de su altında veya yüzeyde sizi çeken, şarjlı elektrikli itki cihazının farklı adlarıdır. Türkiye'de \"deniz scooter\" ve İngilizce \"sea scooter\" adları da sık kullanılır; dalış dünyasında ise DPV (dalgıç itki aracı) denir. Modeller hız, derinlik dayanımı, çalışma süresi ve batarya kapasitesine göre ayrılır."
+    },
+    {
      "q": "Su altı scooter'ı kullanmak için dalış eğitimi gerekir mi?",
      "a": "Yüzeyde ve sığ suda şnorkelle kullanım için dalış sertifikası gerekmez, ancak yüzme bilmeniz şarttır. Scooter'ı tüplü dalışta veya serbest dalışta kullanacaksanız ilgili sertifikalı eğitimi almış olmalısınız."
     },
@@ -90,9 +94,9 @@
   },
   {
    "slug": "havuz-robotu",
-   "title": "Akıllı Havuz Robotu: BlueNexus ve BN Pro | SUBLUE İzmir",
-   "desc": "Kablosuz, haritalama yapan SUBLUE havuz robotları: havuz alanına göre BlueNexus mı BN Pro mu, filtre seçimi, bakım ve doğru kullanım önerileri.",
-   "h1": "Akıllı Havuz Robotu: BlueNexus ve BN Pro",
+   "title": "Kablosuz Havuz Temizleme Robotu: BlueNexus ve BN Pro",
+   "desc": "Kablosuz, şarjlı havuz temizleme robotu: SUBLUE BlueNexus ve BN Pro. Havuz alanına göre model seçimi, filtre, bakım ve kullanım önerileri.",
+   "h1": "Kablosuz Havuz Temizleme Robotu: BlueNexus ve BN Pro",
    "intro": "<p>Havuz robotu, havuzun zeminini ve duvarlarını (modele göre basamak ve su hattını da) sizin yerinize temizleyen otonom bir cihazdır. SUBLUE'nun iki kablosuz modeli BlueNexus ve BN Pro, temizliğe başlamadan önce havuzun haritasını çıkarır ve rotasını buna göre planlar; böylece aynı yerden tekrar tekrar geçmek yerine alanı düzenli biçimde kapsar.</p><p>Bu sayfada hangi havuza hangi modelin uygun olduğunu, sipariş, teslimat ve servis bilgilerini bulacaksınız. Robotun çalışma prensibi, filtre seçimi ve su kimyası gibi konuları <a href=\"/rehber/havuz-robotu-rehberi\">havuz robotu rehberinde</a> ayrıntılı anlattık.</p>",
    "sections": [
     {
@@ -169,7 +173,7 @@
   },
   {
    "slug": "su-alti-goruntuleme",
-   "title": "Su Geçirmez Telefon Kılıfı H1 ve H1+ | SUBLUE İzmir",
+   "title": "Su Geçirmez Telefon Kılıfı (Su Altı Kılıfı) H1 ve H1+",
    "desc": "Telefonunuzu 10 m'ye kadar su altı kamerasına dönüştüren SUBLUE H1 ve H1+: farkları, kimler için uygun oldukları, çekim ve sızdırmazlık ipuçları.",
    "h1": "Su Altı Görüntüleme: H1 ve H1+ Su Geçirmez Telefon Kılıfı",
    "intro": "<p>Su altında gördüklerinizi kaydetmek için pahalı bir kamera ve kasa sistemine ihtiyacınız yok. SUBLUE H1 ve H1+, uyumlu bir akıllı telefonu 10 metreye kadar kullanılabilen bir su altı kamerasına dönüştüren akıllı kılıflardır. Bluetooth kumandası sayesinde telefonun dokunmatik ekranına ihtiyaç duymadan fotoğraf çekebilir, video kaydı başlatabilir ve ayarları değiştirebilirsiniz.</p><p>Bu sayfada iki model arasındaki farkı, hangi kullanıcıya hangisinin uygun olduğunu ve iyi görüntü için dikkat etmeniz gerekenleri özetledik.</p>",

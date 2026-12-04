@@ -1,0 +1,33 @@
+# SEO planı ve günlük rapor — sublueizmir.com
+
+Amaç: Türkiye'de (özellikle İzmir ve Ege'de) su altı scooter, havuz robotu ve su geçirmez telefon kılıfı aramalarında Google'da üst sıralara çıkmak; ziyaretçiyi sualtiscooter.com'daki satın alma sayfasına yönlendirmek.
+
+## Kelime haritası (2026-12-04 araştırması)
+
+Kaynak: Google sonuçlarında üst sıradaki pazar yerleri ve fiyat siteleri (Akakçe, Cimri, Epey, MediaMarkt, Teknosa, idefix, Hepsiburada, n11, Migros) ürünleri hangi adlarla listeliyor.
+
+| Kelime grubu | Öne çıkan aramalar | Hedef sayfa |
+|---|---|---|
+| Genel ürün adı | deniz scooter, sea scooter, su altı scooter, su altı deniz scooterı, dalış scooterı, şnorkel scooter | /su-alti-scooter, ana sayfa |
+| Fiyat niyeti | deniz scooter fiyatları, sea scooter fiyat, su altı scooter fiyat | /su-alti-scooter, ürün sayfaları |
+| Marka + model | sublue navbow fiyat, sublue vapor, sublue mix, sublue hagul, navbow + yedek akü | ürün sayfaları |
+| Çocuk / aile | çocuk deniz scooter, aile su oyuncağı | /urunler/hagul-ez, /urunler/swii, rehber/cocuklar-ve-aile |
+| Havuz | kablosuz havuz temizleme robotu, havuz temizlik makinesi, şarjlı / akülü havuz temizlik makinesi, havuz süpürge robotu | /havuz-robotu, /urunler/bn-pro, /urunler/bluenexus |
+| Telefon kılıfı | su geçirmez telefon kılıfı, su altı kılıfı, IPX8 kılıf | /su-alti-goruntuleme, /urunler/h1, /urunler/h1-plus |
+| Yerel | İzmir sea scooter, İzmir su altı scooter, aynı gün teslim | /izmir-su-alti-scooter |
+| Bilgi | en iyi sea scooter, deniz scooter nasıl kullanılır, uçakta batarya | rehberler |
+
+Rakipler: Akakçe, Cimri ve Epey kategori/karşılaştırma sayfaları; MediaMarkt, Teknosa, Hepsiburada, n11 ve idefix ürün sayfaları; "en iyi sea scooter" listeleri (eniyisinde.com.tr). Rakip markalar: CityMate, Nilox, Waydoo, Yamaha (sea scooter); Aiper, Zodiac, Goodrob, Beatbot, Wybot (havuz robotu).
+
+## Yapılanlar
+
+- 2026-12-04: Başlıklara ve açıklamalara "deniz scooter" / "sea scooter" / "kablosuz havuz temizleme robotu" / "su altı kılıfı" eklendi (ana sayfa, ürünler, kategori sayfaları); /su-alti-scooter'a "aynı şey mi?" sorusu.
+
+## Günlük rutin (her gün 10.00 raporu)
+
+1. Hedef kelimelerde Google sonuçlarını kontrol et (WebSearch): sublueizmir.com görünüyor mu, hangi sırada, rakipler kim.
+2. Yeni veya yükselen aramaları bul (ilgili aramalar, mevsimsel konular, yeni modeller).
+3. Bir veya iki somut iyileştirme yap: başlık/açıklama, içerik bölümü, iç bağlantı, yeni rehber konusu (OTOMASYON.md kurallarıyla). Testler geçmeden gönderme.
+4. Bu dosyanın "Yapılanlar" bölümüne bir satır ekle; raporu konuşmaya yaz.
+
+Kurallar: Doğruluk (OTOMASYON.md); anahtar kelime doldurma yok; rakip markaları kötüleme yok; üstünlük iddiası yok; fiyat/indirim iddiası yok.

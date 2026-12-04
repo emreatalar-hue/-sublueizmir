@@ -2,8 +2,8 @@
  "_aciklama": "Sayfa başına meta title (≤60 karakter) ve description (120–158 karakter). Anahtar: sayfa yolu. Burada olmayan sayfalar varsayılan başlığı kullanır.",
  "pages": {
   "": {
-   "title": "SUBLUE İzmir | Su Altı Scooter, Havuz Robotu, H1 Kılıf",
-   "desc": "SUBLUE VAPOR, Navbow, MixPro ve Mix su altı scooter'ları, BN Pro ve BlueNexus havuz robotları, H1 kılıflar. Garanti belgeli; servis Erke Marine'de."
+   "title": "Su Altı Scooter, Deniz Scooter, Havuz Robotu | SUBLUE İzmir",
+   "desc": "SUBLUE su altı scooter (deniz scooter, sea scooter), kablosuz havuz temizleme robotu ve su geçirmez telefon kılıfı. İzmir bayisi, garanti belgeli."
   },
   "aksesuarlar.html": {
    "title": "SUBLUE Yedek Batarya ve Aksesuarlar | SUBLUE İzmir",
@@ -14,7 +14,7 @@
    "desc": "VAPOR Pro, VAPOR, Navbow+, Navbow, MixPro, Mix, Swii ve Hagul EZ: hız, süre, derinlik, ağırlık ve batarya karşılaştırması. Size uygun modeli bulun."
   },
   "sss.html": {
-   "title": "Su Altı Scooter: Sıkça Sorulan Sorular | SUBLUE İzmir",
+   "title": "Su Altı Scooter (Sea Scooter): Sıkça Sorulan Sorular",
    "desc": "SUBLUE hakkında sık sorulanlar: model seçimi, kargo ve teslimat, 2 yıl yasal garanti, şarj, uçakla seyahat, bakım ve servis. Cevabı yoksa WhatsApp'tan sorun."
   },
   "iletisim.html": {
@@ -30,27 +30,27 @@
    "desc": "sublueizmir.com çerez politikası: zorunlu çerezler, harici içerik ve analitik çerezleri, amaçları ve tercihlerinizi nasıl değiştireceğiniz."
   },
   "urunler/vapor-pro.html": {
-   "title": "SUBLUE VAPOR Pro Su Altı Scooter | SUBLUE İzmir",
+   "title": "SUBLUE VAPOR Pro Sea Scooter: Fiyat ve Özellikler",
    "desc": "SUBLUE VAPOR Pro: 249 N itki, saatte 12 km'ye kadar 4 hız, 40 m derinlik, iki batarya, OTA güncelleme. Yat ve tüplü dalış için. Garanti belgeli."
   },
   "urunler/vapor.html": {
-   "title": "SUBLUE VAPOR Su Altı Scooter Fiyatı | SUBLUE İzmir",
+   "title": "SUBLUE VAPOR Deniz Scooter Fiyatı ve Özellikleri",
    "desc": "SUBLUE VAPOR: pompa-jet (pump-jet) itki, 210 N itki, 10 km/sa hız, 40 m derinlik, 60 dk kullanım, OTA güncelleme. 4 renk; güncel fiyat ve stok."
   },
   "urunler/navbow-plus.html": {
-   "title": "SUBLUE Navbow+ Su Altı Scooter | SUBLUE İzmir",
+   "title": "SUBLUE Navbow+ Sea Scooter: Fiyat ve Özellikler",
    "desc": "SUBLUE Navbow+: 2 m/s Turbo, 40 m, 60 dk; pusula, derinlik ve sıcaklık sensörü, hızlı şarj cihazı dahil. Serbest dalış ve su altı çekimi için."
   },
   "urunler/navbow.html": {
-   "title": "SUBLUE Navbow Su Altı Scooter Fiyatı | SUBLUE İzmir",
+   "title": "SUBLUE Navbow Sea Scooter Fiyatı ve Özellikleri",
    "desc": "SUBLUE Navbow: 137 N itki, 40 m derinlik, 3 hız (2 m/s Turbo), 60 dk. Alev kırmızı, aktif yeşil ve yedek bataryalı paket; güncel fiyat ve stok."
   },
   "urunler/mixpro.html": {
-   "title": "SUBLUE WhiteShark MixPro Su Altı Scooter | SUBLUE İzmir",
+   "title": "SUBLUE MixPro Su Altı Scooter Fiyatı | SUBLUE İzmir",
    "desc": "SUBLUE WhiteShark MixPro: 1,2 / 1,8 m/s iki hız, 60 dk, 40 m, çıkarılabilir 122 Wh batarya, şamandıra ve hızlı şarj dahil. Aileler için."
   },
   "urunler/mix.html": {
-   "title": "SUBLUE WhiteShark Mix Fiyatı | SUBLUE İzmir",
+   "title": "SUBLUE WhiteShark Mix Deniz Scooter Fiyatı",
    "desc": "SUBLUE WhiteShark Mix: 3,5 kg kompakt gövde, tek hız 1,5 m/s, 30 dk, 40 m, çıkarılabilir batarya ve şamandıra. Havuz ve plaj için; 3 renk."
   },
   "urunler/swii.html": {
@@ -58,7 +58,7 @@
    "desc": "SUBLUE Swii: yüzme eğitimi ve aile eğlencesi için iki elle kullanılan elektrikli yüzme tahtası. 0,6–1,0 m/s hız, 100 kg'a kadar, uygulamayla çocuk kilidi."
   },
   "urunler/hagul-ez.html": {
-   "title": "SUBLUE Hagul EZ Su Altı Scooter | SUBLUE İzmir",
+   "title": "SUBLUE Hagul EZ Çocuk Deniz Scooter | SUBLUE İzmir",
    "desc": "SUBLUE Hagul EZ: 3,5 kg, 15 m derinlik, 1,4 m/s, 50 dk'ya kadar kullanım. İlk su altı scooter deneyimi için kolay ve sezgisel; 8 yaş altına önerilmez."
   },
   "urunler/h1-plus.html": {
@@ -70,11 +70,11 @@
    "desc": "SUBLUE H1: telefonunuzla 10 m'ye kadar su altında 4K video ve fotoğraf. %92 ışık geçirgenliği, Bluetooth kumanda, 8 saat kumanda pili."
   },
   "urunler/bn-pro.html": {
-   "title": "SUBLUE BN Pro Kablosuz Havuz Robotu | SUBLUE İzmir",
+   "title": "SUBLUE BN Pro Kablosuz Havuz Temizleme Robotu",
    "desc": "SUBLUE BN Pro kablosuz havuz robotu: 400 m²'ye kadar havuz, önce haritalayıp sonra temizler, 18 m³/saat emiş, 3 saate kadar çalışma. Zemin ve duvar temizliği."
   },
   "urunler/bluenexus.html": {
-   "title": "SUBLUE BlueNexus Havuz Robotu | SUBLUE İzmir",
+   "title": "SUBLUE BlueNexus Kablosuz Havuz Temizleme Robotu",
    "desc": "SUBLUE BlueNexus: kablosuz akıllı havuz robotu, 200 m²'ye kadar havuz, rota planlama, basamak ve su hattı temizliği, 3 saat çalışma. Red Dot ödüllü tasarım."
   },
   "rehber/index.html": {
