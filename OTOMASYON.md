@@ -12,7 +12,7 @@ Değişiklikler **doğrudan yayına girer**: `main` dalına gönderilen her değ
 1. **Doğruluk her şeyden önce gelir.** Teknik değer, fiyat, garanti süresi, hız, derinlik ya da süre yalnızca `content/urunler.json` içindeki verilerden veya SUBLUE'nun resmi kaynaklarından (sublue.com, store.sublue.com, kullanım kılavuzları) alınır. Emin olmadığın bilgiyi yazma.
 2. **Asla uydurma:** yorum, alıntı, müşteri hikâyesi, istatistik, ödül, test sonucu.
 3. **Fiyatlara dokunma.** Fiyat ve stok otomatik güncellenir (`lib/fiyat.js`).
-4. **Dokunulmayacak yerler:** `.env*`, `data/`, `deploy/`, `.github/`, `lib/`, `app/`, `components/`, `public/`, `tests/`, `package*.json`. Görevler yalnızca `content/` klasörünü değiştirir.
+4. **Dokunulmayacak yerler:** `.env*`, `data/`, `Dockerfile`, `docker-entrypoint.sh`, `.github/`, `lib/`, `app/`, `components/`, `public/`, `tests/`, `package*.json`. Görevler yalnızca `content/` klasörünü değiştirir.
 5. **Dil:** sade, akıcı, doğru Türkçe; "siz" hitabı. Okur hem öğrenmeli hem markaya güvenmeli. Abartılı reklam dili ("muhteşem", "kaçırmayın!!!") kullanma.
 6. **Yayından önce:** `npm install` (ilk kez) → `npm test`. Testler geçmeden **gönderme (push)**. Test düşerse sebebini düzelt; düzeltemiyorsan o değişikliği geri al ve kalanları gönder.
 7. **Commit mesajı** Türkçe ve açıklayıcı olsun, ör. `Rehber: Teknede scooter güvenliği yazısı eklendi` veya `İçerik: Vapor'a 2 YouTube videosu, Mix'e 1 Instagram gönderisi`.

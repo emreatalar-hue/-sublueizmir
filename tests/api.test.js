@@ -46,6 +46,13 @@ test('eski .html adresleri 301 ile yeni adrese yönlenir', async () => {
   }
 });
 
+test('www adresi tek adrese yönlenir', async () => {
+  const r = H.middleware(H.wrapRequest(new Request('http://www.sublueizmir.com/urunler/mix?a=1', { headers: { host: 'www.sublueizmir.com' } })));
+  assert.strictEqual(r.status, 301); assert.strictEqual(r.headers.get('location'), 'https://sublueizmir.com/urunler/mix?a=1');
+  const ok = H.middleware(H.wrapRequest(new Request('http://sublueizmir.com/', { headers: { host: 'sublueizmir.com' } })));
+  assert.strictEqual(ok.headers.get('location'), null);
+});
+
 test('/api/fiyat: JSON, .php uyumluluğu, yetki, durum raporu, yenile', async () => {
   let r = await req('/api/fiyat.php'); assert.strictEqual(r.status, 200);
   const j = await r.json(); assert.strictEqual(Object.keys(j.items).length, 16); assert.strictEqual(j.items.pmu104.stock, true);

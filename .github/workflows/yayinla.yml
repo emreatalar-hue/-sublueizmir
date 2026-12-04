@@ -1,12 +1,10 @@
-# main dalına her gönderimde: bağımlılıkları kur → testler → next build → testler geçerse sunucuya SSH ile yükle ve yeniden başlat.
-# Gerekli GitHub "Secrets" (Settings > Secrets and variables > Actions):
-#   SSH_HOST          sunucu adresi (ör. 203.0.113.10)
-#   SSH_USER          yalnızca uygulama klasörüne yetkili dağıtım kullanıcısı (ör. sublue)
-#   SSH_KEY           bu iş akışı için üretilmiş özel SSH anahtarı (sunucuda authorized_keys'e eklenen)
-#   SSH_KNOWN_HOSTS   ssh-keyscan çıktısı (sunucu kimliğini sabitler; ortadaki-adam saldırısını önler)
-#   APP_DIR           sunucudaki klasör (ör. /srv/sublueizmir)
-# İsteğe bağlı "Variables": GA_ID (Google Analytics ölçüm kimliği)
-# Sunucudaki .env ve data/ klasörüne dokunulmaz. Derleme GitHub'da yapılır; sunucuda npm çalışmaz.
+# main dalına her gönderimde: bağımlılıklar → güvenlik denetimi → tüm testler → next build.
+# Hepsi geçerse Easypanel'e "yeniden yayınla" sinyali gönderilir; Easypanel kodu GitHub'dan çekip Dockerfile ile derler ve yayınlar.
+# Testlerden biri düşerse sinyal gönderilmez, site önceki hâliyle çalışmaya devam eder.
+#
+# Gerekli GitHub Secret (Settings > Secrets and variables > Actions > New repository secret):
+#   EASYPANEL_DEPLOY_URL   Easypanel → servis → Dağıtımlar (Deployments) bölümündeki "Deploy Webhook" adresi
+# Önemli: Easypanel'de "Otomatik Dağıtım / Auto Deploy" KAPALI olmalı; aksi hâlde testler beklenmeden yayınlanır.
 name: Yayınla
 on:
   push:
@@ -18,46 +16,26 @@ permissions: { contents: read }
 jobs:
   test:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: if [ -f package-lock.json ]; then npm ci; else npm install --no-audit --no-fund; fi
-      # bilinen güvenlik açığı: kritik seviyede yayın durur (yüksek seviye uyarı olarak görünür)
+      # bilinen güvenlik açığı: kritik seviyede yayın durur
       - run: npm audit --omit=dev --audit-level=critical
       - run: npx playwright install --with-deps chromium firefox webkit
       - run: npm test
       - run: npm run test:browser
       - run: npm run build
+        env: { NO_PRICE_TIMER: "1" }
   deploy:
     needs: test
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
-    environment: production
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with: { node-version: 22 }
-      - run: if [ -f package-lock.json ]; then npm ci; else npm install --no-audit --no-fund; fi
-      - run: npm run build
-        env: { GA_ID: "${{ vars.GA_ID }}", NO_PRICE_TIMER: "1" }
-      - run: npm prune --omit=dev
-      - name: SSH ayarı
+      - name: Easypanel'e yayın sinyali
+        env: { URL: "${{ secrets.EASYPANEL_DEPLOY_URL }}" }
         run: |
-          install -m 700 -d ~/.ssh
-          printf '%s\n' "${{ secrets.SSH_KEY }}" > ~/.ssh/id_ed25519 && chmod 600 ~/.ssh/id_ed25519
-          printf '%s\n' "${{ secrets.SSH_KNOWN_HOSTS }}" > ~/.ssh/known_hosts
-      - name: Sunucu mimarisi (x86-64 olmalı)
-        run: |
-          A=$(ssh "${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}" uname -m)
-          [ "$A" = "x86_64" ] || { echo "::error::Sunucu mimarisi $A; derleme x86-64 için yapıldı. KURULUM.md 2. bölüme bakın."; exit 1; }
-      - name: Dosyaları yükle
-        run: |
-          rsync -az --delete --exclude='/.next/cache/***' \
-            --include='/package.json' --include='/next.config.mjs' --include='/.env.ornek' --include='/README.md' --include='/KURULUM.md' \
-            --include='/.next/***' --include='/node_modules/***' --include='/public/***' --include='/content/***' --include='/deploy/***' \
-            --exclude='*' \
-            ./ "${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}:${{ secrets.APP_DIR }}/"
-      - name: Yeniden başlat ve doğrula
-        run: |
-          ssh "${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}" "cd '${{ secrets.APP_DIR }}' && mkdir -p data .next/cache && (pm2 reload sublueizmir || pm2 start deploy/ecosystem.config.cjs) && sleep 4 && curl -fsS http://127.0.0.1:3000/saglik && curl -fsS -o /dev/null http://127.0.0.1:3000/urunler/vapor"
+          if [ -z "$URL" ]; then echo "::warning::EASYPANEL_DEPLOY_URL tanımlı değil; testler geçti ama yayın tetiklenmedi."; exit 0; fi
+          curl -fsS -X POST --max-time 60 "$URL" -o /dev/null && echo "Easypanel yayını başlattı."

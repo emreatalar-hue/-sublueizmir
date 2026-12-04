@@ -42,7 +42,7 @@ npm run build && npm start   # yayın modu
 | `content/` | **Tüm içerik** (kod değiştirmeden düzenlenir): `site.json`, `urunler.json`, `aksesuarlar.json`, `karsilastirma.json`, `sss.json`, `seo.json`, `rehber/*.html`, `yasal/*.html` |
 | `public/assets/` | `app.js`, simgeler, paylaşım görseli |
 | `app/globals.css` | Tüm stiller |
-| `deploy/` | PM2, systemd, Caddy, nginx örnekleri |
+| `Dockerfile`, `docker-entrypoint.sh` | Easypanel (Docker) yayın görüntüsü |
 | `tests/` | Otomatik testler (aşağıda) |
 
 ## Komutlar
