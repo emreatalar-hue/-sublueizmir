@@ -27,6 +27,8 @@ export default {
     return [
       { source: '/:path*', headers: SECURITY },
       { source: '/assets/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=604800' }] },
+      // kendi sunucumuzdaki görseller (public/img) değişmez: 1 yıl önbellek
+      { source: '/img/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }] },
     ];
   },
 };

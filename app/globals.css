@@ -449,3 +449,8 @@ dl.gloss dt{font-weight:800;padding-right:16px}
 .vprice small{color:#5b6b7c}
 .ig-box{background:linear-gradient(120deg,#c2570c,#c1205f 50%,#8134af)}.ig-box p{opacity:1}
 .kunye{font-size:12px;opacity:.8}
+/* kategori / yerel açılış sayfaları */
+.kintro h1,.ksec h2,.kintro .kbody{text-align:left}
+.kbody p{margin:0 0 14px}.kbody ul,.kbody ol{margin:0 0 14px;padding-left:22px}.kbody li{margin:4px 0}.kbody h3{margin:18px 0 8px;font-size:18px}
+.kbody a{color:var(--sea);text-decoration:underline}
+.kbody table{width:100%;border-collapse:collapse;margin:0 0 16px;font-size:14px}.kbody th,.kbody td{border:1px solid var(--line);padding:8px 10px;text-align:left}

@@ -18,6 +18,10 @@ Değişiklikler **doğrudan yayına girer**: `main` dalına gönderilen her değ
 7. **Commit mesajı** Türkçe ve açıklayıcı olsun, ör. `Rehber: Teknede scooter güvenliği yazısı eklendi` veya `İçerik: Vapor'a 2 YouTube videosu, Mix'e 1 Instagram gönderisi`.
 8. Yeni bir şey yoksa **commit atma**; yalnızca "yeni içerik yok" raporu ver.
 9. Görev sonunda kısa bir rapor yaz: ne eklendi, hangi kaynaktan, neler atlandı ve neden.
+10. **Yazım kuralları:** hız birimi "km/sa" (saatte kilometre) veya "m/s"; "km/s" yazma. Ek getirirken okunuşa göre: "saatte 10 km'ye kadar". "Pompa-jet", "Wi-Fi", "hâlinde", "hafta içi" yazımları.
+11. **Kargo ifadesi:** "aynı gün kargo" yalnızca "hafta içi 14.00'e kadar verilen siparişler" koşuluyla yazılır. Garanti: "garanti belgeli, 2 yıl yasal garanti" (ayrıcalık gibi sunma). Üstü çizili eski fiyat veya "%X indirim" yazma.
+12. **Görseller:** içeriğe yalnızca görselin kaynak adresini (store.sublue.com / Shopify CDN) yaz. Görseller gönderimden sonra "Görseller" iş akışıyla otomatik olarak kendi sunucumuza (`public/img`) alınır; `public/` klasörüne elle dosya koyma.
+13. **Kategori sayfaları** (`content/kategoriler.json`: /su-alti-scooter, /havuz-robotu, /su-alti-goruntuleme, /izmir-su-alti-scooter): yeni rehber yazısı bir kategoriye uyuyorsa o sayfanın `guides` listesine ekle. Kaldırılan/birleştirilen eski rehber adresleri `content/yonlendirmeler.json` içinde; bu adreslerle yeni yazı açma.
 
 ---
 

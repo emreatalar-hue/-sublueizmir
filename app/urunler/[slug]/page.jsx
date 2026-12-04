@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { CATN, GUIDES, SITE, srcset, SERVIS, SLUGS, IG_GENERAL, DISTRICTS, short, wa, img } from '@/lib/site';
+import { CATN, GUIDES, SITE, srcset, catPage, SERVIS, SLUGS, IG_GENERAL, DISTRICTS, short, wa, img } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, BuyBlock, Card, GuideCard, Videos, Insta, Modes, Share, StickyBar, RecentlyViewed, Yorumlar, JsonLd, InlineScript, js, ext } from '@/components/parcalar';
@@ -45,7 +45,8 @@ export default async function Urun({ params }) {
   const guides = GUIDES.filter((g) => (g.related || []).includes(p.slug)).slice(0, 3);
   const bc = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Ana Sayfa', item: SITE + '/' },
-    { '@type': 'ListItem', position: 2, name: p.name, item: `${SITE}/urunler/${p.slug}` }] };
+    ...(catPage(p.cat).startsWith('/#') ? [] : [{ '@type': 'ListItem', position: 2, name: CATN[p.cat], item: SITE + catPage(p.cat).split('#')[0] }]),
+    { '@type': 'ListItem', position: catPage(p.cat).startsWith('/#') ? 2 : 3, name: p.name, item: `${SITE}/urunler/${p.slug}` }] };
   const faq = p.faq || [];
   const faqLd = faq.length ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) } : null;
 
@@ -62,7 +63,7 @@ export default async function Urun({ params }) {
 
   return (
     <Shell cat={cat} waMsg={`Merhaba, ${p.name} hakkında bilgi almak istiyorum.`}>
-      <div className="wrap crumbs"><a href="/">Ana Sayfa</a> › <a href={`/#${p.cat}`}>{CATN[p.cat]}</a> › {short(p)}</div>
+      <div className="wrap crumbs"><a href="/">Ana Sayfa</a> › <a href={catPage(p.cat)}>{CATN[p.cat]}</a> › {short(p)}</div>
       <section className="wrap phead">
         <small>{CATN[p.cat]}</small><h1>{p.name}</h1><p className="tag">{p.tagline}</p><p className="pint">{p.intro}</p>
         <div className="badges">

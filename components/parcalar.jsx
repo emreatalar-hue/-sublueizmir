@@ -2,7 +2,7 @@
 // Hepsi sunucu bileşenidir; etkileşimler public/assets/app.js tarafından eklenir (aynı sınıf adları).
 import { Fragment } from 'react';
 import { tl, pyRound, quote } from '@/lib/util';
-import { CATEGORIES, CONTACT, SERVIS, INSTAGRAM, IG_HANDLE, SS, SITE, GUIDES, GCATN, OOS_TXT, DISTRICTS, YORUMLAR, trDate, short, wa, img } from '@/lib/site';
+import { CATEGORIES, catPage, CONTACT, SERVIS, INSTAGRAM, IG_HANDLE, SS, SITE, GUIDES, GCATN, OOS_TXT, DISTRICTS, YORUMLAR, trDate, short, wa, img } from '@/lib/site';
 import { Logo, IgIcon, Truck, Pin, Shield, Chat, Ic } from './ikonlar';
 
 /** <script> içine güvenle gömülecek JSON */
@@ -64,7 +64,7 @@ export function Shell({ cat, waMsg = 'Merhaba, SUBLUE ürünleri hakkında bilgi
               <div className="mega">
                 {CATEGORIES.map((c) => (
                   <div className="mcol" key={c.key}>
-                    <a className="mcat" href={`/#${c.key}`}>{c.name}</a>
+                    <a className="mcat" href={catPage(c.key)}>{c.name}</a>
                     {cat.PRODUCTS.filter((p) => p.cat === c.key).map((p) => <a key={p.slug} href={`/urunler/${p.slug}`}>{short(p).replace('SUBLUE ', '')}</a>)}
                   </div>
                 ))}
@@ -259,7 +259,7 @@ export function Modes({ p }) {
       <h3><Ic n="speed" /> Hız modunu deneyin</h3>
       <div className="m-btns">{ms.map(([l, v], i) => <button key={l} type="button" data-v={v.toFixed(3)} className={i === ms.length - 1 ? 'sel' : undefined}>{l}</button>)}</div>
       <div className="gauge"><i /></div>
-      <div className="m-out"><div><b className="m-ms">—</b><span>m/s</span></div><div><b className="m-kmh">—</b><span>km/s</span></div><div><b className="m-min">—</b><span>1 dakikada (m)</span></div></div>
+      <div className="m-out"><div><b className="m-ms">—</b><span>m/s</span></div><div><b className="m-kmh">—</b><span>km/sa</span></div><div><b className="m-min">—</b><span>1 dakikada (m)</span></div></div>
       <p className="hint">Teorik değerlerdir; akıntı, yük ve kullanım şekline göre değişir.</p>
     </div>
   );

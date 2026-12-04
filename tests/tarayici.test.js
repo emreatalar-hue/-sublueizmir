@@ -9,6 +9,8 @@ import { test, before, after } from 'node:test';
 import assert from 'node:assert';
 import http from 'node:http';
 import path from 'node:path';
+import fs from 'node:fs';
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 import { createRequire } from 'node:module';
 import { tmp } from './yardimci.mjs';
 import { bundle, prerender, server } from './onizleme.mjs';
@@ -68,7 +70,11 @@ test('tüm sayfalar × 6 ekran genişliği', { skip }, async () => {
       const hidden = () => pg.evaluate(() => [...document.querySelectorAll('.reveal')].filter((e) => getComputedStyle(e).opacity === '0').length);
       await pg.waitForTimeout(300);
       let hid = await hidden();
-      if (hid) { await pg.waitForTimeout(1200); hid = await hidden(); }
+      if (hid) {
+        // gözden kaçan blok olursa (hızlı kaydırmada gözlemci tetiklenmemiş olabilir) yavaşça bir kez daha kaydır
+        await pg.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += innerHeight * 0.5) { scrollTo(0, y); await new Promise((r) => setTimeout(r, 120)); } });
+        await pg.waitForTimeout(1200); hid = await hidden();
+      }
       if (hid) fails.push(`${w}px ${p}: görünmeyen ${hid} blok`);
     }
     await ctx.close();
@@ -124,13 +130,13 @@ test('etkileşimler', { skip }, async () => {
   await pg.fill('.fq-s', 'qqqzzz'); await pg.waitForTimeout(150); assert.ok(await pg.isVisible('.fq-none'));
   // ürün sayfası + canlı fiyat
   await pg.goto(BASE + '/urunler/vapor'); await pg.waitForTimeout(1200);
-  await pg.click(".vc[data-n='Mavi']");
+  await pg.click(".vc[data-n='Aqua Mavi']");
   assert.strictEqual(await pg.innerText('.vstock'), '● Stokta', 'canlı beslemedeki stok sayfaya yansımalı');
   assert.match(await pg.innerText('.vqty'), /son 1 adet/i);
   assert.ok(!(await pg.isVisible('.plp')), 'üstü çizili eski fiyat gösterilmemeli');
   await pg.$eval('#main-img', (e) => e.click()); await pg.waitForTimeout(200);
   assert.ok(await pg.isVisible('.lb-x'), 'lightbox açılmalı');
-  assert.match(await pg.$eval('.lb img', (e) => e.getAttribute('src') || ''), /^https:\/\//, 'büyütülen görselin adresi geçerli olmalı');
+  assert.match(await pg.$eval('.lb img', (e) => e.getAttribute('src') || ''), /^(https:\/\/|\/img\/[0-9a-f]+-\d+\.webp$)/, 'büyütülen görselin adresi geçerli olmalı');
   assert.strictEqual(await pg.evaluate(() => document.activeElement.className), 'lb-x', 'odak lightbox içinde olmalı');
   await pg.keyboard.press('Escape'); await pg.waitForTimeout(150);
   assert.ok(!(await pg.isVisible('.lb-x')));
@@ -139,7 +145,7 @@ test('etkileşimler', { skip }, async () => {
   assert.strictEqual(await pg.$eval('.tabbar button[aria-selected="true"]', (e) => e.dataset.t), 'teknik');
   await pg.keyboard.press('ArrowLeft');
   for (const t of await pg.$$('.tabbar button')) { await t.click(); await pg.waitForTimeout(50); }
-  await pg.click(".vc[data-n='Gri']");
+  await pg.click(".vc[data-n='Dravit Gri']");
   assert.match((await pg.innerText('.vstock')).toLowerCase(), /stokta yok/);
   assert.match(await pg.getAttribute('.vbuy', 'href'), /pmu102/);
   assert.ok(await pg.isVisible('.vnotify'));
@@ -162,9 +168,11 @@ test('etkileşimler', { skip }, async () => {
   assert.ok(await pg.evaluate(() => document.querySelectorAll('.pfaq details')[1].open), 'soru tıklayınca açılmalı');
   // rehber
   await pg.goto(BASE + '/rehber/');
-  assert.strictEqual(await pg.evaluate(() => document.querySelectorAll('.gall .gcard').length), 22);
+  const nG = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'rehber', '_sira.json'), 'utf8')).order.length;
+  assert.strictEqual(await pg.evaluate(() => document.querySelectorAll('.gall .gcard').length), nG, 'tüm rehberler listelenmeli');
   await pg.click(".gch[data-c='havuz']"); await pg.waitForTimeout(100);
-  assert.strictEqual(await pg.evaluate(() => [...document.querySelectorAll('.gall .gcard')].filter((c) => !c.hidden).length), 2);
+  const nH = await pg.evaluate(() => [...document.querySelectorAll('.gall .gcard')].filter((c) => !c.hidden).length);
+  assert.ok(nH >= 1 && nH < nG, 'kategori filtresi çalışmalı');
   await pg.goto(BASE + '/rehber/sublue-kimdir'); await pg.evaluate(() => window.scrollTo(0, document.body.scrollHeight)); await pg.waitForTimeout(300);
   assert.ok((await pg.evaluate(() => parseFloat(document.querySelector('.rprog span').style.width))) > 90);
   await pg.click('.pl-i:nth-child(2)'); await pg.waitForTimeout(200);
@@ -232,7 +240,7 @@ test('cihaz profilleri: iPhone, Android, iPad, masaüstü — temel akışlar', 
       if (!(await pg.isVisible('.mega a >> text=Navbow'))) fails.push(`${name}: menüde ürünler görünmüyor`);
       // ürün sayfası: renk seçimi, fiyat, satın al bağlantısı
       await pg.goto(BASE + '/urunler/vapor'); await pg.waitForTimeout(800);
-      await pg[opts.hasTouch ? 'tap' : 'click'](".pd .vc[data-n='Sarı']");
+      await pg[opts.hasTouch ? 'tap' : 'click'](".pd .vc[data-n='Şimşek Sarı']");
       if (!/pmu103/.test(await pg.getAttribute('.pd .vbuy', 'href'))) fails.push(`${name}: renk seçimi satın al bağlantısını değiştirmedi`);
       if (!/TL/.test(await pg.innerText('.pd .pv'))) fails.push(`${name}: fiyat yok`);
       if (await ov() > 1) fails.push(`${name}: ürün sayfası taşıyor`);
@@ -265,7 +273,7 @@ test('masaüstü tarayıcı motorları: Firefox ve Safari (WebKit) — sayfalar 
       if (await pg.evaluate(() => document.documentElement.scrollWidth - innerWidth) > 1) fails.push(`${type} ${p}: taşma`);
     }
     await pg.goto(BASE + '/urunler/vapor'); await pg.waitForTimeout(800); await pg.click('.ck-nec');
-    await pg.click(".pd .vc[data-n='Gri']");
+    await pg.click(".pd .vc[data-n='Dravit Gri']");
     if (!/stokta yok/i.test(await pg.innerText('.pd .vstock'))) fails.push(`${type}: renk seçimi çalışmadı`);
     if (errs.length) fails.push(`${type}: JS hatası ${errs.slice(0, 2)}`);
     await b.close();

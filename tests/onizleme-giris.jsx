@@ -11,6 +11,7 @@ import * as Giz from '../app/gizlilik/page.jsx';
 import * as Cerez from '../app/cerez-politikasi/page.jsx';
 import * as RehIdx from '../app/rehber/page.jsx';
 import * as Reh from '../app/rehber/[slug]/page.jsx';
+import * as Kat from '../app/[kategori]/page.jsx';
 import * as NF from '../app/not-found.jsx';
 import sitemap from '../app/sitemap.js';
 import robots from '../app/robots.js';
@@ -29,6 +30,7 @@ export const ROUTES = [
   ['/gizlilik', Giz, {}], ['/cerez-politikasi', Cerez, {}], ['/rehber', RehIdx, {}],
   ...Urun.generateStaticParams().map((p) => [`/urunler/${p.slug}`, Urun, p]),
   ...Reh.generateStaticParams().map((p) => [`/rehber/${p.slug}`, Reh, p]),
+  ...Kat.generateStaticParams().map((p) => [`/${p.kategori}`, Kat, p]),
 ];
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');

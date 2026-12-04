@@ -29,37 +29,33 @@
    "title": "Çerez Politikası | SUBLUE İzmir",
    "desc": "sublueizmir.com çerez politikası: zorunlu çerezler, harici içerik ve analitik çerezleri, amaçları ve tercihlerinizi nasıl değiştireceğiniz."
   },
-  "rehber/index.html": {
-   "title": "Su Altı Scooter Rehberi ve Bilgi Merkezi | SUBLUE İzmir",
-   "desc": "Su altı scooter seçimi, güvenli kullanım, batarya bakımı, uçakla seyahat, su altı çekim ve havuz robotu rehberleri. Sade Türkçe, videolu anlatım."
-  },
   "urunler/vapor-pro.html": {
    "title": "SUBLUE VAPOR Pro Su Altı Scooter | SUBLUE İzmir",
    "desc": "SUBLUE VAPOR Pro: 249 N itki, saatte 12 km'ye kadar 4 hız, 40 m derinlik, OTA güncelleme. Yat ve tüplü dalış için. Resmi garanti; talep için bize yazın."
   },
   "urunler/vapor.html": {
    "title": "SUBLUE VAPOR Su Altı Scooter Fiyatı | SUBLUE İzmir",
-   "desc": "SUBLUE VAPOR: pompa-jet itki, 210 N güç, 10 km/sa hız, 40 m derinlik, 60 dk kullanım. 4 renk seçeneği, güncel fiyat ve stok. İzmir'e aynı gün teslim."
+   "desc": "SUBLUE VAPOR: pompa-jet itki, 210 N güç, 10 km/sa hız, 40 m derinlik, 60 dk kullanım, OTA güncelleme. 4 renk, güncel fiyat ve stok. İzmir'e aynı gün teslim."
   },
   "urunler/navbow-plus.html": {
    "title": "SUBLUE Navbow+ Su Altı Scooter | SUBLUE İzmir",
-   "desc": "SUBLUE Navbow+: 2 m/s Turbo, 40 m derinlik, 60 dk, kamera ve ışık platformu uyumu. Serbest dalış ve su altı çekimi için. Resmi distribütör garantili."
+   "desc": "SUBLUE Navbow+: 2 m/s Turbo, 40 m, 60 dk, pusula, derinlik ve sıcaklık sensörü, hızlı şarj cihazı dahil. Serbest dalış ve su altı çekimi için. Resmi garantili."
   },
   "urunler/navbow.html": {
    "title": "SUBLUE Navbow Su Altı Scooter Fiyatı | SUBLUE İzmir",
-   "desc": "SUBLUE Navbow: 3,4 kg, 40 m derinlik, 3 hız (2 m/s Turbo), 60 dk. Turuncu, yeşil ve yedek akülü paket; güncel fiyat ve stok. Aynı gün kargo."
+   "desc": "SUBLUE Navbow: 137 N itki, 40 m derinlik, 3 hız (2 m/s Turbo), 60 dk. Alev kırmızı, aktif yeşil ve yedek akülü paket; güncel fiyat ve stok. Aynı gün kargo."
   },
   "urunler/mixpro.html": {
-   "title": "SUBLUE MixPro Su Altı Scooter | SUBLUE İzmir",
-   "desc": "SUBLUE WhiteShark MixPro: 1,8 m/s'ye kadar 3 hız, 60 dk, 40 m, çıkarılabilir 122 Wh batarya ve şamandıra. Aileler ve şnorkel için. Resmi garantili."
+   "title": "SUBLUE WhiteShark MixPro Su Altı Scooter | SUBLUE İzmir",
+   "desc": "SUBLUE WhiteShark MixPro: 1,2 / 1,8 m/s iki hız, 60 dk, 40 m, çıkarılabilir 122 Wh batarya, şamandıra ve hızlı şarj dahil. Aileler için. Resmi garantili."
   },
   "urunler/mix.html": {
-   "title": "SUBLUE Mix Su Altı Scooter Fiyatı | SUBLUE İzmir",
-   "desc": "SUBLUE WhiteShark Mix: 3,5 kg kompakt gövde, 1,6 m/s, 45 dk, 40 m, çıkarılabilir batarya. Havuz ve plaj için. 3 renk, güncel fiyat, aynı gün kargo."
+   "title": "SUBLUE WhiteShark Mix Fiyatı | SUBLUE İzmir",
+   "desc": "SUBLUE WhiteShark Mix: 3,5 kg kompakt gövde, 1,5 m/s, 30 dk, 40 m, çıkarılabilir batarya ve şamandıra. Havuz ve plaj için. 3 renk, güncel fiyat, aynı gün kargo."
   },
   "urunler/swii.html": {
    "title": "SUBLUE Swii Çocuk ve Aile Scooter'ı | SUBLUE İzmir",
-   "desc": "SUBLUE Swii: yüzme eğitimi ve aile eğlencesi için iki elle kullanılan elektrikli yüzme tahtası. 0,6–1,0 m/s hız, uygulamayla ebeveyn kontrolü."
+   "desc": "SUBLUE Swii: yüzme eğitimi ve aile eğlencesi için iki elle kullanılan elektrikli yüzme tahtası. 0,6–1,0 m/s hız, 100 kg'a kadar, uygulamayla çocuk kilidi."
   },
   "urunler/hagul-ez.html": {
    "title": "SUBLUE Hagul EZ Su Altı Scooter | SUBLUE İzmir",
@@ -75,99 +71,59 @@
   },
   "urunler/bn-pro.html": {
    "title": "SUBLUE BN Pro Kablosuz Havuz Robotu | SUBLUE İzmir",
-   "desc": "SUBLUE BN Pro kablosuz havuz robotu: 400 m²'ye kadar havuz, akıllı rota planlama, 21 m³/saat emiş, ECO modda 7 saat. Zemin ve duvar temizliği."
+   "desc": "SUBLUE BN Pro kablosuz havuz robotu: 400 m²'ye kadar havuz, önce haritalayıp sonra temizler, 18 m³/saat emiş, 3 saate kadar çalışma. Zemin ve duvar temizliği."
   },
   "urunler/bluenexus.html": {
    "title": "SUBLUE BlueNexus Havuz Robotu | SUBLUE İzmir",
    "desc": "SUBLUE BlueNexus: kablosuz akıllı havuz robotu, 200 m²'ye kadar havuz, rota planlama, 3 saat çalışma. Red Dot ödüllü tasarım, resmi distribütör garantili."
   },
+  "rehber/index.html": {
+   "title": "Su Altı Scooter Rehberi ve Bilgi Merkezi | SUBLUE İzmir",
+   "desc": "Su altı scooter seçimi, güvenli kullanım, batarya bakımı, uçakla seyahat, su altı çekim ve havuz robotu rehberleri. Sade Türkçe, videolu anlatım."
+  },
   "rehber/sublue-kimdir.html": {
-   "title": "SUBLUE Kimdir? Markanın Hikâyesi | SUBLUE İzmir",
-   "desc": "SUBLUE'nun 2013'ten bugüne hikâyesi: su altı robotiği kökeni, 400+ patent, Red Dot ve CES ödülleri, Türkiye'de resmi dağıtım ve 2 yıl garanti."
+   "title": "SUBLUE kimdir? Su altı robotiğinden doğan bir marka",
+   "desc": "SUBLUE'nun 2013'ten bugüne hikâyesi: endüstriyel su altı robotlarından scooter'lara, ürün aileleri, ödüller ve Türkiye'deki resmi dağıtım yapısı."
   },
   "rehber/su-alti-scooter-nedir.html": {
-   "title": "Su Altı Scooter Nedir, Nasıl Çalışır? | SUBLUE İzmir",
-   "desc": "Su altı scooter'ı (sea scooter, DPV) nedir, nasıl çalışır? Hız, itki, batarya ve yüzerlik sade bir dille; kimler için uygun olduğuyla birlikte."
+   "title": "Su altı scooter'ı nedir? Prensip, terimler ve efsaneler",
+   "desc": "Su altı scooter'ı (DPV) nasıl çalışır; hız, itki, Wh ve yüzerlik ne demek? Temel terimler sözlüğü ve en yaygın 10 efsanenin doğrusu tek rehberde."
   },
   "rehber/model-secim-rehberi.html": {
-   "title": "Hangi Su Altı Scooter Alınır? | SUBLUE İzmir",
-   "desc": "VAPOR Pro'dan Mix'e tüm SUBLUE modelleri kullanım yeri, kullanıcı, seyahat ve süreye göre karşılaştırıldı. Sık yapılan seçim hatalarıyla birlikte."
+   "title": "Hangi SUBLUE size uygun? Model seçimi ve bütçe rehberi",
+   "desc": "VAPOR'dan Swii'ye SUBLUE modellerini kullanım yeri, kullanıcı, seyahat, süre ve bütçeye göre eşleştirin; fiyatı neyin belirlediğini öğrenin."
   },
   "rehber/guvenli-kullanim.html": {
-   "title": "Su Altı Scooter Güvenliği: 15 Kural | SUBLUE İzmir",
-   "desc": "Su altı scooter'ını güvenle kullanmak için 15 kural: derinlik kontrolü, kulak eşitleme, yüzey şamandırası, tekne trafiği, çocuklar ve çevre kuralları."
+   "title": "Su altı scooter'ı güvenli kullanım ve ilk gün rehberi",
+   "desc": "Kutu açılışından ilk 15 dakikaya, derinlik ve kulak eşitlemeden tekne trafiğine: su altı scooter'ını güvenle kullanmak için 15 kural ve ilk gün planı."
   },
   "rehber/cocuklar-ve-aile.html": {
-   "title": "Çocuklar İçin Su Altı Scooter Rehberi | SUBLUE İzmir",
-   "desc": "Çocuklar ve aileler için doğru scooter seçimi (Swii, Mix, MixPro), gözetim kuralları, suya adım adım alıştırma ve güvenli oyun fikirleri."
+   "title": "Çocuklar ve aileler için su altı scooter'ı rehberi | SUBLUE İzmir",
+   "desc": "Çocuklar için hangi scooter? Swii, Hagul EZ, Mix ve MixPro karşılaştırması, gözetim kuralları, adım adım alıştırma ve havuzdan denize geçiş önerileri."
   },
   "rehber/batarya-ve-bakim.html": {
-   "title": "Scooter Batarya, Şarj ve Bakımı | SUBLUE İzmir",
-   "desc": "Lityum-iyon batarya ömrünü uzatma, doğru şarj, kış depolaması, tuzlu su sonrası temizlik, conta bakımı ve sezon başı kontrol listesi."
+   "title": "SUBLUE batarya, bakım, garanti ve servis rehberi | SUBLUE İzmir",
+   "desc": "Doğru şarj, kış depolaması, tuzlu su sonrası bakım ve sezon başı kontrolü; 2 yıl resmi garantinin kapsamı, servis süreci ve orijinal ürünü tanıma."
   },
   "rehber/ucakla-seyahat.html": {
-   "title": "Su Altı Scooter ile Uçak Yolculuğu | SUBLUE İzmir",
-   "desc": "Lityum batarya Wh sınırları (100–160 Wh), hangi SUBLUE modelinin uçağa alınabileceği, havayolu onayı ve paketleme önerileri."
+   "title": "SUBLUE ile uçakla seyahat: batarya kuralları ve hazırlık",
+   "desc": "Lityum batarya Wh sınırları, hangi SUBLUE modelinin uçağa alınabileceği, havayolu onayı, paketleme, karayolu ve tekne seyahati ile tatil yerinde kullanım."
   },
   "rehber/su-alti-cekim.html": {
-   "title": "Scooter ile Su Altı Çekim Rehberi | SUBLUE İzmir",
-   "desc": "Aksiyon kamerası montajı, H1/H1+ su geçirmez telefon kılıfı, ışık, açı ve hız seçimiyle scooter'dan akıcı su altı fotoğraf ve videoları çekin."
+   "title": "Scooter ile su altı çekimi ve doğru şnorkel ekipmanı",
+   "desc": "H1 / H1+ telefon kılıfı ve aksiyon kamerası montajı, çekim teknikleri; maske, şnorkel, palet, neopren ve yüzey şamandırası seçimi tek rehberde."
   },
   "rehber/izmir-ve-ege-kullanim.html": {
-   "title": "İzmir ve Ege'de Su Altı Scooter | SUBLUE İzmir",
-   "desc": "Ege'de scooter için en iyi mevsim, su sıcaklığı, imbat ve poyraz, koy seçimi, Foça gibi koruma alanları ve tekne turları için pratik bilgiler."
+   "title": "İzmir ve Ege'de scooter: koylar, deniz canlıları, tekne",
+   "desc": "Ege'de su altı scooter'ı için mevsim, rüzgâr, bölge seçimi ve yerel kurallar; görebileceğiniz canlılar ve tekneden güvenli kullanım tek rehberde."
   },
   "rehber/dalis-teknikleri.html": {
-   "title": "Scooter Kullanma Teknikleri | SUBLUE İzmir",
-   "desc": "Su altı scooter'ında doğru vücut pozisyonu, kol tutuşu, dönüşler, hız modları ve batarya tasarrufu; serbest ve tüplü dalıcılar için ek ipuçları."
+   "title": "Scooter'la dalış teknikleri: duruş, trim ve dalış türleri",
+   "desc": "Vücut pozisyonu, manevra, hız modları, akıntı, yüzerlik ve trim ayarı; serbest ve tüplü dalışta scooter kullanmanın kazanımları ve kuralları."
   },
   "rehber/havuz-robotu-rehberi.html": {
-   "title": "Havuz Robotu Rehberi: BN Pro, BlueNexus | SUBLUE İzmir",
-   "desc": "Kablosuz havuz robotu nasıl çalışır? BlueNexus ve BN Pro karşılaştırması, havuz alanına göre seçim, 70/180 μm filtre ve doğru bakım."
-  },
-  "rehber/garanti-ve-servis.html": {
-   "title": "SUBLUE Garanti, Servis ve Orijinal Ürün | SUBLUE İzmir",
-   "desc": "2 yıl resmi distribütör garantisi neyi kapsar, servis süreci nasıl işler, orijinal SUBLUE ürünü nasıl anlaşılır ve satış sonrası destek."
-  },
-  "rehber/ilk-gun-adim-adim.html": {
-   "title": "Su Altı Scooter ile İlk Gün, Adım Adım | SUBLUE İzmir",
-   "desc": "Yeni scooter sahipleri için: kutu açılışı, ilk şarj, karada tanışma, yüzerlik ayarı, ilk 15 dakika ve dönüşte 5 dakikalık bakım planı."
-  },
-  "rehber/yuzerlik-ve-trim.html": {
-   "title": "Scooter Yüzerlik ve Trim Ayarı | SUBLUE İzmir",
-   "desc": "Scooter'ınız neden yan yatıyor veya batıyor? Tatlı-tuzlu su farkı, Navbow denge ağırlıkları, MixPro şamandırası ve aksesuarların dengeye etkisi."
-  },
-  "rehber/teknede-scooter.html": {
-   "title": "Teknede ve Yatta Su Altı Scooter | SUBLUE İzmir",
-   "desc": "Yat ve tekne sahipleri için su altı scooter'ı: teknede depolama, şarj, suya indirme, misafir güvenliği ve demir yerinde dikkat edilecekler."
-  },
-  "rehber/fiyat-ve-butce-rehberi.html": {
-   "title": "Su Altı Scooter Fiyatları 2026 | SUBLUE İzmir",
-   "desc": "Su altı scooter fiyatlarını neler belirler? Bütçeye göre SUBLUE modelleri, yedek batarya ve aksesuar maliyeti, resmi garantinin değeri."
-  },
-  "rehber/ege-su-alti-canlilari.html": {
-   "title": "Ege'nin Su Altı Canlıları | SUBLUE İzmir",
-   "desc": "Ahtapot, orfoz, sarpan, pina ve Posidonia çayırları: Ege kıyılarında scooter'la görebileceğiniz canlılar ve onları korumak için sorumlu gözlem kuralları."
-  },
-  "rehber/snorkel-ekipmani.html": {
-   "title": "Şnorkel Ekipmanı Seçimi: Maske, Palet | SUBLUE İzmir",
-   "desc": "Scooter için doğru maske, kuru şnorkel, palet ve neopren kalınlığı seçimi; buğulanmayı önleme ve yüzey şamandırası gibi güvenlik ekipmanları."
-  },
-  "rehber/serbest-dalis-ve-scooter.html": {
-   "title": "Serbest Dalış ve Tüplü Dalışta Scooter | SUBLUE İzmir",
-   "desc": "Scooter'ın serbest ve tüplü dalıcıya kazandırdıkları, hızlı iniş ve eşitleme riskleri, kontrollü yükseliş, ekip dalışı ve model önerileri."
-  },
-  "rehber/havuz-bakimi-101.html": {
-   "title": "Havuz Bakımı: pH, Klor ve Robot | SUBLUE İzmir",
-   "desc": "Ev havuzunu berrak tutmanın temelleri: pH 7,2–7,6, klor 1–3 ppm, haftalık rutin, yaprak dönemi ve havuz robotunun bakımdaki rolü."
-  },
-  "rehber/efsaneler-ve-gercekler.html": {
-   "title": "Su Altı Scooter: 10 Efsane ve Gerçek | SUBLUE İzmir",
-   "desc": "Yüzme bilmeyen kullanabilir mi, tuzlu su bozar mı, her model uçağa alınır mı? Su altı scooter'ları hakkında 10 yaygın yanlış ve doğruları."
-  },
-  "rehber/scooter-sozlugu.html": {
-   "title": "Su Altı Scooter Sözlüğü: 30 Terim | SUBLUE İzmir",
-   "desc": "DPV, itki, Wh, pompa-jet, yüzerlik, trim, eşitleme, SMB, OTA ve daha fazlası: ürün sayfalarını ve incelemeleri anlamak için kısa sözlük."
+   "title": "Havuz robotu rehberi: seçim, kullanım ve havuz bakımı",
+   "desc": "Havuz robotu nasıl çalışır, BlueNexus mı BN Pro mu, filtre seçimi; pH, klor ve haftalık rutinle ev havuzunu berrak tutmanın temelleri."
   }
  }
 }

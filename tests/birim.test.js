@@ -137,7 +137,7 @@ test('canlı fiyat sayfaya yansır: önbellekteki fiyat/stok ürün sayfasında 
   fs.rmSync(path.join(dir, 'fiyat.json'));
 });
 
-test('statik kontroller: 43 sayfa, kırık link/anchor yok, tek h1, alt, JSON-LD, sitemap', async () => {
+test('statik kontroller: tüm sayfalar, kırık link/anchor yok, tek h1, alt, JSON-LD, sitemap', async () => {
   const OUT = path.join(ROOT, '.onizleme', 'test-statik');
   const pages = await prerender(H, OUT);
   const errs = []; const ids = {};
@@ -171,7 +171,7 @@ test('statik kontroller: 43 sayfa, kırık link/anchor yok, tek h1, alt, JSON-LD
   fs.rmSync(OUT, { recursive: true, force: true });
   // yeni rehber yazısı eklendikçe sayfa sayısı artar (otomatik görev testleri bozmasın)
   assert.strictEqual(Object.keys(pages).length, H.sitemap().length + 1, 'sitemap + 404 sayfası');
-  assert.ok(Object.keys(pages).length >= 43);
+  assert.ok(Object.keys(pages).length >= 36);
   assert.ok(n > 2000, 'iç link sayısı ' + n);
   assert.deepStrictEqual(errs, []);
 });
@@ -213,12 +213,13 @@ test('görsel bakımı: resmi mağazadaki yeni yüksek çözünürlüklü fotoğ
 });
 
 test('kırık görsel sitede gizlenir, kart ilk sağlam fotoğrafa düşer', async () => {
-  const { catalog, img } = await import('../lib/site.js');
+  const { catalog, src, isLocal } = await import('../lib/site.js');
   const base = catalog(null);
   const v = base.PM.vapor;
-  const c = catalog(null, new Set([img(v.card), img(v.imgs[0])]));
-  const kalan = v.imgs.filter((u) => u !== v.card && u !== v.imgs[0]);
+  const c = catalog(null, new Set([src(v.card), src(v.imgs[0])]));
+  // kendi sunucumuza alınmış görsel, kaynağı silinse de gösterilir; alınmamış olan gizlenir
+  const kalan = v.imgs.filter((u) => isLocal(u) || (u !== v.card && u !== v.imgs[0]));
   assert.deepStrictEqual(c.PM.vapor.imgs, kalan);
-  assert.strictEqual(c.PM.vapor.card, kalan[0]);
+  assert.strictEqual(c.PM.vapor.card, isLocal(v.card) ? v.card : kalan[0]);
   assert.strictEqual(catalog(null).PM.vapor.imgs.length, v.imgs.length, 'kırık yoksa dokunulmaz');
 });

@@ -14,15 +14,15 @@
     },
     {
      "q": "Navbow ile Navbow+ arasındaki fark nedir?",
-     "a": "İki model aynı gövde, hız (1 / 1,5 / 2 m/s), 137 N itki ve 60 dakika çalışma süresine sahiptir. Navbow+ ek olarak dahili pusula, derinlik ve sıcaklık sensörleri, uygulamaya kaydedilen dalış verileri, ayarlanabilir titreşimli derinlik alarmı ve kutudan çıkan 2 saatlik hızlı şarj cihazı sunar."
+     "a": "İki model aynı gövde, hız (1 / 1,5 / 2 m/s), 137 N itki ve 60 dakika çalışma süresine sahiptir. Navbow+ ek olarak dahili pusula, derinlik ve sıcaklık sensörleri, uygulamaya kaydedilen dalış verileri, ayarlanabilir derinlik ve batarya alarmları ve kutudan çıkan 2 saatlik hızlı şarj cihazı sunar."
     },
     {
      "q": "Mix ile MixPro arasındaki fark nedir?",
-     "a": "Mix 2026 iki hız modu (1,2 / 1,6 m/s) ve 45 dakikaya kadar çalışma süresi sunar; havuz ve plaj için hafif ve kolaydır. MixPro 2026 üç hız modu (1,2 / 1,5 / 1,8 m/s), 60 dakikaya kadar çalışma süresi ve daha geniş kullanım alanı sunar. İkisi de 40 m derinliğe dayanıklıdır ve 122 Wh çıkarılabilir batarya kullanır."
+     "a": "Sattığımız WhiteShark Mix tek hızlıdır (1,5 m/s) ve 30 dakikaya kadar çalışır; havuz ve plaj için hafif ve kolaydır. WhiteShark MixPro iki hız modu (1,2 / 1,8 m/s), 60 dakikaya kadar çalışma süresi, kutudan çıkan hızlı şarj cihazı ve telefon tutucu sunar. İkisi de 40 m derinliğe dayanıklıdır ve 122 Wh çıkarılabilir batarya kullanır. Daha yeni Mix 2026 ve MixPro 2026 modelleri ek hız modlarıyla farklı ürünlerdir."
     },
     {
      "q": "Çocuklar SUBLUE scooter kullanabilir mi?",
-     "a": "Swii, yüksek yüzerlikli yüzme tahtası formu, 0,6 / 1,0 m/s'lik iki yumuşak hız modu ve SublueGo uygulamasındaki çocuk kilidi ile çocuklar ve yüzme öğrenenler için tasarlanmıştır. Hagul EZ ise düğmelerden biri bırakıldığında anında duran çift düğme sistemiyle yeni başlayanlar için uygundur. Çocukların her zaman bir yetişkin gözetiminde kullanmasını öneririz."
+     "a": "Swii, yüksek yüzerlikli yüzme tahtası formu, 0,6 / 1,0 m/s'lik iki yumuşak hız modu ve SublueGo uygulamasındaki çocuk kilidi ile çocuklar ve yüzme öğrenenler için tasarlanmıştır. Hagul EZ ise düğmelerden biri bırakıldığında anında duran çift düğme sistemiyle yeni başlayanlar için uygundur; üretici 8 yaş altı için önermez. Çocukların her zaman bir yetişkin gözetiminde kullanmasını öneririz."
     }
    ]
   },
@@ -73,19 +73,19 @@
    "items": [
     {
      "q": "Scooter'lar ne kadar derine inebilir?",
-     "a": "VAPOR Pro, VAPOR, Navbow, Navbow+, MixPro ve Mix 40 metreye kadar derinlikte kullanılabilir. Hagul EZ 15 metreye kadar derinlik için tasarlanmıştır. Swii yüzey ve havuz kullanımı içindir. Navbow+ ve VAPOR serisinde derinlik uyarıları sınırı aşmadan önce sizi uyarır."
+     "a": "VAPOR Pro, VAPOR, Navbow, Navbow+, MixPro ve Mix 40 metreye kadar derinlikte kullanılabilir (Mix'te şamandıra takılıyken 10 m). Hagul EZ 15 metreye kadar derinlik için tasarlanmıştır. Swii yüzeyde (0–1 m) kullanım içindir. Navbow+ ve VAPOR serisinde ayarlanabilir derinlik uyarıları sınırı aşmadan önce sizi uyarır."
     },
     {
      "q": "Deniz suyunda kullandıktan sonra bakım nasıl yapılır?",
-     "a": "Her kullanımdan sonra ürünü tatlı suyla durulamanızı, pervane ve ızgara bölgesindeki kum ve yosunları temizlemenizi, ardından gölgede kurutmanızı öneririz. VAPOR ve VAPOR Pro'da SUBLUE uygulamasındaki tek dokunuşla Otomatik Temizleme özelliği tuz ve kalıntıları kendiliğinden temizler. Ürün sayfalarındaki bakım videolarında adım adım anlatım bulabilirsiniz."
+     "a": "Her kullanımdan sonra ürünü tatlı suyla durulamanızı, pervane ve ızgara bölgesindeki kum ve yosunları temizlemenizi, ardından gölgede kurutmanızı öneririz. VAPOR Pro, Navbow, Navbow+ ve Swii'de SublueGo uygulamasındaki otomatik temizleme özelliği pervaneleri temiz suda çalıştırarak tuz ve kalıntıları temizler. Ürün sayfalarındaki bakım videolarında adım adım anlatım bulabilirsiniz."
     },
     {
      "q": "Kamera takabilir miyim?",
-     "a": "Navbow ve Navbow+ üzerinde aksiyon kamerası, ışık ve şamandıra takılabilen iki adet 1/4\"-20 montaj noktası vardır; fotoğraf taban plakası ve aksesuar kitiyle daha gelişmiş düzenekler kurabilirsiniz. Mix ve MixPro aksiyon kamerası montajını destekler. Telefonunuzla çekim için H1 ve H1+ su geçirmez kılıfları 10 metreye kadar 4K video çeker."
+     "a": "Navbow ve Navbow+ üzerinde aksiyon kamerası, ışık ve şamandıra takılabilen iki adet ¼″ montaj noktası vardır; fotoğraf taban plakası ve aksesuar kitiyle daha gelişmiş düzenekler kurabilirsiniz. VAPOR ve VAPOR Pro kutudan aksiyon kamerası bağlantısıyla çıkar. Mix ve MixPro aksiyon kamerası montajını destekler; MixPro'da telefon tutucu da kutudan çıkar. Telefonunuzla çekim için H1 ve H1+ su geçirmez kılıfları 10 metreye kadar 4K video çeker."
     },
     {
      "q": "Scooter elimden kaçarsa batar mı?",
-     "a": "VAPOR ve VAPOR Pro pozitif yüzerliğe sahiptir; bırakıldığında yüzeye çıkar. Mix ve MixPro çıkarılabilir şamandıra ile pozitif yüzerlik sağlar. Tüm modellerde kayıp önleyici güvenlik ipini kullanmanızı öneririz."
+     "a": "VAPOR ve VAPOR Pro deniz suyunda hafif pozitif yüzerliğe sahiptir; bırakıldığında yüzeye çıkar. Navbow+ da pozitif yüzerliklidir. Mix ve MixPro çıkarılabilir şamandıra ile pozitif yüzerlik sağlar. Tüm modellerde kayıp önleyici güvenlik ipini kullanmanızı öneririz."
     }
    ]
   },
@@ -94,15 +94,15 @@
    "items": [
     {
      "q": "Bir şarjla ne kadar kullanılır?",
-     "a": "VAPOR, VAPOR Pro, Navbow, Navbow+ ve MixPro'da 60 dakikaya kadar; Mix 2026'da 45 dakikaya kadar; Hagul EZ'de aralıklı kullanımda 50 dakikaya kadar; Swii'de batarya tipine göre 30–45 dakika. Süre seçilen hız moduna, akıntıya ve kullanıcının ağırlığına göre değişir; uzun dalışlar için yedek batarya önerilir."
+     "a": "VAPOR, VAPOR Pro, Navbow, Navbow+ ve MixPro'da 60 dakikaya kadar (VAPOR Pro'da iki bataryayla toplam 120 dakika); Mix'te 30 dakikaya kadar; Hagul EZ'de aralıklı kullanımda 50 dakikaya kadar; Swii'de batarya tipine göre 30–45 dakika. Süre seçilen hız moduna, akıntıya ve kullanıcının ağırlığına göre değişir; uzun dalışlar için yedek batarya önerilir."
     },
     {
      "q": "Şarj süresi ne kadar?",
-     "a": "VAPOR / VAPOR Pro hızlı şarjla yaklaşık 1 saatte %85'e, 1,5 saatte %100'e; standart şarjla 3 saatte dolar. Navbow serisi 2 saatlik hızlı şarjı destekler (Navbow+ ile birlikte gelir), standart şarjla yaklaşık 3,5 saattir. Mix / MixPro hızlı şarjla yaklaşık 2 saat, Hagul EZ yaklaşık 2,5 saat, havuz robotları yaklaşık 3,5 saattir."
+     "a": "VAPOR / VAPOR Pro hızlı şarjla yaklaşık 1 saatte %85'e, 1,5 saatte %100'e dolar (hızlı şarj cihazı VAPOR Pro'da dahil, VAPOR'da opsiyonel); VAPOR standart şarjla 3 saatte dolar. Navbow serisi 2 saatlik hızlı şarjı destekler (Navbow+ ile birlikte gelir), standart şarjla yaklaşık 3,5 saattir. MixPro dahil hızlı şarjla 2 saate kadar, Mix standart şarjla yaklaşık 4 saat (opsiyonel hızlı şarjla 2 saat), Hagul EZ yaklaşık 2,5 saat, havuz robotları yaklaşık 3,5 saattir."
     },
     {
      "q": "Uçakta yanımda götürebilir miyim?",
-     "a": "Navbow serisinin bataryası havayolu kurallarına uygun, kabin bagajında taşınacak şekilde tasarlanmıştır. Ancak 158 Wh bataryalar için birçok havayolu önceden onay ister; yolculuktan önce mutlaka havayolunuzun lityum batarya kurallarını kontrol edin. Bataryayı kabin bagajında, kutup uçları korumalı olarak taşıyın."
+     "a": "Navbow serisinin 158 Wh bataryası ile Mix / MixPro'nun 122 Wh bataryası kabin bagajında, önceden havayolu onayıyla taşınabilir; kişi başı en fazla iki batarya alınır ve bataryalar kayıtlı bagaja verilmez. VAPOR serisinin 384,8 Wh bataryası uçağa alınamaz. Yolculuktan önce mutlaka havayolunuzun lityum batarya kurallarını kontrol edin ve bataryayı kutup uçları korumalı olarak taşıyın."
     }
    ]
   },
@@ -115,11 +115,11 @@
     },
     {
      "q": "Robotun kablosu var mı, nasıl çıkarılır?",
-     "a": "BN Pro ve BlueNexus tamamen kablosuzdur; dolanma veya kablo uzunluğu sınırı yoktur. Temizlik bittiğinde ya da batarya %5'in altına düştüğünde havuz duvarına yanaşır, tek düğmeyle su hattına tırmanarak kolayca alınır."
+     "a": "BN Pro ve BlueNexus tamamen kablosuzdur; dolanma veya kablo uzunluğu sınırı yoktur. Temizlik bittiğinde ya da batarya %5'in altına düştüğünde havuz kenarına yanaşır; BN Pro'da uygulamadaki LIFT komutuyla su hattına gelir ve sizi 2 dakika bekler."
     },
     {
      "q": "Tek şarj kaç temizliğe yeter?",
-     "a": "Üretici verilerine göre 28600 mAh batarya, haftada 3 kez yapılan ev havuzu temizliği için yaklaşık bir hafta yeter. BN Pro güçlü modda 3 saat, yalnızca zemin ECO modunda 7 saate kadar çalışır."
+     "a": "Üretici verilerine göre 28600 mAh batarya, haftada 3 kez yapılan ev havuzu temizliği için yaklaşık bir hafta yeter. BN Pro ve BlueNexus tek şarjla 180 dakikaya (3 saat) kadar çalışır ve yaklaşık 3,5 saatte şarj olur."
     }
    ]
   },

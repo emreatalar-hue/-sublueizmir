@@ -2,6 +2,8 @@
 // api/fiyat.php ve api/talep.php eski adresleri yeni API'ye bağlanır.
 // www.sublueizmir.com → sublueizmir.com (tek adres; arama motorları için). HTTPS'e yönlendirmeyi Easypanel yapar.
 import { NextResponse } from 'next/server';
+// Birleştirilen/kaldırılan rehber yazılarının eski adresleri → yeni yazı ve bölüm (content/yonlendirmeler.json)
+import YON from './content/yonlendirmeler.json';
 
 export function middleware(req) {
   const url = req.nextUrl;
@@ -13,6 +15,8 @@ export function middleware(req) {
     // www + .html tek adımda temiz adrese (iki ayrı 301 yerine)
     return NextResponse.redirect(`https://sublueizmir.com${p.endsWith('.html') ? clean(p) : p}${url.search}`, 301);
   }
+  const yeni = YON[clean(p)];
+  if (yeni) { const u = url.clone(); const [yp, yh] = yeni.split('#'); u.pathname = yp; u.search = ''; u.hash = yh ? '#' + yh : ''; return NextResponse.redirect(u, 301); }
   if (p.startsWith('/api/') && p.endsWith('.php')) {
     const u = url.clone(); u.pathname = p.slice(0, -4);
     return NextResponse.rewrite(u);
@@ -25,4 +29,4 @@ export function middleware(req) {
   return NextResponse.next();
 }
 
-export const config = { matcher: ['/((?!_next/|assets/|favicon).*)'] };
+export const config = { matcher: ['/((?!_next/|assets/|img/|favicon).*)'] };

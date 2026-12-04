@@ -8,16 +8,16 @@
    "modes": "4",
    "thrust": "249 N",
    "runtime": 60,
-   "runtimeText": "60 dk",
+   "runtimeText": "60 dk / batarya (2 batarya dahil)",
    "depth": 40,
    "depthText": "40 m",
    "weight": 8.7,
    "weightText": "8,7 kg",
    "battery": "384,8 Wh ×2",
-   "charge": "1,5 sa (hızlı)",
-   "screen": "OLCD",
-   "app": "Var · OTA · Oto. temizleme",
-   "camera": "—",
+   "charge": "1,5 sa (hızlı, dahil)",
+   "screen": "4,3\" LCD",
+   "app": "SublueGo · OTA · Oto. temizleme",
+   "camera": "Aksiyon kamerası (dahil)",
    "airline": "—"
   },
   {
@@ -33,15 +33,15 @@
    "weight": 8.6,
    "weightText": "8,6 kg",
    "battery": "384,8 Wh",
-   "charge": "1,5 sa hızlı / 3 sa",
-   "screen": "OLCD",
-   "app": "Var · OTA · Oto. temizleme",
-   "camera": "—",
+   "charge": "3 sa · 1,5 sa hızlı (opsiyonel)",
+   "screen": "4,3\" LCD",
+   "app": "SublueGo · OTA",
+   "camera": "Aksiyon kamerası (dahil)",
    "airline": "—"
   },
   {
    "slug": "navbow-plus",
-   "speed": 2.0,
+   "speed": 2,
    "speedText": "2 m/s",
    "modes": "3",
    "thrust": "137 N",
@@ -54,13 +54,13 @@
    "battery": "158 Wh",
    "charge": "2 sa (hızlı, dahil)",
    "screen": "OLED",
-   "app": "Var · pusula, derinlik, sıcaklık",
-   "camera": "2 nokta (1/4\"-20)",
-   "airline": "Uyumlu tasarım*"
+   "app": "SublueGo · pusula, derinlik, sıcaklık",
+   "camera": "2 nokta (¼″)",
+   "airline": "Kabinde, onaylı*"
   },
   {
    "slug": "navbow",
-   "speed": 2.0,
+   "speed": 2,
    "speedText": "2 m/s",
    "modes": "3",
    "thrust": "137 N",
@@ -71,17 +71,17 @@
    "weight": 4.5,
    "weightText": "3,4 kg + 1,1 kg batarya",
    "battery": "158 Wh",
-   "charge": "2 sa (hızlı, opsiyonel)",
+   "charge": "~3,5 sa (2 sa hızlı opsiyonel)",
    "screen": "OLED",
-   "app": "Var",
-   "camera": "2 nokta (1/4\"-20)",
-   "airline": "Uyumlu tasarım*"
+   "app": "SublueGo · oto. temizleme",
+   "camera": "2 nokta (¼″-20)",
+   "airline": "Kabinde, onaylı*"
   },
   {
    "slug": "mixpro",
    "speed": 1.8,
    "speedText": "1,8 m/s",
-   "modes": "3 (Classic: 2)",
+   "modes": "2 (1,2 / 1,8 m/s)",
    "thrust": "—",
    "runtime": 60,
    "runtimeText": "60 dk",
@@ -90,26 +90,26 @@
    "weight": 3.55,
    "weightText": "3,55 kg",
    "battery": "122 Wh, çıkarılabilir",
-   "charge": "~2 sa (hızlı)",
+   "charge": "≤2 sa (hızlı, dahil)",
    "screen": "—",
    "app": "—",
-   "camera": "Aksiyon kamerası",
+   "camera": "Aksiyon kamerası + telefon tutucu",
    "airline": "—"
   },
   {
    "slug": "mix",
-   "speed": 1.6,
-   "speedText": "1,6 m/s",
-   "modes": "2 (Classic: 1)",
+   "speed": 1.5,
+   "speedText": "1,5 m/s",
+   "modes": "1",
    "thrust": "—",
-   "runtime": 45,
-   "runtimeText": "45 dk",
+   "runtime": 30,
+   "runtimeText": "30 dk",
    "depth": 40,
    "depthText": "40 m",
    "weight": 3.5,
    "weightText": "3,5 kg",
    "battery": "122 Wh, çıkarılabilir",
-   "charge": "~2 sa (hızlı)",
+   "charge": "~4 sa (2 sa hızlı opsiyonel)",
    "screen": "—",
    "app": "—",
    "camera": "Aksiyon kamerası",
@@ -128,7 +128,7 @@
    "weight": 3.5,
    "weightText": "3,5 kg",
    "battery": "92,88 Wh, dahili",
-   "charge": "~2,5 sa",
+   "charge": "~2,5 sa (manyetik)",
    "screen": "Çift LED",
    "app": "—",
    "camera": "—",
@@ -136,20 +136,20 @@
   },
   {
    "slug": "swii",
-   "speed": 1.0,
+   "speed": 1,
    "speedText": "1,0 m/s",
    "modes": "2",
    "thrust": "—",
    "runtime": 45,
    "runtimeText": "30–45 dk",
    "depth": 0,
-   "depthText": "Yüzey",
-   "weight": 0,
-   "weightText": "—",
-   "battery": "98 / 158 Wh",
+   "depthText": "Yüzey (0–1 m)",
+   "weight": 5,
+   "weightText": "~5 kg",
+   "battery": "98 Wh (+ opsiyonel 158 Wh)",
    "charge": "—",
    "screen": "Renkli durum ışıkları",
-   "app": "SublueGo · çocuk kilidi",
+   "app": "SublueGo · çocuk kilidi · oto. temizleme",
    "camera": "—",
    "airline": "—"
   }
@@ -167,7 +167,7 @@
    ],
    [
     "Emiş gücü",
-    "21 m³/saat",
+    "18 m³/saat",
     "17 m³/saat"
    ],
    [
@@ -182,12 +182,12 @@
    ],
    [
     "Haritalama",
-    "GeoGuru™, 7 tür sensör",
+    "GeoGuru™, 7 tür sensör (ultrasonik + kızılötesi)",
     "GEOGURU™, 7 türde 12 sensör"
    ],
    [
     "Çalışma süresi",
-    "3 sa (ECO zemin: 7 sa)",
+    "3 sa",
     "3 sa"
    ],
    [
@@ -261,12 +261,12 @@
    [
     "Kumanda",
     "BLE 5.0, ~8 sa",
-    "Bluetooth, ~8 sa"
+    "Bluetooth 5.0, ~8 sa"
    ],
    [
     "Geçirgenlik",
     "%92",
-    "—"
+    "%92"
    ]
   ]
  },

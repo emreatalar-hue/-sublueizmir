@@ -6,6 +6,7 @@ import http from 'node:http';
 import path from 'node:path';
 import { KEY, tmp, feeds, smtpServer } from './yardimci.mjs';
 import { bundle, prerender, server } from './onizleme.mjs';
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 
 let feedSrv, smtpSrv, app, BASE, dataDir, H; const mails = [];
 before(async () => {
@@ -41,7 +42,7 @@ test('sayfalar, 404, sağlık, sitemap/robots/manifest', async () => {
   r = await req('/rehber/batarya-ve-bakim'); assert.strictEqual(r.status, 200);
   r = await req('/urunler/olmayan'); assert.strictEqual(r.status, 404); assert.match(await r.text(), /Sayfa bulunamadı/);
   assert.deepStrictEqual(await (await req('/saglik')).json(), { ok: true });
-  const sm = await (await req('/sitemap.xml')).text(); assert.strictEqual((sm.match(/<loc>/g) || []).length, H.sitemap().length); assert.ok(H.sitemap().length >= 42); assert.ok(!sm.includes('.html'));
+  const sm = await (await req('/sitemap.xml')).text(); assert.strictEqual((sm.match(/<loc>/g) || []).length, H.sitemap().length); assert.ok(H.sitemap().length >= 35); assert.ok(!sm.includes('.html'));
   assert.match(await (await req('/robots.txt')).text(), /Sitemap: https:\/\/sublueizmir\.com\/sitemap\.xml/);
   assert.strictEqual((await (await req('/manifest.webmanifest')).json()).start_url, '/');
 });
@@ -57,6 +58,17 @@ test('www adresi tek adrese yönlenir', async () => {
   assert.strictEqual(r.status, 301); assert.strictEqual(r.headers.get('location'), 'https://sublueizmir.com/urunler/mix?a=1');
   const ok = H.middleware(H.wrapRequest(new Request('http://sublueizmir.com/', { headers: { host: 'sublueizmir.com' } })));
   assert.strictEqual(ok.headers.get('location'), null);
+  // birleştirilen rehberlerin eski adresleri yeni yazının ilgili bölümüne gider (.html'li eski adres dahil)
+  const YON = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'yonlendirmeler.json'), 'utf8'));
+  for (const [eski, yeni] of Object.entries(YON)) {
+    for (const yol of [eski, eski + '.html']) {
+      const y = H.middleware(H.wrapRequest(new Request('https://sublueizmir.com' + yol, { headers: { host: 'sublueizmir.com' } })));
+      assert.strictEqual(y.status, 301, yol);
+      assert.strictEqual(new URL(y.headers.get('location')).pathname + new URL(y.headers.get('location')).hash, yeni.replace(/\.html$/, ''), yol);
+    }
+    const hedef = yeni.split('#')[0].replace('/rehber/', '');
+    assert.ok(fs.existsSync(path.join(ROOT, 'content', 'rehber', hedef + '.html')), 'yönlendirme hedefi yok: ' + yeni);
+  }
 });
 
 test('/api/fiyat: JSON, .php uyumluluğu, yetki, durum raporu, yenile', async () => {
