@@ -1,4 +1,4 @@
-import { CATEGORIES, CATN, CONTACT, HOME, INSTAGRAM, IG_HANDLE, ORG, WA, wa, img, newestGuides } from '@/lib/site';
+import { CATEGORIES, CATN, CONTACT, HOME, INSTAGRAM, IG_HANDLE, ORG, ORG_ID, SITE, WA, wa, img, newestGuides } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, Card, GuideCard, RecentlyViewed, JsonLd, InlineScript, js, ext } from '@/components/parcalar';
@@ -82,7 +82,7 @@ export default function Home() {
       </section>
       <section className="wrap sec acc-cta"><h2>Aksesuarlar</h2><p className="lead">Bataryalar, şarj cihazları, sırt çantaları ve çekim aksesuarları.</p><a className="btn" href="/aksesuarlar">Tüm Aksesuarlar</a></section>
       <InlineScript code={`window.FINDER=${js(FD)};window.WA=${js(WA)};`} />
-      <JsonLd data={ORG} />
+      <JsonLd data={ORG} /><JsonLd data={{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'SUBLUE İzmir', url: SITE + '/', inLanguage: 'tr-TR', publisher: { '@id': ORG_ID } }} />
     </Shell>
   );
 }

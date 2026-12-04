@@ -4,7 +4,7 @@
   {
    "slug": "vapor-pro",
    "speed": 3.3,
-   "speedText": "12 km/s (3,3 m/s)",
+   "speedText": "12 km/sa (3,3 m/s)",
    "modes": "4",
    "thrust": "249 N",
    "runtime": 60,
@@ -23,7 +23,7 @@
   {
    "slug": "vapor",
    "speed": 2.8,
-   "speedText": "10 km/s (2,8 m/s)",
+   "speedText": "10 km/sa (2,8 m/s)",
    "modes": "3",
    "thrust": "210 N",
    "runtime": 60,
@@ -270,5 +270,5 @@
    ]
   ]
  },
- "guideHtml": "<div class=\"feats\">\n<div class=\"feat\"><h3>Tekne / yat sahibiyseniz</h3><p>Pump-jet itki, 10–12 km/s hız ve 60 dakika süre ile <a href=\"urunler/vapor.html\">VAPOR</a> veya <a href=\"urunler/vapor-pro.html\">VAPOR Pro</a>. VAPOR Pro'da dört hız modu ve çift batarya var.</p></div>\n<div class=\"feat\"><h3>Dalış ve su altı çekimi</h3><p>Kamera montajı, 2 m/s hız ve havayolu uyumlu batarya ile <a href=\"urunler/navbow.html\">Navbow</a>; derinlik, pusula ve sıcaklık verisi ile derinlik alarmı için <a href=\"urunler/navbow-plus.html\">Navbow+</a>.</p></div>\n<div class=\"feat\"><h3>Aile ve tatil</h3><p>3,5 kg civarı hafif gövde ile <a href=\"urunler/mix.html\">Mix</a>; daha hızlı (1,8 m/s) ve daha uzun süreli (60 dk) <a href=\"urunler/mixpro.html\">MixPro</a>.</p></div>\n<div class=\"feat\"><h3>Çocuklar ve yeni başlayanlar</h3><p>Yüzme tahtası formunda <a href=\"urunler/swii.html\">Swii</a> veya iki hızlı, kolay kullanımlı <a href=\"urunler/hagul-ez.html\">Hagul EZ</a>.</p></div>\n<div class=\"feat\"><h3>Havuz sahipleri</h3><p>Büyük havuzlar ve tuzlu su için <a href=\"urunler/bn-pro.html\">BN Pro</a>; 200 m²'ye kadar havuzlar için <a href=\"urunler/bluenexus.html\">BlueNexus</a>.</p></div>\n<div class=\"feat\"><h3>Telefonla çekim</h3><p>Su altı fotoğraf ve 4K video için <a href=\"urunler/h1.html\">H1</a>; dalış verisi ve günlük isteyenler için <a href=\"urunler/h1-plus.html\">H1+</a>.</p></div>\n</div>"
+ "guideHtml": "<div class=\"feats\">\n<div class=\"feat\"><h3>Tekne / yat sahibiyseniz</h3><p>Pump-jet itki, 10–12 km/sa hız ve 60 dakika süre ile <a href=\"urunler/vapor.html\">VAPOR</a> veya <a href=\"urunler/vapor-pro.html\">VAPOR Pro</a>. VAPOR Pro'da dört hız modu ve çift batarya var.</p></div>\n<div class=\"feat\"><h3>Dalış ve su altı çekimi</h3><p>Kamera montajı, 2 m/s hız ve havayolu uyumlu batarya ile <a href=\"urunler/navbow.html\">Navbow</a>; derinlik, pusula ve sıcaklık verisi ile derinlik alarmı için <a href=\"urunler/navbow-plus.html\">Navbow+</a>.</p></div>\n<div class=\"feat\"><h3>Aile ve tatil</h3><p>3,5 kg civarı hafif gövde ile <a href=\"urunler/mix.html\">Mix</a>; daha hızlı (1,8 m/s) ve daha uzun süreli (60 dk) <a href=\"urunler/mixpro.html\">MixPro</a>.</p></div>\n<div class=\"feat\"><h3>Çocuklar ve yeni başlayanlar</h3><p>Yüzme tahtası formunda <a href=\"urunler/swii.html\">Swii</a> veya iki hızlı, kolay kullanımlı <a href=\"urunler/hagul-ez.html\">Hagul EZ</a>.</p></div>\n<div class=\"feat\"><h3>Havuz sahipleri</h3><p>Büyük havuzlar ve tuzlu su için <a href=\"urunler/bn-pro.html\">BN Pro</a>; 200 m²'ye kadar havuzlar için <a href=\"urunler/bluenexus.html\">BlueNexus</a>.</p></div>\n<div class=\"feat\"><h3>Telefonla çekim</h3><p>Su altı fotoğraf ve 4K video için <a href=\"urunler/h1.html\">H1</a>; dalış verisi ve günlük isteyenler için <a href=\"urunler/h1-plus.html\">H1+</a>.</p></div>\n</div>"
 }

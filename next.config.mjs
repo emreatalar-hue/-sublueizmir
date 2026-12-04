@@ -5,6 +5,16 @@ const SECURITY = [
   { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
   { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
   { key: 'Strict-Transport-Security', value: 'max-age=31536000' },
+  // İçerik Güvenlik Politikası önce yalnızca "rapor" modunda: hiçbir şeyi engellemez, tarayıcı konsolunda ihlalleri gösterir.
+  // Bir hafta sorunsuz çalışınca anahtar 'Content-Security-Policy' yapılarak zorunlu hâle getirilebilir.
+  { key: 'Content-Security-Policy-Report-Only', value: [
+    "default-src 'self'", "base-uri 'self'", "object-src 'none'", "frame-ancestors 'self'", "form-action 'self'",
+    "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.instagram.com",
+    "style-src 'self' 'unsafe-inline'",
+    "img-src 'self' data: https:",
+    "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com",
+    "frame-src https://www.youtube-nocookie.com https://www.instagram.com https://www.google.com https://maps.google.com",
+    'upgrade-insecure-requests'].join('; ') },
 ];
 
 export default {

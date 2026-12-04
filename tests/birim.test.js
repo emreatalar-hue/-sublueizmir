@@ -131,7 +131,8 @@ test('canlı fiyat sayfaya yansır: önbellekteki fiyat/stok ürün sayfasında 
   const html = await H.renderRoute(H.Urun, { slug: 'vapor' });
   assert.match(html, /data-pmu="pmu104"[^>]*data-s="0"[^>]*data-p="123\.456,78 TL"/, 'Mavi: yeni fiyat ve stok yok');
   assert.match(html, /<span class="pv" data-pmu="pmu4">111\.111,00 TL<\/span>/, 'seçili renk yeni fiyat');
-  assert.match(html, /<span class="pdisc">%26<!-- --> indirim<\/span>/);
+  // üstü çizili fiyat / indirim yüzdesi gösterilmez (fiyat geçmişi tutulmadan yasal değil)
+  assert.doesNotMatch(html, /<span class="pdisc">%\d/);
   assert.match(html, /02\.12\.2026 15:30/, 'fiyat tarihi');
   fs.rmSync(path.join(dir, 'fiyat.json'));
 });
@@ -143,7 +144,8 @@ test('statik kontroller: 43 sayfa, kırık link/anchor yok, tek h1, alt, JSON-LD
   for (const [p, src] of Object.entries(pages)) {
     const idl = [...src.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]); ids[p] = new Set(idl);
     const dup = idl.filter((x, i) => idl.indexOf(x) !== i); if (dup.length) errs.push(`${p}: tekrar eden id ${dup}`);
-    for (const bad of ['None</', '${', 'undefined', 'NaN', '[object Object]', '.html"']) if (src.includes(bad)) errs.push(`${p}: kalıntı '${bad}'`);
+    for (const bad of ['None</', '${', 'undefined', 'NaN', '[object Object]']) if (src.includes(bad)) errs.push(`${p}: kalıntı '${bad}'`);
+    if (/href="(?!https?:)[^"]*\.html"/.test(src)) errs.push(`${p}: eski .html iç bağlantısı`);
     const h1 = (src.match(/<h1[\s>]/g) || []).length; if (h1 !== 1) errs.push(`${p}: h1 sayısı ${h1}`);
     if (!/<title>[^<]+<\/title>/.test(src)) errs.push(`${p}: title yok`);
     const d = (src.match(/<meta name="description" content="([^"]*)"/) || [])[1] || ''; if (d.length < 50) errs.push(`${p}: description kısa`);
@@ -159,7 +161,7 @@ test('statik kontroller: 43 sayfa, kırık link/anchor yok, tek h1, alt, JSON-LD
       if (/^(https?:|mailto:|tel:|javascript:|data:)/.test(u)) continue;
       n++;
       if (!u.startsWith('/') && !u.startsWith('#')) { errs.push(`${p}: göreli link ${u}`); continue; }
-      const [pp, frag] = u.split('#'); const tgt = pp === '' ? p : (pp.replace(/\/$/, '') || '/');
+      const [pp0, frag] = u.split('#'); const pp = pp0.split('?')[0]; const tgt = pp === '' ? p : (pp.replace(/\/$/, '') || '/');
       if (['/api/talep', '/manifest.webmanifest'].includes(tgt)) continue;
       if (!pages[tgt] && !statics(tgt)) { errs.push(`${p}: kırık link ${u}`); continue; }
       if (frag && pages[tgt] && !ids[tgt].has(frag)) errs.push(`${p}: anchor yok ${u}`);
@@ -167,7 +169,9 @@ test('statik kontroller: 43 sayfa, kırık link/anchor yok, tek h1, alt, JSON-LD
   }
   for (const u of H.sitemap()) { const pth = new URL(u.url).pathname; if (!pages[pth.replace(/(.)\/$/, '$1')]) errs.push('sitemap: sayfa yok ' + pth); }
   fs.rmSync(OUT, { recursive: true, force: true });
-  assert.strictEqual(Object.keys(pages).length, 43);
+  // yeni rehber yazısı eklendikçe sayfa sayısı artar (otomatik görev testleri bozmasın)
+  assert.strictEqual(Object.keys(pages).length, H.sitemap().length + 1, 'sitemap + 404 sayfası');
+  assert.ok(Object.keys(pages).length >= 43);
   assert.ok(n > 2000, 'iç link sayısı ' + n);
   assert.deepStrictEqual(errs, []);
 });

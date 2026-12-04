@@ -6,11 +6,11 @@
    "items": [
     {
      "q": "Hangi SUBLUE scooter bana uygun?",
-     "a": "Kullanım alanınıza göre seçim yapmanızı öneririz. Tekne ve yat sahipleri için pump-jet itkili VAPOR (10 km/s) ve VAPOR Pro (12 km/s, çift batarya) en güçlü seçeneklerdir. Serbest dalış, şnorkel ve su altı çekimi için çift motorlu, 2 m/s hıza ulaşan ve kamera montajlı Navbow; derinlik, pusula ve sıcaklık verisi ile derinlik alarmı isteyenler için Navbow+ öne çıkar. Aile tatilleri ve havuz için 3,5 kg civarındaki Mix ve MixPro; çocuklar ve yeni başlayanlar için yüzme tahtası formundaki Swii ile iki hızlı Hagul EZ idealdir. Ana sayfadaki Model Bulucu'yu kullanabilir veya Karşılaştırma sayfasında tüm değerleri yan yana görebilirsiniz."
+     "a": "Kullanım alanınıza göre seçim yapmanızı öneririz. Tekne ve yat sahipleri için pump-jet itkili VAPOR (10 km/sa) ve VAPOR Pro (12 km/sa, çift batarya) en güçlü seçeneklerdir. Serbest dalış, şnorkel ve su altı çekimi için çift motorlu, 2 m/s hıza ulaşan ve kamera montajlı Navbow; derinlik, pusula ve sıcaklık verisi ile derinlik alarmı isteyenler için Navbow+ öne çıkar. Aile tatilleri ve havuz için 3,5 kg civarındaki Mix ve MixPro; çocuklar ve yeni başlayanlar için yüzme tahtası formundaki Swii ile iki hızlı Hagul EZ idealdir. Ana sayfadaki Model Bulucu'yu kullanabilir veya Karşılaştırma sayfasında tüm değerleri yan yana görebilirsiniz."
     },
     {
      "q": "VAPOR ile VAPOR Pro arasındaki fark nedir?",
-     "a": "Her ikisi de pump-jet itkili, 40 m derinliğe dayanıklı ve 60 dakikaya kadar çalışan amiral gemisi modellerdir. VAPOR Pro'da en yüksek hız 12 km/s'ye (VAPOR'da 10 km/s), itki 249 N'a (VAPOR'da 210 N) çıkar; dört hız modu sunar ve çift 384,8 Wh batarya ile gelir. VAPOR ise üç hız modu ve tek batarya ile daha uygun bir başlangıç noktasıdır."
+     "a": "Her ikisi de pump-jet itkili, 40 m derinliğe dayanıklı ve 60 dakikaya kadar çalışan amiral gemisi modellerdir. VAPOR Pro'da en yüksek hız 12 km/sa hıza (VAPOR'da 10 km/sa), itki 249 N'a (VAPOR'da 210 N) çıkar; dört hız modu sunar ve çift 384,8 Wh batarya ile gelir. VAPOR ise üç hız modu ve tek batarya ile daha uygun bir başlangıç noktasıdır."
     },
     {
      "q": "Navbow ile Navbow+ arasındaki fark nedir?",
@@ -31,7 +31,7 @@
    "items": [
     {
      "q": "Nasıl satın alabilirim?",
-     "a": "Stokta olan ürünlerde “Satın Al” düğmesi sizi sualtiscooter.com'daki ilgili ürüne veya modelin stoktaki tüm renk ve paket seçeneklerinin listelendiği sayfaya yönlendirir; sipariş ve ödeme orada güvenle tamamlanır. Stokta olmayan ürünler için “WhatsApp'tan Talep Et” düğmesiyle bize yazabilirsiniz."
+     "a": "Stokta olan ürünlerde “Satın Al” düğmesi sizi seçtiğiniz renk/paketin sualtiscooter.com'daki sayfasına yönlendirir; sipariş ve ödeme orada güvenle tamamlanır. Stokta olmayan ürünler için “WhatsApp'tan Talep Et” düğmesiyle bize yazabilirsiniz."
     },
     {
      "q": "Kargo ne kadar sürer?",
@@ -47,7 +47,7 @@
     },
     {
      "q": "İade ve değişim nasıl yapılır?",
-     "a": "İade ve değişim talepleri, siparişin verildiği sualtiscooter.com üzerindeki Arıza / İade Formu ile iletilir. Süreçle ilgili sorularınız için WhatsApp hattımıza yazabilirsiniz."
+     "a": "Mesafeli satışlarda ürünü teslim aldığınız günden itibaren 14 gün içinde gerekçe göstermeden cayma hakkınız vardır; koşullar sualtiscooter.com'daki Mesafeli Satış Sözleşmesi'nde yer alır. İade, değişim ve arıza talepleri siparişin verildiği sualtiscooter.com üzerindeki Arıza / İade Formu ile iletilir. Süreçle ilgili sorularınız için WhatsApp hattımıza yazabilirsiniz."
     }
    ]
   },
@@ -56,7 +56,7 @@
    "items": [
     {
      "q": "Garanti süresi ne kadar?",
-     "a": "Tüm ürünlerimiz 2 yıl resmi dağıtıcı garantilidir. Garanti, Sublue Türkiye Dağıtıcısı Erke Marine güvencesiyle sağlanır."
+     "a": "Ürünler garanti belgesiyle satılır ve kanunen en az 2 yıl garantilidir. Garanti ve servis işlemleri Sublue Türkiye Dağıtıcısı Erke Marine güvencesiyle yürütülür."
     },
     {
      "q": "Servis ve teknik destek için kime başvurmalıyım?",

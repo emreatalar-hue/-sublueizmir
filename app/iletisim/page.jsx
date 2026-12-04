@@ -32,7 +32,7 @@ export default function Iletisim() {
           </div>
         </div>
       </section>
-      <JsonLd data={{ ...ORG, '@type': 'LocalBusiness', name: 'SUBLUE İzmir', hasMap: mapsLink }} />
+      <JsonLd data={{ ...ORG, hasMap: mapsLink }} />
     </Shell>
   );
 }

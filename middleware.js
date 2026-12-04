@@ -5,18 +5,21 @@ import { NextResponse } from 'next/server';
 
 export function middleware(req) {
   const url = req.nextUrl;
-  const host = (req.headers.get('x-forwarded-host') || req.headers.get('host') || '').split(':')[0].toLowerCase();
-  if (host.startsWith('www.')) {
-    return NextResponse.redirect(`https://${host.slice(4)}${url.pathname}${url.search}`, 301);
-  }
+  // Yalnızca Host başlığı (istemcinin değiştirebildiği X-Forwarded-Host değil) ve sabit hedef: açık yönlendirme olmaz
+  const host = (req.headers.get('host') || '').split(':')[0].toLowerCase();
   const p = url.pathname;
+  const clean = (x) => x.replace(/(^|\/)index\.html$/, '$1').replace(/\.html$/, '').replace(/(.)\/$/, '$1') || '/';
+  if (host === 'www.sublueizmir.com') {
+    // www + .html tek adımda temiz adrese (iki ayrı 301 yerine)
+    return NextResponse.redirect(`https://sublueizmir.com${p.endsWith('.html') ? clean(p) : p}${url.search}`, 301);
+  }
   if (p.startsWith('/api/') && p.endsWith('.php')) {
     const u = url.clone(); u.pathname = p.slice(0, -4);
     return NextResponse.rewrite(u);
   }
   if (p.endsWith('.html')) {
     const u = url.clone();
-    u.pathname = p.replace(/(^|\/)index\.html$/, '$1').replace(/\.html$/, '').replace(/(.)\/$/, '$1') || '/';
+    u.pathname = clean(p);
     return NextResponse.redirect(u, 301);
   }
   return NextResponse.next();

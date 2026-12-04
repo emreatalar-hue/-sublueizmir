@@ -42,7 +42,13 @@ function headTags(m) {
   const og = m.openGraph;
   if (og) {
     for (const [k, v] of [['og:type', og.type], ['og:site_name', og.siteName], ['og:title', og.title], ['og:description', og.description], ['og:url', og.url], ['og:locale', og.locale]]) t.push(`<meta property="${k}" content="${esc(v)}">`);
-    for (const i of og.images || []) t.push(`<meta property="og:image" content="${esc(i)}">`);
+    for (const i of og.images || []) {
+      const o = typeof i === 'string' ? { url: i } : i;
+      t.push(`<meta property="og:image" content="${esc(o.url)}">`);
+      if (o.width) t.push(`<meta property="og:image:width" content="${o.width}">`);
+      if (o.height) t.push(`<meta property="og:image:height" content="${o.height}">`);
+      if (o.alt) t.push(`<meta property="og:image:alt" content="${esc(o.alt)}">`);
+    }
   }
   if (m.twitter) t.push(`<meta name="twitter:card" content="${m.twitter.card}">`);
   t.push(`<meta name="theme-color" content="${viewport.themeColor}">`);

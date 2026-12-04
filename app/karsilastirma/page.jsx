@@ -52,7 +52,7 @@ export default function Karsilastirma() {
               {SC.map((r) => {
                 const p = cat.PM[r.slug];
                 const cells = [<a href={`/urunler/${r.slug}`}>{nm(r.slug)}</a>, r.speedText, r.modes, r.thrust, r.runtimeText, r.depthText, r.weightText, r.battery, r.charge, r.screen, r.app, r.camera, r.airline,
-                  p.colors.map((c) => c.split(' (')[0]).join(', ') || '—', stk(r.slug)];
+                  (cat.VARIANTS[r.slug] ? cat.VARIANTS[r.slug].map((v) => v.n) : [...new Set(p.colors.map((c) => c.split(' (')[0]))]).join(', ') || '—', stk(r.slug)]; // satılan renkler (varyant adları) gösterilir
                 return <tr key={r.slug} data-m={r.slug}>{cells.map((c, i) => <td key={i}>{c}</td>)}</tr>;
               })}
             </tbody>

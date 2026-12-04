@@ -46,6 +46,7 @@ export function Shell({ cat, waMsg = 'Merhaba, SUBLUE ürünleri hakkında bilgi
   const waLink = wa(waMsg);
   return (
     <>
+      <a className="skip" href="#icerik">İçeriğe geç</a>
       <div className="topbar"><div className="wrap">
         <span><b className="open-now" data-open="" hidden />WhatsApp: <a href={waLink} {...ext} data-ev="whatsapp_click">{CONTACT.gsm}</a> · {CONTACT.saat}</span>
         <a className="tb-ig" href={INSTAGRAM} {...ext}><IgIcon />@{IG_HANDLE}</a>
@@ -57,7 +58,7 @@ export function Shell({ cat, waMsg = 'Merhaba, SUBLUE ürünleri hakkında bilgi
             <button type="button" className="srch-btn" aria-label="Ürün ara">🔍</button>
             <button className="burger" type="button" aria-label="Menü" aria-expanded="false">☰</button>
           </div>
-          <nav className="nav">
+          <nav className="nav" aria-label="Ana menü">
             <div className="dd">
               <button type="button" className="dd-btn" aria-expanded="false">Ürünler <span className="car">▾</span></button>
               <div className="mega">
@@ -74,7 +75,7 @@ export function Shell({ cat, waMsg = 'Merhaba, SUBLUE ürünleri hakkında bilgi
           </nav>
         </div>
       </header>
-      <main>{children}</main>
+      <main id="icerik" tabIndex={-1}>{children}</main>
       <footer className="ftr">
         <div className="wrap ftr-in">
           <div>
@@ -98,7 +99,7 @@ export function Shell({ cat, waMsg = 'Merhaba, SUBLUE ürünleri hakkında bilgi
         <button type="button" className="totop" aria-label="Yukarı çık">↑</button>
         <div className="ck" role="dialog" aria-live="polite" aria-label="Çerez tercihleri" hidden>
           <div className="ck-in">
-            <div><b>Çerezler</b><p>Zorunlu çerezler kullanıyoruz. YouTube, Instagram, harita ve anonim istatistik çerezleri yalnızca onayınızla yüklenir. <a className="ck-l" href="/cerez-politikasi">Çerez Politikası</a></p></div>
+            <div><b>Çerezler</b><p>Zorunlu çerezler kullanıyoruz. Instagram, harita ve istatistik (Google Analytics) çerezleri yalnızca onayınızla yüklenir; YouTube videoları siz oynatınca, çerezsiz modda açılır. <a className="ck-l" href="/cerez-politikasi">Çerez Politikası</a></p></div>
             <div className="ck-b"><button type="button" className="btn ck-all">Tümünü Kabul Et</button><button type="button" className="btn btn-ghost2 ck-nec">Yalnızca Zorunlu</button></div>
           </div>
         </div>
@@ -116,12 +117,12 @@ export function Shell({ cat, waMsg = 'Merhaba, SUBLUE ürünleri hakkında bilgi
   );
 }
 
-export function Trust() {
+export function Trust({ stok = true }) {
   return (
     <ul className="trust">
-      <li><Truck /><span>Türkiye&apos;nin her yerine aynı gün kargo</span></li>
-      <li><Pin /><span>{DISTRICTS}</span></li>
-      <li><Shield /><span>2 yıl resmi dağıtıcı garantili</span></li>
+      {stok && <li><Truck /><span>Türkiye&apos;nin her yerine aynı gün kargo</span></li>}
+      {stok && <li><Pin /><span>{DISTRICTS}</span></li>}
+      <li><Shield /><span>Garanti belgeli · 2 yıl yasal garanti</span></li>
     </ul>
   );
 }
@@ -132,12 +133,12 @@ export function NotifyForm({ p, color = '' }) {
       <div className="nf-h"><Ic n="bell" size={18} /><b>Stoğa girince haber ver</b></div>
       <p className="nf-p">Telefon numaranızı bırakın; ürün stoğa girdiğinde ya da ön sipariş açıldığında sizi ilk biz arayalım.</p>
       <div className="nf-row">
-        <input name="ad" autoComplete="name" placeholder="Adınız Soyadınız" required maxLength={80} />
-        <input name="tel" type="tel" inputMode="tel" autoComplete="tel" placeholder="05xx xxx xx xx" required maxLength={20} />
+        <input name="ad" autoComplete="name" aria-label="Adınız Soyadınız" placeholder="Adınız Soyadınız" required maxLength={80} />
+        <input name="tel" type="tel" inputMode="tel" autoComplete="tel" aria-label="Cep telefonu" placeholder="05xx xxx xx xx" required maxLength={20} />
       </div>
       <input type="hidden" name="urun" value={p.name} /><input type="hidden" name="renk" value={color} />
       <input className="hp" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" />
-      <label className="nf-k"><input type="checkbox" name="kvkk" value="1" required /> <span><a href="/gizlilik#form">Aydınlatma metnini</a> okudum; stok bildirimi için benimle telefon/WhatsApp üzerinden iletişime geçilmesini kabul ediyorum.</span></label>
+      <label className="nf-k"><input type="checkbox" name="kvkk" value="1" required /> <span><a href="/gizlilik#form">Aydınlatma metnini</a> okudum. Ürün stoğa girdiğinde talebim üzerine telefon/WhatsApp ile aranacağımı biliyorum.</span></label>
       <button className="btn" type="submit">Haber Ver</button><p className="nf-msg" role="status" aria-live="polite" />
     </form>
   );
@@ -189,7 +190,7 @@ export function BuyBlock({ p, cat }) {
         <div className="stock out">● Stokta yok</div><p className="oos">{OOS_TXT}</p>
         <div className="btns"><a className="btn btn-wa" href={wa(q2)} {...ext} data-ev="whatsapp_click">WhatsApp&apos;tan Talep Et</a></div>
       </div>
-      <Trust /><NotifyForm p={p} />
+      <Trust stok={false} /><NotifyForm p={p} />
     </>
   );
 }
@@ -200,7 +201,7 @@ export function Player({ vs }) {
   return (
     <div className="pl">
       <a className="pl-main" href={`https://www.youtube.com/watch?v=${first[0]}`} {...ext} data-yt={first[0]}>
-        <div className="vid-th"><img src={`https://i.ytimg.com/vi/${first[0]}/hqdefault.jpg`} alt="" /><span className="play">▶</span></div>
+        <div className="vid-th"><img loading="lazy" decoding="async" src={`https://i.ytimg.com/vi/${first[0]}/hqdefault.jpg`} alt="" /><span className="play">▶</span></div>
         <div className="pl-cap"><b>{first[1]}</b><span>{first[2]} · {first[3]}</span></div>
       </a>
       <div className="pl-list" aria-label="Video listesi">
@@ -305,7 +306,7 @@ export function Card({ p, cat }) {
     <a className="card" href={`/urunler/${p.slug}`}>
       <div className="card-img"><img loading="lazy" src={img(p.card, 800)} alt={p.name} /></div>
       <div className="card-body">
-        <span className={`pill${ins ? ' on' : ''}`}>{ins ? 'Stokta · Aynı gün teslim' : 'Stokta yok'}</span>
+        <span className={`pill${ins ? ' on' : ''}`}>{ins ? 'Stokta · Aynı gün kargoda' : 'Stokta yok'}</span>
         <h3>{short(p)}</h3><PriceFrom p={p} cat={cat} /><p className="tagl">{p.tagline}</p><p>{p.summary || ''}</p><span className="more">İncele →</span>
       </div>
     </a>
@@ -315,7 +316,7 @@ export function Card({ p, cat }) {
 export function GuideCard({ g }) {
   return (
     <a className="gcard" href={`/rehber/${g.slug}`} data-gc={g.cat}>
-      <div className="gc-img"><img loading="lazy" src={g.img} alt="" /></div>
+      <div className="gc-img"><img loading="lazy" decoding="async" src={img(g.img, 800)} alt="" /></div>
       <div className="gc-b"><span className="gc-c">{GCATN[g.cat]} · {g.mins} dk okuma</span><h3>{g.title}</h3><p>{g.desc}</p><span className="more">Oku →</span></div>
     </a>
   );

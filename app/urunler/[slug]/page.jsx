@@ -1,11 +1,12 @@
 import { notFound } from 'next/navigation';
-import { CATN, SITE, SERVIS, SLUGS, IG_GENERAL, DISTRICTS, short, wa, img } from '@/lib/site';
+import { CATN, GUIDES, SITE, SERVIS, SLUGS, IG_GENERAL, DISTRICTS, short, wa, img } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
-import { Shell, BuyBlock, Card, Videos, Insta, Modes, Share, StickyBar, RecentlyViewed, Yorumlar, JsonLd, InlineScript, js, ext } from '@/components/parcalar';
+import { Shell, BuyBlock, Card, GuideCard, Videos, Insta, Modes, Share, StickyBar, RecentlyViewed, Yorumlar, JsonLd, InlineScript, js, ext } from '@/components/parcalar';
 import { Ic, pickIcon, Truck, Pin, Shield } from '@/components/ikonlar';
 
 export const revalidate = 600;
+const SCHEMA_CAT = { amiral: 'Su altı scooter', performans: 'Su altı scooter', aile: 'Su altı scooter', cocuk: 'Su altı scooter', goruntuleme: 'Su altı görüntüleme ekipmanı', havuz: 'Havuz robotu' };
 export const dynamicParams = false; // tanımsız ürün adresi → 404
 
 export function generateStaticParams() {
@@ -16,7 +17,7 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const p = liveCatalog().PM[slug];
   if (!p) return {};
-  return meta(`urunler/${slug}.html`, `/urunler/${slug}`, `${p.name} | SUBLUE İzmir`, [...p.intro].slice(0, 155).join(''));
+  return meta(`urunler/${slug}.html`, `/urunler/${slug}`, `${p.name} | SUBLUE İzmir`, [...p.intro].slice(0, 155).join(''), { image: img(p.imgs[0] || p.card, 1200) });
 }
 
 export default async function Urun({ params }) {
@@ -26,21 +27,25 @@ export default async function Urun({ params }) {
   if (!p) notFound();
 
   // galeri: büyük görsel 1600 px, küçük önizleme 160 px, büyütme penceresi 2400 px
-  const gal = (p.imgs.length ? p.imgs : [p.card]).map((u) => ({ main: img(u, 1600), thumb: img(u, 160), zoom: img(u, 2400) }));
+  const gal = (p.imgs.length ? p.imgs : [p.card]).map((u) => ({ u, main: img(u, 1600), thumb: img(u, 160), zoom: img(u, 2400) }));
   const vs = cat.VARIANTS[p.slug];
   const rel = cat.PRODUCTS.filter((q) => q.cat === p.cat && q.slug !== p.slug);
   const ins = cat.isIn(p);
   const nv = (p.videos || []).length;
 
-  const pld = { '@context': 'https://schema.org', '@type': 'Product', name: p.name, brand: { '@type': 'Brand', name: 'SUBLUE' }, description: p.intro, category: CATN[p.cat], image: gal.slice(0, 3).map((g) => g.main) };
-  if (vs) {
-    pld.offers = vs.map((v) => ({ '@type': 'Offer', name: v.n, url: v.u, price: v.p.toFixed(2), priceCurrency: 'TRY',
-      availability: 'https://schema.org/' + (v.s ? 'InStock' : 'OutOfStock'), seller: { '@type': 'Organization', name: 'Su Altı Scooter (Batı Teknoloji)' } }));
+  const pld = { '@context': 'https://schema.org', '@type': 'Product', name: p.name, brand: { '@type': 'Brand', name: 'SUBLUE' }, description: p.intro, category: SCHEMA_CAT[p.cat] || CATN[p.cat], image: gal.slice(0, 3).map((g) => g.main) };
+  // Satış sualtiscooter.com'da tamamlanır: bu sayfa "mağaza teklifi" değil, fiyat aralığı (AggregateOffer) bildirir.
+  // Fiyatı olmayan üründe Product işaretlemesi hiç basılmaz (Search Console "geçersiz öğe" uyarısı vermesin).
+  const prices = (vs || []).map((v) => v.p).filter((x) => typeof x === 'number' && x > 0);
+  if (prices.length) {
+    if (vs[0].pmu) pld.sku = vs[0].pmu;
+    pld.offers = { '@type': 'AggregateOffer', priceCurrency: 'TRY', lowPrice: Math.min(...prices).toFixed(2), highPrice: Math.max(...prices).toFixed(2), offerCount: prices.length,
+      availability: 'https://schema.org/' + (vs.some((v) => v.s) ? 'InStock' : 'OutOfStock'), url: `${SITE}/urunler/${p.slug}` };
   }
+  const guides = GUIDES.filter((g) => (g.related || []).includes(p.slug)).slice(0, 3);
   const bc = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Ana Sayfa', item: SITE + '/' },
-    { '@type': 'ListItem', position: 2, name: CATN[p.cat], item: SITE + '/#' + p.cat },
-    { '@type': 'ListItem', position: 3, name: p.name, item: `${SITE}/urunler/${p.slug}` }] };
+    { '@type': 'ListItem', position: 2, name: p.name, item: `${SITE}/urunler/${p.slug}` }] };
   const faq = p.faq || [];
   const faqLd = faq.length ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) } : null;
 
@@ -62,16 +67,17 @@ export default async function Urun({ params }) {
         <small>{CATN[p.cat]}</small><h1>{p.name}</h1><p className="tag">{p.tagline}</p><p className="pint">{p.intro}</p>
         <div className="badges">
           <span className={`bdg ${ins ? 'in' : 'out'}`}>{ins ? '● Stokta' : '● Stokta yok'}</span>
-          <span className="bdg dl"><Truck /> Türkiye&apos;nin her yerine aynı gün kargo</span>
-          <span className="bdg dl"><Pin /> {DISTRICTS}</span>
-          <span className="bdg"><Shield /> 2 yıl resmi dağıtıcı garantili</span>
+          {ins && <span className="bdg dl"><Truck /> Türkiye&apos;nin her yerine aynı gün kargo</span>}
+          {ins && <span className="bdg dl"><Pin /> {DISTRICTS}</span>}
+          <span className="bdg"><Shield /> Garanti belgeli · 2 yıl yasal garanti</span>
         </div>
       </section>
       <section className="wrap pd">
         <div className="gal">
-          <img id="main-img" className="zoomable" src={gal[0].main} alt={p.name} title="Büyütmek için tıklayın" data-zoom={gal[0].zoom} />
+          <img id="main-img" className="zoomable" src={gal[0].main} alt={p.name} fetchPriority="high" decoding="async"
+            srcSet={[600, 900, 1200, 1600].map((w) => `${img(gal[0].u, w)} ${w}w`).join(', ')} sizes="(max-width: 860px) 100vw, 50vw" title="Büyütmek için tıklayın" data-zoom={gal[0].zoom} />
           <div className="thumbs">{gal.length > 1 && gal.map((g, i) => (
-            <img key={i} src={g.thumb} data-full={g.main} data-zoom={g.zoom} loading={i > 5 ? 'lazy' : undefined} width="72" height="72" alt={`${p.name} görsel ${i + 1}`} />))}</div>
+            <img key={i} src={g.thumb} data-full={g.main} data-zoom={g.zoom} loading="lazy" decoding="async" width="72" height="72" alt={`${p.name} görsel ${i + 1}`} />))}</div>
         </div>
         <div className="info">
           <div className="hl">{p.highlights.map(([a, b], i) => <div key={i}><Ic n={pickIcon(b + ' ' + a)} size={28} /><b>{a}</b><span>{b}</span></div>)}</div>
@@ -94,6 +100,7 @@ export default async function Urun({ params }) {
       </section>
       <Yorumlar p={p} />
       <section className="wrap sec cta reveal"><BuyBlock p={p} cat={cat} /></section>
+      {guides.length > 0 && <section className="wrap sec"><h2>İlgili rehberler</h2><div className="gcards">{guides.map((g) => <GuideCard key={g.slug} g={g} />)}</div></section>}
       {rel.length > 0 && <section className="wrap sec"><h2>Aynı kategoride</h2><div className="grid">{rel.map((q) => <Card key={q.slug} p={q} cat={cat} />)}</div></section>}
       <section className="wrap sec reveal">
         <div className="svc"><div><h2><Ic n="shield" /> Servis ve teknik destek</h2><p>{short(p)} için bakım, onarım, yedek parça ve garanti işlemlerinde yetkili servise ulaşın.</p></div>
@@ -102,7 +109,7 @@ export default async function Urun({ params }) {
       <RecentlyViewed />
       <StickyBar p={p} cat={cat} />
       <InlineScript code={`window.CUR=${js({ slug: p.slug, n: p.name, u: `urunler/${p.slug}`, t: p.tagline })};`} />
-      <JsonLd data={pld} /><JsonLd data={bc} />{faqLd && <JsonLd data={faqLd} />}
+      {pld.offers && <JsonLd data={pld} />}<JsonLd data={bc} />{faqLd && <JsonLd data={faqLd} />}
     </Shell>
   );
 }

@@ -107,6 +107,13 @@ test('etkileşimler', { skip }, async () => {
   await pg.mouse.move(bb.x + bb.width / 2, lb.y + lb.height / 2, { steps: 25 }); await pg.mouse.move(lb.x + 10, lb.y + lb.height / 2, { steps: 25 });
   assert.ok(await link.isVisible(), 'fare aşağı inerken mega menü açık kalmalı');
   const hedef = await link.getAttribute('href'); await pg.mouse.down(); await pg.mouse.up(); await pg.waitForURL('**' + hedef);
+  // klavye: Enter açar, Escape kapatır ve odağı düğmeye döndürür
+  await pg.mouse.move(5, 600); await pg.waitForTimeout(400);
+  await pg.focus('.dd-btn'); await pg.keyboard.press('Enter'); await pg.waitForTimeout(100);
+  assert.ok(await pg.isVisible('.mega'), 'Enter ile menü açılmalı');
+  await pg.keyboard.press('Escape'); await pg.waitForTimeout(100);
+  assert.ok(!(await pg.isVisible('.mega')), 'Escape menüyü kapatmalı');
+  assert.strictEqual(await pg.$eval('.dd-btn', (e) => e.getAttribute('aria-expanded')), 'false');
   // model bulucu
   await pg.goto(BASE + '/');
   for (let i = 0; i < 3; i++) { const b = await pg.$$('.f-step:not([hidden]) .f-opts button'); if (!b.length) break; await b[0].click(); await pg.waitForTimeout(450); }
@@ -120,10 +127,17 @@ test('etkileşimler', { skip }, async () => {
   await pg.click(".vc[data-n='Mavi']");
   assert.strictEqual(await pg.innerText('.vstock'), '● Stokta', 'canlı beslemedeki stok sayfaya yansımalı');
   assert.match(await pg.innerText('.vqty'), /son 1 adet/i);
-  assert.match(await pg.innerText('.plp'), /206\.750,16/);
+  assert.ok(!(await pg.isVisible('.plp')), 'üstü çizili eski fiyat gösterilmemeli');
   await pg.$eval('#main-img', (e) => e.click()); await pg.waitForTimeout(200);
-  assert.ok(await pg.isVisible('.lb-x'), 'lightbox açılmalı'); await pg.keyboard.press('Escape'); await pg.waitForTimeout(150);
+  assert.ok(await pg.isVisible('.lb-x'), 'lightbox açılmalı');
+  assert.match(await pg.$eval('.lb img', (e) => e.getAttribute('src') || ''), /^https:\/\//, 'büyütülen görselin adresi geçerli olmalı');
+  assert.strictEqual(await pg.evaluate(() => document.activeElement.className), 'lb-x', 'odak lightbox içinde olmalı');
+  await pg.keyboard.press('Escape'); await pg.waitForTimeout(150);
   assert.ok(!(await pg.isVisible('.lb-x')));
+  // sekmeler klavyeyle: sağ ok bir sonraki sekmeyi açar ve aria-selected güncellenir
+  await pg.focus('.tabbar button.on'); await pg.keyboard.press('ArrowRight'); await pg.waitForTimeout(80);
+  assert.strictEqual(await pg.$eval('.tabbar button[aria-selected="true"]', (e) => e.dataset.t), 'teknik');
+  await pg.keyboard.press('ArrowLeft');
   for (const t of await pg.$$('.tabbar button')) { await t.click(); await pg.waitForTimeout(50); }
   await pg.click(".vc[data-n='Gri']");
   assert.match((await pg.innerText('.vstock')).toLowerCase(), /stokta yok/);
@@ -133,7 +147,7 @@ test('etkileşimler', { skip }, async () => {
   await pg.fill('.vnotify [name=ad]', 'Test Kişi'); await pg.fill('.vnotify [name=tel]', '12345'); await pg.click('.vnotify button');
   assert.match((await pg.innerText('.vnotify .nf-msg')).toLowerCase(), /telefon/);
   await pg.fill('.vnotify [name=tel]', '0532 171 48 64'); await pg.click('.vnotify button');
-  assert.match((await pg.innerText('.vnotify .nf-msg')).toLowerCase(), /onay/);
+  assert.match((await pg.innerText('.vnotify .nf-msg')).toLowerCase(), /aydınlatma/);
   await pg.check('.vnotify [name=kvkk]'); await pg.click('.vnotify button'); await pg.waitForTimeout(500);
   assert.match(await pg.innerText('.vnotify .nf-msg'), /Teşekkürler Test/, 'form sunucuya gönderilmeli');
   const al = await pg.evaluate(() => { const b = document.querySelector('.vbox .btns').getBoundingClientRect(), t = document.querySelector('.vbox .trust').getBoundingClientRect(); return [Math.round(b.left - t.left), Math.round(b.right - t.right)]; });

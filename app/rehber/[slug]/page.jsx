@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { GUIDES, GCATN, SITE, YTALL, wa, trDate } from '@/lib/site';
+import { GUIDES, GCATN, SITE, ORG_ID, YTALL, wa, trDate, img } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, Card, GuideCard, Player, JsonLd, ext } from '@/components/parcalar';
@@ -16,7 +16,7 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const g = GUIDES.find((x) => x.slug === slug);
   if (!g) return {};
-  return meta(`rehber/${slug}.html`, `/rehber/${slug}`, `${g.title} | SUBLUE İzmir Rehber`, g.desc);
+  return meta(`rehber/${slug}.html`, `/rehber/${slug}`, `${g.title} | SUBLUE İzmir Rehber`, g.desc, { image: img(g.img, 1200), type: 'article' });
 }
 
 /** Yazıdaki <h2> başlıklarına sıra numaralı kimlik verir ve içindekiler listesini çıkarır */
@@ -48,7 +48,7 @@ export default async function Rehber({ params }) {
 
   const ald = { '@context': 'https://schema.org', '@type': 'Article', headline: g.title, description: g.desc, inLanguage: 'tr',
     datePublished: g.date, dateModified: g.updated || g.date, wordCount: g.words,
-    author: { '@type': 'Organization', name: 'SUBLUE İzmir' }, publisher: { '@type': 'Organization', name: 'Batı Teknoloji Elektronik Ticaret Ltd. Şti.' },
+    author: { '@type': 'Organization', '@id': ORG_ID, name: 'SUBLUE İzmir' }, publisher: { '@type': 'Organization', '@id': ORG_ID, name: 'SUBLUE İzmir', logo: { '@type': 'ImageObject', url: SITE + '/assets/icon-512.png' } },
     mainEntityOfPage: `${SITE}/rehber/${g.slug}`, image: g.img };
   const gbc = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Ana Sayfa', item: SITE + '/' },
@@ -59,7 +59,7 @@ export default async function Rehber({ params }) {
     <Shell cat={cat}>
       <div className="rprog" aria-hidden="true"><span /></div>
       <article className="gart">
-        <header className="ghero" style={{ backgroundImage: `url('${g.img}')` }}>
+        <header className="ghero" style={{ backgroundImage: `url('${img(g.img, 1600)}')` }}>
           <div className="wrap">
             <nav className="bc"><a href="/">Ana Sayfa</a> › <a href="/rehber">Rehber</a> › <span>{GCATN[g.cat]}</span></nav>
             <h1>{g.title}</h1><p>{g.desc}</p>
@@ -86,7 +86,7 @@ export default async function Rehber({ params }) {
           </div>
         </div>
       </article>
-      {rel.length > 0 && <section className="wrap sec"><h2>Yazıda geçen ürünler</h2><div className="cards">{rel.map((p) => <Card key={p.slug} p={p} cat={cat} />)}</div></section>}
+      {rel.length > 0 && <section className="wrap sec"><h2>Yazıda geçen ürünler</h2><div className="grid">{rel.map((p) => <Card key={p.slug} p={p} cat={cat} />)}</div></section>}
       <section className="wrap sec"><h2>Diğer rehberler</h2><div className="gcards">{others.map((x) => <GuideCard key={x.slug} g={x} />)}</div></section>
       <JsonLd data={ald} /><JsonLd data={gbc} />
     </Shell>

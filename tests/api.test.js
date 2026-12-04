@@ -41,7 +41,7 @@ test('sayfalar, 404, sağlık, sitemap/robots/manifest', async () => {
   r = await req('/rehber/batarya-ve-bakim'); assert.strictEqual(r.status, 200);
   r = await req('/urunler/olmayan'); assert.strictEqual(r.status, 404); assert.match(await r.text(), /Sayfa bulunamadı/);
   assert.deepStrictEqual(await (await req('/saglik')).json(), { ok: true });
-  const sm = await (await req('/sitemap.xml')).text(); assert.strictEqual((sm.match(/<loc>/g) || []).length, 42); assert.ok(!sm.includes('.html'));
+  const sm = await (await req('/sitemap.xml')).text(); assert.strictEqual((sm.match(/<loc>/g) || []).length, H.sitemap().length); assert.ok(H.sitemap().length >= 42); assert.ok(!sm.includes('.html'));
   assert.match(await (await req('/robots.txt')).text(), /Sitemap: https:\/\/sublueizmir\.com\/sitemap\.xml/);
   assert.strictEqual((await (await req('/manifest.webmanifest')).json()).start_url, '/');
 });
@@ -78,10 +78,11 @@ test('/api/talep: stok bildirimi formu (13 senaryo) + CSV + e-posta', async () =
   const fd = new FormData(); fd.append('ad', 'Ali Veli'); fd.append('tel', '+905321714864'); fd.append('urun', 'Mix'); fd.append('kvkk', '1');
   assert.strictEqual((await (await req('/api/talep', { method: 'POST', body: fd, headers: { origin: BASE } })).json()).ok, true, 'multipart');
   assert.match((await post({ ad: 'Ali', tel: '12345', kvkk: '1' })).error, /telefon/);
-  assert.match((await post({ ad: 'Ali', tel: '05321714864' })).error, /onay/);
+  assert.match((await post({ ad: 'Ali', tel: '05321714864' })).error, /aydınlatma/);
   assert.match((await post({ ad: '', tel: '05321714864', kvkk: '1' })).error, /ad/);
   assert.strictEqual((await post({ ad: 'Bot', tel: '05321714864', kvkk: '1', website: 'spam' })).ok, true);
   assert.match((await post({ ad: 'X Y', tel: '05321714864', kvkk: '1' }, { origin: 'https://kotu-site.com' })).error, /kaynak/);
+  assert.match((await post({ ad: '=HYPERLINK(1)', tel: '05321714867', kvkk: '1' }, { origin: BASE + '.kotu.net' })).error, /kaynak/, 'alt alan adı taklidi');
   assert.strictEqual((await post({ ad: '<script>x</script>Ayşe', tel: '05321714865', kvkk: '1' })).ok, true);
   const big = await req('/api/talep', { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded', origin: BASE }, body: 'ad=' + 'a'.repeat(20000) });
   assert.strictEqual(big.status, 413);
@@ -89,7 +90,7 @@ test('/api/talep: stok bildirimi formu (13 senaryo) + CSV + e-posta', async () =
   assert.match((await post({ ad: 'Hız Test', tel: '05321714866', kvkk: '1' }, { 'x-forwarded-for': '1.2.3.4' })).error, /Çok fazla/, 'sahte X-Forwarded-For sınırı aşamamalı');
   const csv = fs.readFileSync(path.join(dataDir, 'talepler.csv'), 'utf8');
   assert.ok(csv.startsWith('﻿Tarih;Ad Soyad;Telefon;Ürün;Renk;Onay'));
-  assert.match(csv, /"Emre Test";05321714864;Vapor;Gri;"KVKK onaylı"/);
+  assert.match(csv, /"Emre Test";05321714864;Vapor;Gri;"Aydınlatma okundu \(v2026-12\)"/);
   assert.match(csv, /xAyşe/); assert.ok(!/Bot/.test(csv)); assert.ok(!/<script>/.test(csv));
   await new Promise((r) => setTimeout(r, 300));
   assert.ok(mails.some((m) => /Telefon: 05321714864/.test(m) && /wa\.me\/905321714864/.test(m)), 'e-posta SMTP ile gitmeli');

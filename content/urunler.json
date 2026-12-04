@@ -52,10 +52,10 @@
     "Sublue-May-Underwater-23.jpg",
     "Sublue-May-Underwater-04.jpg"
    ],
-   "intro": "SUBLUE'nun pump-jet teknolojili amiral gemisi. 12 km/s hız, 249 N itki ve tek elle taşınabilen 8,7 kg gövde ile yat ve tekne maceralarına profesyonel güç getirir.",
+   "intro": "SUBLUE'nun pump-jet teknolojili amiral gemisi. 12 km/sa hız, 249 N itki ve tek elle taşınabilen 8,7 kg gövde ile yat ve tekne maceralarına profesyonel güç getirir.",
    "highlights": [
     [
-     "12 km/s",
+     "12 km/sa",
      "4 hız modu"
     ],
     [
@@ -74,7 +74,7 @@
    "features": [
     [
      "Basit Kontrol, Saf Hız",
-     "Dört hassas mod (12 / 10 / 8 / 6 km/s) ile sakin seyirden yüksek hızlı takibe kesintisiz geçiş yapın."
+     "Dört hassas mod (12 / 10 / 8 / 6 km/sa) ile sakin seyirden yüksek hızlı takibe kesintisiz geçiş yapın."
     ],
     [
      "249 N İtki — Hızı Hissedin",
@@ -116,7 +116,7 @@
     ],
     [
      "Hız",
-     "12 / 10 / 8 / 6 km/s"
+     "12 / 10 / 8 / 6 km/sa"
     ],
     [
      "Maksimum itki",
@@ -153,22 +153,22 @@
    ],
    "buy": [],
    "hero": "SublueMayDrone-01.jpg",
-   "summary": "Pump-jet itkili amiral gemisi. 12 km/s hız, 249 N itki ve çift 384,8 Wh batarya ile yatlarda ve açık denizde profesyonel performans; 8,7 kg gövdesi tek elle taşınır.",
+   "summary": "Pump-jet itkili amiral gemisi. 12 km/sa hız, 249 N itki ve çift 384,8 Wh batarya ile yatlarda ve açık denizde profesyonel performans; 8,7 kg gövdesi tek elle taşınır.",
    "modes": [
     [
-     "6 km/s",
+     "6 km/sa",
      1.6666666666666665
     ],
     [
-     "8 km/s",
+     "8 km/sa",
      2.2222222222222223
     ],
     [
-     "10 km/s",
+     "10 km/sa",
      2.7777777777777777
     ],
     [
-     "12 km/s",
+     "12 km/sa",
      3.333333333333333
     ]
    ],
@@ -212,7 +212,7 @@
    "faq": [
     {
      "q": "VAPOR Pro ile VAPOR arasındaki fark nedir?",
-     "a": "VAPOR Pro daha güçlüdür: 249 N itki (VAPOR'da 210 N) ve 6–12 km/s arası dört hız modu (VAPOR'da 6–10 km/s, üç mod). Uygulama üzerinden kablosuz yazılım güncellemesi (OTA) ve tuzu, kalıntıları temizleyen otomatik temizleme özelliği vardır. İkisi de 40 m derinliğe dayanıklıdır."
+     "a": "VAPOR Pro daha güçlüdür: 249 N itki (VAPOR'da 210 N) ve 6–12 km/sa arası dört hız modu (VAPOR'da 6–10 km/sa, üç mod). Uygulama üzerinden kablosuz yazılım güncellemesi (OTA) ve tuzu, kalıntıları temizleyen otomatik temizleme özelliği vardır. İkisi de 40 m derinliğe dayanıklıdır."
     },
     {
      "q": "VAPOR Pro'yu uçakla götürebilir miyim?",
@@ -245,10 +245,10 @@
     "Sublue_First_Pick-008.png",
     "2024-07-08-17-58-28-9900-Eric_Barnabe_Photographie_R3.jpg"
    ],
-   "intro": "Pump-jet itki sistemiyle su altında hareket özgürlüğünü yeniden tanımlayan VAPOR; 10 km/s hız, 210 N itki ve bir saatlik kesintisiz keşif sunar.",
+   "intro": "Pump-jet itki sistemiyle su altında hareket özgürlüğünü yeniden tanımlayan VAPOR; 10 km/sa hız, 210 N itki ve bir saatlik kesintisiz keşif sunar.",
    "highlights": [
     [
-     "10 km/s",
+     "10 km/sa",
      "En yüksek hız"
     ],
     [
@@ -266,7 +266,7 @@
    ],
    "features": [
     [
-     "10 km/s En Yüksek Hız",
+     "10 km/sa En Yüksek Hız",
      "VAPOR maksimum itkiyle su altı hareketliliğini yeniden tanımlar; görünmeyeni yakalamak için her zaman doğru konumda olursunuz."
     ],
     [
@@ -274,8 +274,8 @@
      "Yüksek torklu fırçasız motor 210 N itkiyi anında verir. Derinliklere ileri düzey hassasiyet ve kontrolle hükmedin."
     ],
     [
-     "Üç Hız Modu: 6-8-10 km/s",
-     "Temponuzu ortama göre ayarlayın. 6 km/s'lik sakin keşiften 10 km/s'lik hızlı geçişe kesintisiz geçin."
+     "Üç Hız Modu: 6-8-10 km/sa",
+     "Temponuzu ortama göre ayarlayın. 6 km/sa'lik sakin keşiften 10 km/sa'lik hızlı geçişe kesintisiz geçin."
     ],
     [
      "Kompakt Mimari, Hafif Gövde",
@@ -327,7 +327,7 @@
     ],
     [
      "Maksimum hız",
-     "10 km/s"
+     "10 km/sa"
     ],
     [
      "Batarya kapasitesi",
@@ -357,18 +357,18 @@
     ]
    ],
    "hero": "https://www.sublue.cn/Uploads/images/2026-03-10/69af823ebdbda.jpg",
-   "summary": "Fırçasız motorlu pump-jet sistemiyle 10 km/s hız ve 210 N itki. Üç hız modu, OLCD ekran, 60 dakika çalışma ve 40 m derinlik; tekne sahiplerinin favorisi.",
+   "summary": "Fırçasız motorlu pump-jet sistemiyle 10 km/sa hız ve 210 N itki. Üç hız modu, OLCD ekran, 60 dakika çalışma ve 40 m derinlik; tekne sahiplerinin favorisi.",
    "modes": [
     [
-     "6 km/s",
+     "6 km/sa",
      1.6666666666666665
     ],
     [
-     "8 km/s",
+     "8 km/sa",
      2.2222222222222223
     ],
     [
-     "10 km/s",
+     "10 km/sa",
      2.7777777777777777
     ]
    ],
@@ -1915,7 +1915,7 @@
     ],
     [
      "AI Renk Düzeltme",
-     "SublueGo su altı renklerini gerçek zamanlı olarak daha doğal hale getirir, sonradan düzenleme ihtiyacını azaltır."
+     "SublueGo su altı renklerini gerçek zamanlı olarak daha doğal hâle getirir, sonradan düzenleme ihtiyacını azaltır."
     ],
     [
      "Su İçin Üretildi",
