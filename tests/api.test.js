@@ -29,6 +29,12 @@ after(() => { app && app.close(); feedSrv && feedSrv.close(); smtpSrv && smtpSrv
 const req = (p, o = {}) => fetch(BASE + p, { redirect: 'manual', ...o });
 const post = (o, h = {}, p = '/api/talep') => req(p, { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded', origin: BASE, ...h }, body: new URLSearchParams(o).toString() }).then((r) => r.json());
 
+test('sunucu başlangıç kodu (instrumentation) hata vermeden çalışır', async () => {
+  const old = { r: process.env.NEXT_RUNTIME, t: process.env.NO_PRICE_TIMER };
+  process.env.NEXT_RUNTIME = 'nodejs'; process.env.NO_PRICE_TIMER = '1';
+  try { await H.register(); } finally { process.env.NEXT_RUNTIME = old.r; process.env.NO_PRICE_TIMER = old.t; }
+});
+
 test('sayfalar, 404, sağlık, sitemap/robots/manifest', async () => {
   let r = await req('/'); assert.strictEqual(r.status, 200); assert.match(await r.text(), /SUBLUE İzmir — Su Altı Scooter/);
   r = await req('/urunler/vapor'); assert.strictEqual(r.status, 200); assert.match(await r.text(), /<h1>SUBLUE VAPOR<\/h1>/);
