@@ -202,13 +202,13 @@ export function Player({ vs }) {
   return (
     <div className="pl">
       <a className="pl-main" href={`https://www.youtube.com/watch?v=${first[0]}`} {...ext} data-yt={first[0]}>
-        <div className="vid-th"><img loading="lazy" decoding="async" src={`https://i.ytimg.com/vi/${first[0]}/hqdefault.jpg`} alt="" /><span className="play">▶</span></div>
+        <div className="vid-th"><img loading="lazy" decoding="async" src={img(`https://i.ytimg.com/vi/${first[0]}/hqdefault.jpg`, 480)} alt="" /><span className="play">▶</span></div>
         <div className="pl-cap"><b>{first[1]}</b><span>{first[2]} · {first[3]}</span></div>
       </a>
       <div className="pl-list" aria-label="Video listesi">
         {vs.map(([vid, title, ch, dur], i) => (
           <a key={vid} className={`pl-i${i === 0 ? ' on' : ''}`} href={`https://www.youtube.com/watch?v=${vid}`} {...ext} data-yt={vid}>
-            <span className="pl-th"><img loading="lazy" src={`https://i.ytimg.com/vi/${vid}/mqdefault.jpg`} alt="" /><em>{dur}</em></span>
+            <span className="pl-th"><img loading="lazy" decoding="async" src={img(`https://i.ytimg.com/vi/${vid}/hqdefault.jpg`, 480)} alt="" /><em>{dur}</em></span>
             <span className="pl-t"><b>{title}</b><small>{ch}</small></span>
           </a>
         ))}

@@ -32,9 +32,11 @@ for (const f of walk(path.join(ROOT, 'content'))) {
   if (!/\.(json|html)$/.test(f)) continue;
   for (const m of fs.readFileSync(f, 'utf8').matchAll(IMG_RE)) urls.add(m[0].replace(/&amp;/g, '&'));
 }
-// YouTube küçük resimleri ve kendi alanımız hariç
+// YouTube video küçük resimleri: çerez onayı olmadan Google'a istek gitmesin diye onlar da yerelden sunulur
+for (const v of Object.keys(site.YTALL || {})) urls.add(`https://i.ytimg.com/vi/${v}/hqdefault.jpg`);
+for (const g of site.GUIDES) for (const v of g.videos || []) urls.add(`https://i.ytimg.com/vi/${Array.isArray(v) ? v[0] : v}/hqdefault.jpg`);
 const eski = (u) => man.images[u] && (man.images[u].v || 1) < SURUM;
-const todo = [...urls].filter((u) => /^https?:/.test(u) && !/ytimg\.com|youtube\.com|sublueizmir\.com/.test(u) && (!man.images[u] || eski(u)));
+const todo = [...urls].filter((u) => /^https?:/.test(u) && !/youtube\.com|sublueizmir\.com/.test(u) && (!man.images[u] || eski(u)));
 console.log(`kullanılan görsel: ${urls.size} · zaten yerelde: ${Object.keys(man.images).length} · indirilecek: ${todo.length}`);
 
 const id = (u) => crypto.createHash('sha1').update(u).digest('hex').slice(0, 12);
