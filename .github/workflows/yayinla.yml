@@ -23,6 +23,8 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: if [ -f package-lock.json ]; then npm ci; else npm install --no-audit --no-fund; fi
+      # bilinen güvenlik açığı: kritik seviyede yayın durur (yüksek seviye uyarı olarak görünür)
+      - run: npm audit --omit=dev --audit-level=critical
       - run: npx playwright install --with-deps chromium firefox webkit
       - run: npm test
       - run: npm run test:browser
@@ -45,6 +47,10 @@ jobs:
           install -m 700 -d ~/.ssh
           printf '%s\n' "${{ secrets.SSH_KEY }}" > ~/.ssh/id_ed25519 && chmod 600 ~/.ssh/id_ed25519
           printf '%s\n' "${{ secrets.SSH_KNOWN_HOSTS }}" > ~/.ssh/known_hosts
+      - name: Sunucu mimarisi (x86-64 olmalı)
+        run: |
+          A=$(ssh "${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}" uname -m)
+          [ "$A" = "x86_64" ] || { echo "::error::Sunucu mimarisi $A; derleme x86-64 için yapıldı. KURULUM.md 2. bölüme bakın."; exit 1; }
       - name: Dosyaları yükle
         run: |
           rsync -az --delete --exclude='/.next/cache/***' \

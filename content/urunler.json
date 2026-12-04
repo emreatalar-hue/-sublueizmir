@@ -1,6 +1,6 @@
 {
  "_aciklama": "Ürünler. 'variants' sualtiscooter.com renk/paket sayfalarıdır; fiyat ve stok yayında api/fiyat ile otomatik güncellenir, buradaki değerler yedektir.",
- "priceDate": "29.11.2026",
+ "priceDate": "04.12.2026",
  "categories": [
   {
    "key": "amiral",
@@ -439,8 +439,8 @@
      "name": "Kırmızı / Siyah",
      "url": "https://www.sualtiscooter.com/sublue-vapor-su-alti-deniz-scooter-pmu4",
      "pmu": "pmu4",
-     "price": 194523.0,
-     "listPrice": 205638.6,
+     "price": 193105.5,
+     "listPrice": 204140.1,
      "inStock": true,
      "swatch": "linear-gradient(135deg,#c8102e 50%,#111 50%)"
     },
@@ -448,8 +448,8 @@
      "name": "Sarı",
      "url": "https://www.sualtiscooter.com/sublue-vapor-su-alti-deniz-scooter-sari-pmu103",
      "pmu": "pmu103",
-     "price": 194523.0,
-     "listPrice": 206750.16,
+     "price": 193105.5,
+     "listPrice": 205243.56,
      "inStock": true,
      "swatch": "#f2c200"
     },
@@ -457,7 +457,7 @@
      "name": "Gri",
      "url": "https://www.sualtiscooter.com/sublue-vapor-su-alti-deniz-scooter-gri-pmu102",
      "pmu": "pmu102",
-     "price": 200080.8,
+     "price": 198622.8,
      "listPrice": null,
      "inStock": false,
      "swatch": "#8a8f96"
@@ -466,8 +466,8 @@
      "name": "Mavi",
      "url": "https://www.sualtiscooter.com/sublue-vapor-su-alti-deniz-scooter-mavi-pmu104",
      "pmu": "pmu104",
-     "price": 200080.8,
-     "listPrice": 206750.16,
+     "price": 198622.8,
+     "listPrice": 205243.56,
      "inStock": true,
      "swatch": "#1d6fd1"
     }
@@ -944,8 +944,8 @@
      "name": "Turuncu / Siyah",
      "url": "https://www.sualtiscooter.com/sublue-navbow-su-alti-sea-scooter-pmu2",
      "pmu": "pmu2",
-     "price": 73640.85,
-     "listPrice": 83367.0,
+     "price": 73104.23,
+     "listPrice": 82759.5,
      "inStock": true,
      "swatch": "linear-gradient(135deg,#f26a1b 50%,#111 50%)"
     },
@@ -953,8 +953,8 @@
      "name": "Yeşil",
      "url": "https://www.sualtiscooter.com/sublue-navbow-su-alti-sea-scooter-yesil-pmu105",
      "pmu": "pmu105",
-     "price": 73640.85,
-     "listPrice": 83367.0,
+     "price": 73104.23,
+     "listPrice": 82759.5,
      "inStock": true,
      "swatch": "#c7d92b"
     },
@@ -962,7 +962,7 @@
      "name": "Navbow + Yedek Akü Paketi",
      "url": "https://www.sualtiscooter.com/sublue-navbow-su-alti-sea-scooter-yedek-aku-pmu101",
      "pmu": "pmu101",
-     "price": 96427.83,
+     "price": 95725.15,
      "listPrice": null,
      "inStock": true,
      "swatch": "linear-gradient(135deg,#f26a1b 50%,#9aa0a6 50%)"
@@ -1160,8 +1160,8 @@
      "name": "Beyaz",
      "url": "https://www.sualtiscooter.com/sublue-whiteshark-mixpro-beyaz-su-alti-deniz-scooter-pmu1",
      "pmu": "pmu1",
-     "price": 59746.35,
-     "listPrice": 65304.15,
+     "price": 59310.97,
+     "listPrice": 64828.28,
      "inStock": false,
      "swatch": "#f4f4f2"
     },
@@ -1169,8 +1169,8 @@
      "name": "Siyah",
      "url": "https://www.sualtiscooter.com/sublue-whiteshark-mixpro-siyah-su-alti-deniz-scooter-pmu91",
      "pmu": "pmu91",
-     "price": 59746.35,
-     "listPrice": 65304.15,
+     "price": 59310.97,
+     "listPrice": 64828.28,
      "inStock": false,
      "swatch": "#1a1a1a"
     }
@@ -1359,7 +1359,7 @@
      "name": "Uzay Mavi",
      "url": "https://www.sualtiscooter.com/sublue-whiteshark-mix-uzay-mavi-su-alti-deniz-scooter-pmu99",
      "pmu": "pmu99",
-     "price": 40016.16,
+     "price": 39724.56,
      "listPrice": null,
      "inStock": true,
      "swatch": "#2a4dbf"
@@ -1368,7 +1368,7 @@
      "name": "Beyaz",
      "url": "https://www.sualtiscooter.com/sublue-whiteshark-mix-beyaz-su-alti-deniz-scooter-pmu100",
      "pmu": "pmu100",
-     "price": 40016.16,
+     "price": 39724.56,
      "listPrice": null,
      "inStock": false,
      "swatch": "#f4f4f2"
@@ -1377,7 +1377,7 @@
      "name": "Turkuaz",
      "url": "https://www.sualtiscooter.com/sublue-whiteshark-mix-turkuaz-su-alti-deniz-scooter-pmu98",
      "pmu": "pmu98",
-     "price": 40016.16,
+     "price": 39724.56,
      "listPrice": null,
      "inStock": false,
      "swatch": "#2ec4c0"
@@ -1711,7 +1711,7 @@
      "name": "Hagul",
      "url": "https://www.sualtiscooter.com/sublue-hagul-su-alti-deniz-scooter-pmu3",
      "pmu": "pmu3",
-     "price": 28900.56,
+     "price": 28689.96,
      "listPrice": null,
      "inStock": false,
      "swatch": "linear-gradient(135deg,#fff 50%,#ff6b35 50%)"

@@ -16,7 +16,8 @@ Environment=NODE_ENV=production
 NoNewPrivileges=true
 ProtectSystem=strict
 ProtectHome=true
-ReadWritePaths=/srv/sublueizmir/data /srv/sublueizmir/.next/cache
+# .next: sayfalar arka planda yenilenirken (ISR) buraya yazılır
+ReadWritePaths=/srv/sublueizmir/data /srv/sublueizmir/.next
 PrivateTmp=true
 
 [Install]

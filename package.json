@@ -5,7 +5,9 @@
   "description": "sublueizmir.com — SUBLUE ürün sitesi (Next.js App Router): canlı fiyat/stok, stok bildirimi, rehber",
   "license": "UNLICENSED",
   "type": "module",
-  "engines": { "node": ">=18.18" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -16,9 +18,9 @@
     "test:all": "npm test && npm run test:render && npm run test:browser"
   },
   "dependencies": {
-    "next": "^15.5.0",
-    "react": "^19.1.0",
-    "react-dom": "^19.1.0"
+    "next": "^15.5.29",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
   },
   "devDependencies": {
     "esbuild": "^0.25.0",
