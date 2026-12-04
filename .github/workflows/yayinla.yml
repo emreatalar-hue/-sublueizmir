@@ -28,6 +28,22 @@ jobs:
       - run: npm run test:browser
       - run: npm run build
         env: { NO_PRICE_TIMER: "1" }
+      # canlıdaki komutun aynısıyla sunucuyu çalıştır ve gerçek isteklerle dene (derlenmiş site gerçekten yanıt veriyor mu?)
+      - name: Canlı sunucu denemesi (next start)
+        run: |
+          mkdir -p /tmp/veri
+          DATA_DIR=/tmp/veri PORT=3000 HOSTNAME=0.0.0.0 NODE_ENV=production node node_modules/next/dist/bin/next start -p 3000 -H 0.0.0.0 > /tmp/sunucu.log 2>&1 &
+          for i in $(seq 1 30); do curl -s -o /dev/null http://127.0.0.1:3000/saglik && break; sleep 1; done
+          hata=0
+          for u in /saglik / /urunler/vapor /rehber /rehber/batarya-ve-bakim /sss /sitemap.xml /assets/app.js /api/fiyat; do
+            for h in sublueizmir.com 127.0.0.1:3000; do
+              k=$(curl -s -o /tmp/yanit -w '%{http_code}' -H "Host: $h" -H "X-Forwarded-Proto: https" -H "X-Forwarded-For: 203.0.113.7" "http://127.0.0.1:3000$u")
+              echo "$k  Host=$h  $u"; [ "$k" = "200" ] || { hata=1; head -c 300 /tmp/yanit; echo; }
+            done
+          done
+          code=$(curl -s -o /dev/null -w '%{http_code}' -H "Host: www.sublueizmir.com" http://127.0.0.1:3000/sss); echo "$code  www yönlendirmesi"; [ "$code" = "301" ] || hata=1
+          echo "----- sunucu çıktısı -----"; cat /tmp/sunucu.log
+          exit $hata
   deploy:
     needs: test
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
