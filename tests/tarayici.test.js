@@ -63,8 +63,12 @@ test('tüm sayfalar × 6 ekran genişliği', { skip }, async () => {
       if (errs.length) fails.push(`${w}px ${p}: JS hatası ${errs.slice(0, 2)}`);
       const hh = await pg.evaluate(() => (document.querySelector('header') || {}).offsetHeight || 0);
       if (hh > 90) fails.push(`${w}px ${p}: header ${hh}px`);
-      await pg.evaluate(() => window.scrollTo(0, document.body.scrollHeight)); await pg.waitForTimeout(250);
-      const hid = await pg.evaluate(() => [...document.querySelectorAll('.reveal')].filter((e) => getComputedStyle(e).opacity === '0').length);
+      // gerçek bir ziyaretçi gibi sayfayı adım adım kaydır; yavaş makinede animasyon gecikirse bir kez daha bak
+      await pg.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += innerHeight * 0.8) { scrollTo(0, y); await new Promise((r) => setTimeout(r, 40)); } scrollTo(0, document.body.scrollHeight); });
+      const hidden = () => pg.evaluate(() => [...document.querySelectorAll('.reveal')].filter((e) => getComputedStyle(e).opacity === '0').length);
+      await pg.waitForTimeout(300);
+      let hid = await hidden();
+      if (hid) { await pg.waitForTimeout(1200); hid = await hidden(); }
       if (hid) fails.push(`${w}px ${p}: görünmeyen ${hid} blok`);
     }
     await ctx.close();
