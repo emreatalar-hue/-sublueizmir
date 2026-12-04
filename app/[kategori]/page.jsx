@@ -1,7 +1,7 @@
 // Kategori ve yerel açılış sayfaları: /su-alti-scooter, /havuz-robotu, /su-alti-goruntuleme, /izmir-su-alti-scooter
 // Metinler content/kategoriler.json'dan gelir; ürün listesi canlı fiyat/stokla gösterilir.
 import { notFound } from 'next/navigation';
-import { CATEGORIES, GUIDES, KPAGES, SITE, cleanLinks, wa } from '@/lib/site';
+import { CATEGORIES, GUIDES, KPAGES, SITE, cleanLinks, wa, ogImage } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, Card, GuideCard, JsonLd, ext } from '@/components/parcalar';
@@ -19,7 +19,8 @@ export async function generateMetadata({ params }) {
   const { kategori } = await params;
   const k = find(kategori);
   if (!k) return {};
-  return meta(`${k.slug}.html`, `/${k.slug}`, k.title, k.desc);
+  const p0 = (k.products || []).map((s) => liveCatalog().PM[s]).find(Boolean);
+  return meta(`${k.slug}.html`, `/${k.slug}`, k.title, k.desc, p0 ? { image: ogImage(p0.hero || p0.imgs[0] || p0.card, k.h1) } : {});
 }
 
 export default async function Kategori({ params }) {
@@ -30,12 +31,13 @@ export default async function Kategori({ params }) {
   const prods = (k.products || []).map((s) => cat.PM[s]).filter(Boolean);
   // ürünler kategori sırasına göre gruplanır; her grup kendi başlığıyla (ör. /su-alti-scooter#amiral)
   const groups = CATEGORIES.map((c) => [c, prods.filter((p) => p.cat === c.key)]).filter(([, ps]) => ps.length);
+  const shown = groups.flatMap(([, ps]) => ps); // ItemList sayfadaki sırayla aynı
   const guides = (k.guides || []).map((s) => GUIDES.find((g) => g.slug === s)).filter(Boolean);
   const faq = k.faq || [];
   const url = `${SITE}/${k.slug}`;
   const ld = [
     { '@context': 'https://schema.org', '@type': 'CollectionPage', name: k.h1, description: k.desc, url,
-      mainEntity: { '@type': 'ItemList', itemListElement: prods.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/urunler/${p.slug}`, name: p.name })) } },
+      mainEntity: { '@type': 'ItemList', itemListElement: shown.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/urunler/${p.slug}`, name: p.name })) } },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Ana Sayfa', item: SITE + '/' },
       { '@type': 'ListItem', position: 2, name: k.h1, item: url }] },

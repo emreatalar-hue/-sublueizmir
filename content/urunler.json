@@ -5,7 +5,7 @@
   {
    "key": "amiral",
    "name": "Amiral Gemisi",
-   "desc": "Yat ve tekne maceraları için pump-jet güç"
+   "desc": "Yat ve tekne maceraları için pompa-jet (pump-jet) itki"
   },
   {
    "key": "performans",
@@ -52,7 +52,7 @@
     "Sublue-May-Underwater-23.jpg",
     "Sublue-May-Underwater-04.jpg"
    ],
-   "intro": "SUBLUE'nun pump-jet teknolojili amiral gemisi. 12 km/sa hız, 249 N itki ve tek elle taşınabilen 8,7 kg gövde ile yat ve tekne maceralarına profesyonel güç getirir.",
+   "intro": "SUBLUE'nun pompa-jet (pump-jet) teknolojili amiral gemisi. 12 km/sa hız, 249 N itki ve tek elle taşınabilen 8,7 kg gövde ile yat ve tekne maceralarına profesyonel güç getirir.",
    "highlights": [
     [
      "12 km/sa",
@@ -82,7 +82,7 @@
     ],
     [
      "Tek El, Tam Özgürlük",
-     "8,7 kg ağırlığıyla tek elle kaldırılır, her yat dolabına sığar. Hafif taşınan profesyonel güç."
+     "8,7 kg ağırlığıyla tek elle kaldırılır, yat dolaplarında kolayca saklanır. Hafif taşınan profesyonel güç."
     ],
     [
      "Daha Çok Keyif, Daha Az Bekleme",
@@ -165,7 +165,7 @@
    ],
    "buy": [],
    "hero": "SublueMayDrone-01.jpg",
-   "summary": "Pump-jet itkili amiral gemisi. 12 km/sa hız, 249 N itki ve çift 384,8 Wh batarya ile yatlarda ve açık denizde profesyonel performans; 8,7 kg gövdesi tek elle taşınır.",
+   "summary": "Pompa-jet itkili amiral gemisi. 12 km/sa hız, 249 N itki ve çift 384,8 Wh batarya ile yatlarda ve açık denizde profesyonel performans; 8,7 kg gövdesi tek elle taşınır.",
    "modes": [
     [
      "6 km/sa",
@@ -268,7 +268,7 @@
     "Sublue_First_Pick-008.png",
     "2024-07-08-17-58-28-9900-Eric_Barnabe_Photographie_R3.jpg"
    ],
-   "intro": "Pump-jet itki sistemiyle su altında hareket özgürlüğünü yeniden tanımlayan VAPOR; 10 km/sa hız, 210 N itki ve bir saatlik kesintisiz keşif sunar.",
+   "intro": "Pompa-jet (pump-jet) itki sistemiyle su altında hareket özgürlüğünü yeniden tanımlayan VAPOR; 10 km/sa hız, 210 N itki ve bir saatlik kesintisiz keşif sunar.",
    "highlights": [
     [
      "10 km/sa",
@@ -276,7 +276,7 @@
     ],
     [
      "210 N",
-     "Ham itki"
+     "Maksimum itki"
     ],
     [
      "60 dk",
@@ -302,7 +302,7 @@
     ],
     [
      "Kompakt Mimari, Hafif Gövde",
-     "Hareketlilik için tasarlandı. Akıcı tasarım üstün güç/ağırlık oranı sunar; yat dolaplarında ve seyahat çantalarında kolayca taşınır ve saklanır."
+     "Hareketlilik için tasarlandı. Akıcı tasarım güç/ağırlık oranını yüksek tutar; yat dolaplarında ve seyahat çantalarında kolayca taşınır ve saklanır."
     ],
     [
      "Tam Bir Saat Saf Keşif",
@@ -404,7 +404,7 @@
     ]
    ],
    "hero": "https://www.sublue.cn/Uploads/images/2026-03-10/69af823ebdbda.jpg",
-   "summary": "Fırçasız motorlu pump-jet sistemiyle 10 km/sa hız ve 210 N itki. Üç hız modu, 4,3 inç LCD ekran, 60 dakika çalışma ve 40 m derinlik; tekne sahiplerinin favorisi.",
+   "summary": "Fırçasız motorlu pompa-jet sistemiyle 10 km/sa hız ve 210 N itki. Üç hız modu, 4,3 inç LCD ekran, 60 dakika çalışma ve 40 m derinlik; tekne sahiplerinin favorisi.",
    "modes": [
     [
      "6 km/sa",
@@ -612,7 +612,7 @@
     ],
     [
      "Gelişmiş Sensörler",
-     "Dahili pusula, derinlik ve sıcaklık sensörleri gerçek zamanlı dalış verisi sunar; tüm veriler SUBLUE uygulamasına kaydedilip senkronize edilir."
+     "Dahili pusula, derinlik ve sıcaklık sensörleri gerçek zamanlı dalış verisi sunar; tüm veriler SublueGo uygulamasına kaydedilip senkronize edilir."
     ],
     [
      "Güvenle Dalın",
@@ -655,6 +655,10 @@
     [
      "Şarj süresi",
      "Dahil hızlı şarj cihazıyla yaklaşık 2 saat"
+    ],
+    [
+     "Otomatik temizleme",
+     "Var (SublueGo)"
     ],
     [
      "Sensörler",
@@ -899,6 +903,10 @@
      "Standart şarjla yaklaşık 3,5 saat · opsiyonel hızlı şarjla 2 saat"
     ],
     [
+     "Otomatik temizleme",
+     "Var (SublueGo)"
+    ],
+    [
      "Gürültü",
      "≤60 dB"
     ],
@@ -1077,7 +1085,7 @@
    "slug": "mixpro",
    "name": "SUBLUE WhiteShark MixPro",
    "cat": "aile",
-   "tagline": "En İyi Aile Su Oyuncağı.",
+   "tagline": "Aile İçin Kolay Su Altı Eğlencesi.",
    "card": "DSC3963-2.jpg",
    "imgs": [
     "DSC02925.png",
@@ -1182,10 +1190,6 @@
     [
      "Düşük",
      1.2
-    ],
-    [
-     "Orta",
-     1.5
     ],
     [
      "Yüksek",
@@ -1408,24 +1412,14 @@
      "https://www.sualtiscooter.com/sublue-whiteshark-mix-uzay-mavi-su-alti-deniz-scooter-pmu99"
     ]
    ],
-   "summary": "Hafif (3,5 kg) ve kolay kullanımlı çift motorlu scooter. Tek hız (1,5 m/s), 30 dakikaya kadar çalışma, çıkarılabilir batarya ve şamandıra; havuz ve plaj tatillerinin vazgeçilmezi.",
+   "summary": "Hafif (3,5 kg) ve kolay kullanımlı çift motorlu scooter. Tek hız (1,5 m/s), 30 dakikaya kadar çalışma, çıkarılabilir batarya ve şamandıra; havuz ve plaj tatilleri için pratik bir seçenek.",
    "modes": [
     [
-     "Düşük",
-     1.2
-    ],
-    [
-     "Yüksek",
-     1.6
+     "Tek hız",
+     1.5
     ]
    ],
    "videos": [
-    [
-     "Ltrt2a81OVI",
-     "We Tested the SUBLUE Mix 2026 in the Pool — Is It Worth It?",
-     "SUBLUE",
-     "8:44"
-    ],
     [
      "HAtA9m34NLs",
      "From Poolside Fun to Ocean Exploration – SUBLUE Mix",
@@ -1479,6 +1473,12 @@
      "Sublue WhiteShark Mix Vs Sublue SEABOW",
      "Sublue France",
      "0:21"
+    ],
+    [
+     "Ltrt2a81OVI",
+     "We Tested the SUBLUE Mix 2026 in the Pool — Is It Worth It?",
+     "SUBLUE",
+     "8:44"
     ]
    ],
    "instagram": [
@@ -2190,7 +2190,7 @@
    "slug": "bn-pro",
    "name": "SUBLUE BN Pro",
    "cat": "havuz",
-   "tagline": "Üstün Rota Planlama, Eşsiz Temizlik.",
+   "tagline": "Akıllı Rota Planlama, Kapsamlı Temizlik.",
    "card": "DSC08053.jpg",
    "imgs": [
     "1_7c69bda1-b4fa-43df-b6db-6d0f833d428d.jpg",
@@ -2204,7 +2204,7 @@
     "DSC06865.jpg",
     "1_30323c55-5e33-413d-ab50-c53214fc7811.jpg"
    ],
-   "intro": "Dünyanın ilk “önce haritala, sonra temizle” havuz robotu. Kızılötesi ve ultrasonik sensörlerle havuzu GeoGuru™ AI algoritmasıyla haritalar, en verimli rotayı bulur ve temizliğe başlar.",
+   "intro": "SUBLUE'ya göre dünyanın ilk “önce haritala, sonra temizle” havuz robotu. Kızılötesi ve ultrasonik sensörlerle havuzu GeoGuru™ AI algoritmasıyla haritalar, en verimli rotayı bulur ve temizliğe başlar.",
    "highlights": [
     [
      "18 m³/saat",
@@ -2233,7 +2233,7 @@
      "Çoklu sensörler engelleri tanır, havuz duvarına zarar vermemek için önceden yavaşlar ve yön değiştirir."
     ],
     [
-     "Üstün Rota Planlama",
+     "Akıllı Rota Planlama",
      "Akıllı Haritalama modunda havuzunuzun şekline göre spiral temizlik rotası planlar; tekrarı azaltır, karmaşık havuz şekillerinde bile kapsamayı artırır."
     ],
     [
@@ -2265,7 +2265,7 @@
      "Akıllı (haritalı), Zemin, Duvar, Her Yönlü ve Uzaktan Kumanda modları."
     ],
     [
-     "Üstün Batarya",
+     "Uzun Çalışma Süresi",
      "28600 mAh lityum batarya, 180 dakikaya kadar çalışma; yaklaşık 3,5 saatte tam şarj."
     ]
    ],
@@ -2414,7 +2414,7 @@
    "slug": "bluenexus",
    "name": "SUBLUE BlueNexus",
    "cat": "havuz",
-   "tagline": "Kablosuz, Akıllı ve Kusursuz Temizlik.",
+   "tagline": "Kablosuz ve Akıllı Havuz Temizliği.",
    "card": "https://sublue.fr/wp-content/uploads/2024/09/bluenexus4-min.jpg",
    "imgs": [
     "https://sublue.fr/wp-content/uploads/2024/09/bluenexus4-min.jpg",
@@ -2449,7 +2449,7 @@
     ],
     [
      "GEOGURU™ Su Altı Haritalama",
-     "Sektörün ilk entegre ultrasonik ve lazer sensörü, santimetre düzeyinde haritalama hassasiyeti. 7 türde 12 sensör ile havuzun tamamını otonom haritalar."
+     "Üreticiye göre sektörün ilk entegre ultrasonik ve lazer sensörü, santimetre düzeyinde haritalama hassasiyeti. 7 türde 12 sensör ile havuzun tamamını otonom haritalar."
     ],
     [
      "WSLAM Navigasyon",

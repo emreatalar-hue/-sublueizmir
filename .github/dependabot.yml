@@ -1,22 +1,13 @@
-# GitHub, Next.js/React için güvenlik güncellemesi çıktığında otomatik öneri (pull request) açar.
-# Öneri testlerden geçerse birleştirin; site otomatik olarak yeniden yayınlanır.
+# GitHub geliştirme araçları ve Actions sürümleri için öneri (pull request) açar; testlerden geçerse birleştirin.
 version: 2
 updates:
   - package-ecosystem: npm
     directory: /
     schedule: { interval: weekly, day: monday, time: "06:00", timezone: Europe/Istanbul }
     open-pull-requests-limit: 5
-    groups:
-      next-react:
-        patterns: ["next", "react", "react-dom"]
-    # ana sürüm geçişleri (ör. Next.js 15 → 16) kod değişikliği ister; elle planlanır. Güvenlik yamaları gelmeye devam eder.
-    ignore:
-      - dependency-name: "next"
-        update-types: ["version-update:semver-major"]
-      - dependency-name: "react"
-        update-types: ["version-update:semver-major"]
-      - dependency-name: "react-dom"
-        update-types: ["version-update:semver-major"]
+    # Next.js / React yamaları "Güvenlik güncellemesi" iş akışıyla her gün otomatik gelir; burada yalnızca geliştirme araçları
+    allow:
+      - dependency-type: development
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: monthly }

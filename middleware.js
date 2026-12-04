@@ -13,20 +13,23 @@ export function middleware(req) {
   const clean = (x) => x.replace(/(^|\/)index\.html$/, '$1').replace(/\.html$/, '').replace(/(.)\/$/, '$1') || '/';
   if (host === 'www.sublueizmir.com') {
     // www + .html tek adımda temiz adrese (iki ayrı 301 yerine)
-    return NextResponse.redirect(`https://sublueizmir.com${p.endsWith('.html') ? clean(p) : p}${url.search}`, 301);
+    // www + eski adres → tek adımda son hedefe (zincirleme yönlendirme yok)
+    const cp = p.endsWith('.html') ? clean(p) : p;
+    const hedef = YON[cp] || YON[clean(p)];
+    if (hedef) { const [yp, yh] = hedef.split('#'); return NextResponse.redirect(`https://sublueizmir.com${yp}${url.search}${yh ? '#' + yh : ''}`, 301); }
+    return NextResponse.redirect(`https://sublueizmir.com${cp}${url.search}`, 301);
   }
+  // canlı alan adında yönlendirme hedefi her zaman https (Traefik arkasında istek http görünebilir; ek bir adım olmasın)
+  const ORIGIN = host === 'sublueizmir.com' ? 'https://sublueizmir.com' : url.origin;
   const yeni = YON[clean(p)];
-  if (yeni) { const u = url.clone(); const [yp, yh] = yeni.split('#'); u.pathname = yp; u.search = ''; u.hash = yh ? '#' + yh : ''; return NextResponse.redirect(u, 301); }
+  if (yeni) { const [yp, yh] = yeni.split('#'); return NextResponse.redirect(`${ORIGIN}${yp}${url.search}${yh ? '#' + yh : ''}`, 301); }
   if (p.startsWith('/api/') && p.endsWith('.php')) {
     const u = url.clone(); u.pathname = p.slice(0, -4);
     return NextResponse.rewrite(u);
   }
-  if (p.endsWith('.html')) {
-    const u = url.clone();
-    u.pathname = clean(p);
-    return NextResponse.redirect(u, 301);
-  }
+  if (p.endsWith('.html')) return NextResponse.redirect(`${ORIGIN}${clean(p)}${url.search}`, 301);
+  if (p === '/favicon.ico') return NextResponse.rewrite(new URL('/assets/favicon.svg', req.url));
   return NextResponse.next();
 }
 
-export const config = { matcher: ['/((?!_next/|assets/|img/|favicon).*)'] };
+export const config = { matcher: ['/((?!_next/|assets/|img/).*)'] };

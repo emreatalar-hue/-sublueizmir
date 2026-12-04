@@ -2,12 +2,12 @@
  "_aciklama": "Sayfa başına meta title (≤60 karakter) ve description (120–158 karakter). Anahtar: sayfa yolu. Burada olmayan sayfalar varsayılan başlığı kullanır.",
  "pages": {
   "": {
-   "title": "Su Altı Scooter ve Havuz Robotu | SUBLUE İzmir",
-   "desc": "SUBLUE VAPOR, Navbow, MixPro ve Mix su altı scooter'ları, BN Pro havuz robotu. Resmi distribütör garantisi, Türkiye'ye aynı gün kargo, WhatsApp destek."
+   "title": "SUBLUE İzmir | Su Altı Scooter, Havuz Robotu, H1 Kılıf",
+   "desc": "SUBLUE VAPOR, Navbow, MixPro ve Mix su altı scooter'ları, BN Pro ve BlueNexus havuz robotları, H1 kılıflar. Garanti belgeli; servis Erke Marine'de."
   },
   "aksesuarlar.html": {
    "title": "SUBLUE Yedek Batarya ve Aksesuarlar | SUBLUE İzmir",
-   "desc": "VAPOR, Navbow, Mix ve MixPro için yedek batarya, hızlı şarj cihazı, sırt çantası ve kamera aksesuarları. Stoktakiler aynı gün kargoda."
+   "desc": "VAPOR, Navbow, Mix ve MixPro için yedek batarya, hızlı şarj cihazı, sırt çantası ve kamera aksesuarları. Güncel stok ve fiyat sualtiscooter.com'da."
   },
   "karsilastirma.html": {
    "title": "SUBLUE Modelleri Karşılaştırma | SUBLUE İzmir",
@@ -15,10 +15,10 @@
   },
   "sss.html": {
    "title": "Su Altı Scooter: Sıkça Sorulan Sorular | SUBLUE İzmir",
-   "desc": "SUBLUE hakkında sık sorulanlar: model seçimi, kargo ve teslimat, 2 yıl garanti, şarj, uçakla seyahat, bakım ve servis. Cevabı yoksa WhatsApp'tan sorun."
+   "desc": "SUBLUE hakkında sık sorulanlar: model seçimi, kargo ve teslimat, 2 yıl yasal garanti, şarj, uçakla seyahat, bakım ve servis. Cevabı yoksa WhatsApp'tan sorun."
   },
   "iletisim.html": {
-   "title": "İletişim ve Mağaza: Bayraklı, İzmir | SUBLUE İzmir",
+   "title": "İletişim: Bayraklı, İzmir | SUBLUE İzmir",
    "desc": "SUBLUE İzmir iletişim: Mansuroğlu Mah. 288 Sk. No:31A Bayraklı. Tel +90 850 303 1 456, WhatsApp +90 532 171 48 64. Hafta içi 09.00–17.00."
   },
   "gizlilik.html": {
@@ -31,27 +31,27 @@
   },
   "urunler/vapor-pro.html": {
    "title": "SUBLUE VAPOR Pro Su Altı Scooter | SUBLUE İzmir",
-   "desc": "SUBLUE VAPOR Pro: 249 N itki, saatte 12 km'ye kadar 4 hız, 40 m derinlik, OTA güncelleme. Yat ve tüplü dalış için. Resmi garanti; talep için bize yazın."
+   "desc": "SUBLUE VAPOR Pro: 249 N itki, saatte 12 km'ye kadar 4 hız, 40 m derinlik, iki batarya, OTA güncelleme. Yat ve tüplü dalış için. Garanti belgeli."
   },
   "urunler/vapor.html": {
    "title": "SUBLUE VAPOR Su Altı Scooter Fiyatı | SUBLUE İzmir",
-   "desc": "SUBLUE VAPOR: pompa-jet itki, 210 N güç, 10 km/sa hız, 40 m derinlik, 60 dk kullanım, OTA güncelleme. 4 renk, güncel fiyat ve stok. İzmir'e aynı gün teslim."
+   "desc": "SUBLUE VAPOR: pompa-jet (pump-jet) itki, 210 N itki, 10 km/sa hız, 40 m derinlik, 60 dk kullanım, OTA güncelleme. 4 renk; güncel fiyat ve stok."
   },
   "urunler/navbow-plus.html": {
    "title": "SUBLUE Navbow+ Su Altı Scooter | SUBLUE İzmir",
-   "desc": "SUBLUE Navbow+: 2 m/s Turbo, 40 m, 60 dk, pusula, derinlik ve sıcaklık sensörü, hızlı şarj cihazı dahil. Serbest dalış ve su altı çekimi için. Resmi garantili."
+   "desc": "SUBLUE Navbow+: 2 m/s Turbo, 40 m, 60 dk; pusula, derinlik ve sıcaklık sensörü, hızlı şarj cihazı dahil. Serbest dalış ve su altı çekimi için."
   },
   "urunler/navbow.html": {
    "title": "SUBLUE Navbow Su Altı Scooter Fiyatı | SUBLUE İzmir",
-   "desc": "SUBLUE Navbow: 137 N itki, 40 m derinlik, 3 hız (2 m/s Turbo), 60 dk. Alev kırmızı, aktif yeşil ve yedek akülü paket; güncel fiyat ve stok. Aynı gün kargo."
+   "desc": "SUBLUE Navbow: 137 N itki, 40 m derinlik, 3 hız (2 m/s Turbo), 60 dk. Alev kırmızı, aktif yeşil ve yedek bataryalı paket; güncel fiyat ve stok."
   },
   "urunler/mixpro.html": {
    "title": "SUBLUE WhiteShark MixPro Su Altı Scooter | SUBLUE İzmir",
-   "desc": "SUBLUE WhiteShark MixPro: 1,2 / 1,8 m/s iki hız, 60 dk, 40 m, çıkarılabilir 122 Wh batarya, şamandıra ve hızlı şarj dahil. Aileler için. Resmi garantili."
+   "desc": "SUBLUE WhiteShark MixPro: 1,2 / 1,8 m/s iki hız, 60 dk, 40 m, çıkarılabilir 122 Wh batarya, şamandıra ve hızlı şarj dahil. Aileler için."
   },
   "urunler/mix.html": {
    "title": "SUBLUE WhiteShark Mix Fiyatı | SUBLUE İzmir",
-   "desc": "SUBLUE WhiteShark Mix: 3,5 kg kompakt gövde, 1,5 m/s, 30 dk, 40 m, çıkarılabilir batarya ve şamandıra. Havuz ve plaj için. 3 renk, güncel fiyat, aynı gün kargo."
+   "desc": "SUBLUE WhiteShark Mix: 3,5 kg kompakt gövde, tek hız 1,5 m/s, 30 dk, 40 m, çıkarılabilir batarya ve şamandıra. Havuz ve plaj için; 3 renk."
   },
   "urunler/swii.html": {
    "title": "SUBLUE Swii Çocuk ve Aile Scooter'ı | SUBLUE İzmir",
@@ -59,11 +59,11 @@
   },
   "urunler/hagul-ez.html": {
    "title": "SUBLUE Hagul EZ Su Altı Scooter | SUBLUE İzmir",
-   "desc": "SUBLUE Hagul EZ: 3,5 kg, 15 m derinlik, 1,4 m/s, 50 dk'ya kadar kullanım. İlk su altı scooter deneyimi için kolay ve sezgisel. Talep için yazın."
+   "desc": "SUBLUE Hagul EZ: 3,5 kg, 15 m derinlik, 1,4 m/s, 50 dk'ya kadar kullanım. İlk su altı scooter deneyimi için kolay ve sezgisel; 8 yaş altına önerilmez."
   },
   "urunler/h1-plus.html": {
    "title": "SUBLUE H1+ Su Geçirmez Telefon Kılıfı | SUBLUE İzmir",
-   "desc": "SUBLUE H1+: telefonunuzu 10 m'ye kadar su altı kamerasına çevirir. Derinlik ve sıcaklık sensörü, Bluetooth kumanda, 4K çekim. Resmi distribütör garantili."
+   "desc": "SUBLUE H1+: telefonunuzu 10 m'ye kadar su altı kamerasına çevirir. Derinlik ve sıcaklık sensörü, Bluetooth kumanda, 4K çekim. Garanti belgeli."
   },
   "urunler/h1.html": {
    "title": "SUBLUE H1 Su Geçirmez Telefon Kılıfı | SUBLUE İzmir",
@@ -75,7 +75,7 @@
   },
   "urunler/bluenexus.html": {
    "title": "SUBLUE BlueNexus Havuz Robotu | SUBLUE İzmir",
-   "desc": "SUBLUE BlueNexus: kablosuz akıllı havuz robotu, 200 m²'ye kadar havuz, rota planlama, 3 saat çalışma. Red Dot ödüllü tasarım, resmi distribütör garantili."
+   "desc": "SUBLUE BlueNexus: kablosuz akıllı havuz robotu, 200 m²'ye kadar havuz, rota planlama, basamak ve su hattı temizliği, 3 saat çalışma. Red Dot ödüllü tasarım."
   },
   "rehber/index.html": {
    "title": "Su Altı Scooter Rehberi ve Bilgi Merkezi | SUBLUE İzmir",
@@ -98,12 +98,12 @@
    "desc": "Kutu açılışından ilk 15 dakikaya, derinlik ve kulak eşitlemeden tekne trafiğine: su altı scooter'ını güvenle kullanmak için 15 kural ve ilk gün planı."
   },
   "rehber/cocuklar-ve-aile.html": {
-   "title": "Çocuklar ve aileler için su altı scooter'ı rehberi | SUBLUE İzmir",
+   "title": "Çocuklar ve aileler için su altı scooter'ı rehberi",
    "desc": "Çocuklar için hangi scooter? Swii, Hagul EZ, Mix ve MixPro karşılaştırması, gözetim kuralları, adım adım alıştırma ve havuzdan denize geçiş önerileri."
   },
   "rehber/batarya-ve-bakim.html": {
-   "title": "SUBLUE batarya, bakım, garanti ve servis rehberi | SUBLUE İzmir",
-   "desc": "Doğru şarj, kış depolaması, tuzlu su sonrası bakım ve sezon başı kontrolü; 2 yıl resmi garantinin kapsamı, servis süreci ve orijinal ürünü tanıma."
+   "title": "SUBLUE batarya, bakım, garanti ve servis rehberi",
+   "desc": "Doğru şarj, kış depolaması, tuzlu su sonrası bakım ve sezon başı kontrolü; 2 yıl yasal garantinin kapsamı, Erke Marine servis süreci ve orijinal ürünü tanıma."
   },
   "rehber/ucakla-seyahat.html": {
    "title": "SUBLUE ile uçakla seyahat: batarya kuralları ve hazırlık",

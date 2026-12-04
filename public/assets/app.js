@@ -42,7 +42,7 @@
       var res = finder.querySelector('.f-res');
       var list = pick().map(function (s) {
         var p = window.FINDER[s]; if (!p) return '';
-        return '<a class="f-card" href="' + p.u + '"><b>' + esc(p.n) + '</b><span>' + esc(p.t) + '</span><em class="' + (p.s ? 'in' : 'out') + '">' + (p.s ? 'Stokta · Aynı gün kargoda' : 'Stokta yok · talep edin') + '</em></a>';
+        return '<a class="f-card" href="' + p.u + '"><b>' + esc(p.n) + '</b><span>' + esc(p.t) + '</span><em class="' + (p.s ? 'in' : 'out') + '">' + (p.s ? 'Stokta' : 'Stokta yok · talep edin') + '</em></a>';
       }).join('');
       var names = pick().map(function (s) { return (window.FINDER[s] || {}).n; }).join(', ');
       var msg = encodeURIComponent('Merhaba, model bulucu bana şunları önerdi: ' + names + '. Bilgi almak istiyorum.');
@@ -294,7 +294,7 @@
     var key = 'sublueizmir_rv', rvList = JSON.parse(localStorage.getItem(key) || '[]');
     var rvCur = window.CUR;
     var wrap = document.querySelector('.rv-wrap');
-    var shown = rvList.filter(function (x) { return !rvCur || x.slug !== rvCur.slug; }).slice(0, 4);
+    var shown = rvList.filter(function (x) { return x && /^urunler\/[a-z0-9-]+$/.test(x.u || '') && (!rvCur || x.slug !== rvCur.slug); }).slice(0, 4); // yalnızca geçerli ürün adresleri
     if (wrap && shown.length) {
       var p2 = window.SITE_PRE || '';
       wrap.querySelector('.rv').innerHTML = shown.map(function (x) { var d = document.createElement('div'); d.textContent = x.n; var t = document.createElement('div'); t.textContent = x.t; return '<a href="' + p2 + x.u + '"><b>' + d.innerHTML + '</b><span>' + t.innerHTML + '</span></a>'; }).join('');
@@ -328,7 +328,7 @@
     ckEl.querySelector('.ck-nec').addEventListener('click', function () { setConsent('necessary'); });
     if (!consent) ckEl.hidden = false;
   }
-  document.querySelectorAll('.ck-open').forEach(function (b) { b.addEventListener('click', function () { if (ckEl) ckEl.hidden = false; }); });
+  document.querySelectorAll('.ck-open').forEach(function (b) { b.addEventListener('click', function () { if (ckEl) { ckEl.hidden = false; var f = ckEl.querySelector(consent === 'all' ? '.ck-nec' : '.ck-all'); if (f) f.focus(); } }); });
   if (consent === 'all') loadExternal(); else if (consent === 'necessary') document.querySelectorAll('.map').forEach(function (m) { m.classList.add('blocked'); });
 
   // --- SSS arama ve kategori
@@ -436,14 +436,12 @@
       box.querySelector('.vname').textContent = n;
       var pv = box.querySelector('.pv'); pv.textContent = c.dataset.p || '—'; pv.dataset.pmu = c.dataset.pmu;
       var num = function (t) { return parseFloat((t || '').replace(/[^\d,]/g, '').replace(',', '.')) || 0; };
-      var lpEl = box.querySelector('.plp'), dEl = box.querySelector('.pdisc'), lp = c.dataset.lp, pn = num(c.dataset.p), ln = num(lp);
-      if (lpEl) { var has = lp && ln > pn && pn > 0; lpEl.hidden = !has; dEl.hidden = !has; if (has) { lpEl.textContent = lp; dEl.textContent = '%' + Math.round((1 - pn / ln) * 100) + ' indirim'; } }
       var q = parseInt(c.dataset.q, 10), qEl = box.querySelector('.vqty');
       if (qEl) { var low = ins && q > 0 && q <= 3; qEl.hidden = !low; if (low) qEl.textContent = q === 1 ? '⚡ Bu renkte son 1 adet!' : '⚡ Bu renkte son ' + q + ' adet'; }
       var st = box.querySelector('.vstock'); st.className = 'stock vstock ' + (ins ? 'in' : 'out'); st.textContent = ins ? '● Stokta' : '● Bu renk şu an stokta yok';
       box.querySelector('.voos').hidden = ins;
       var b = box.querySelector('.vbuy'); b.href = c.dataset.u; b.textContent = ins ? 'Satın Al' : "sualtiscooter.com'da Gör";
-      var w = box.querySelector('.vwa'), msg = 'Merhaba, ' + prod + ' (' + n + ') ' + (ins ? 'hakkında bilgi almak istiyorum.' : 'için talepte bulunmak istiyorum.');
+      var w = box.querySelector('.vwa'), msg = 'Merhaba, ' + (prod.slice(-n.length) === n ? prod : prod + ' (' + n + ')') + ' ' + (ins ? 'hakkında bilgi almak istiyorum.' : 'için talepte bulunmak istiyorum.');
       w.href = w.href.split('?')[0] + '?text=' + encodeURIComponent(msg); w.textContent = ins ? "WhatsApp'tan Sor" : "WhatsApp'tan Talep Et";
       var nf = box.querySelector('.vnotify'); nf.hidden = ins; var rk = nf.querySelector('[name=renk]'); if (rk) rk.value = n;
       var sb = document.querySelector('.sbuy'); if (sb && ins) { sb.href = c.dataset.u; var sp = document.querySelector('.spv'); if (sp) sp.textContent = c.dataset.p; }
@@ -497,7 +495,7 @@
       fetch(f.action, { method: 'POST', body: new FormData(f) }).then(function (r) { return r.json(); }).then(function (j) {
         if (j && j.ok) { msg.textContent = 'Teşekkürler ' + ad.split(' ')[0] + '! ' + urun + ' stoğa girdiğinde sizi arayacağız.'; f.classList.add('done'); track('notify_submit', { product: urun }); }
         else waFallback((j && j.error) || 'Bir sorun oluştu.');
-      }).catch(function () { waFallback('Bağlantı sorunu oluştu.'); });
+      }).catch(function () { waFallback('Talebiniz şu an iletilemedi.'); });
     });
   });
 })();

@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { CATN, GUIDES, SITE, srcset, catPage, SERVIS, SLUGS, IG_GENERAL, DISTRICTS, short, wa, img } from '@/lib/site';
+import { CATN, GUIDES, SITE, srcset, catPage, catPageName, abs, ogImage, SERVIS, SLUGS, IG_GENERAL, DISTRICTS, short, wa, img } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, BuyBlock, Card, GuideCard, Videos, Insta, Modes, Share, StickyBar, RecentlyViewed, Yorumlar, JsonLd, InlineScript, js, ext } from '@/components/parcalar';
@@ -17,7 +17,7 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const p = liveCatalog().PM[slug];
   if (!p) return {};
-  return meta(`urunler/${slug}.html`, `/urunler/${slug}`, `${p.name} | SUBLUE İzmir`, [...p.intro].slice(0, 155).join(''), { image: img(p.imgs[0] || p.card, 1200) });
+  return meta(`urunler/${slug}.html`, `/urunler/${slug}`, `${p.name} | SUBLUE İzmir`, [...p.intro].slice(0, 155).join(''), { image: ogImage(p.imgs[0] || p.card, p.name) });
 }
 
 export default async function Urun({ params }) {
@@ -33,7 +33,7 @@ export default async function Urun({ params }) {
   const ins = cat.isIn(p);
   const nv = (p.videos || []).length;
 
-  const pld = { '@context': 'https://schema.org', '@type': 'Product', name: p.name, brand: { '@type': 'Brand', name: 'SUBLUE' }, description: p.intro, category: SCHEMA_CAT[p.cat] || CATN[p.cat], image: gal.slice(0, 3).map((g) => g.main) };
+  const pld = { '@context': 'https://schema.org', '@type': 'Product', name: p.name, brand: { '@type': 'Brand', name: 'SUBLUE' }, description: p.intro, category: SCHEMA_CAT[p.cat] || CATN[p.cat], image: gal.slice(0, 3).map((g) => abs(g.main)) };
   // Satış sualtiscooter.com'da tamamlanır: bu sayfa "mağaza teklifi" değil, fiyat aralığı (AggregateOffer) bildirir.
   // Fiyatı olmayan üründe Product işaretlemesi hiç basılmaz (Search Console "geçersiz öğe" uyarısı vermesin).
   const prices = (vs || []).map((v) => v.p).filter((x) => typeof x === 'number' && x > 0);
@@ -45,7 +45,7 @@ export default async function Urun({ params }) {
   const guides = GUIDES.filter((g) => (g.related || []).includes(p.slug)).slice(0, 3);
   const bc = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Ana Sayfa', item: SITE + '/' },
-    ...(catPage(p.cat).startsWith('/#') ? [] : [{ '@type': 'ListItem', position: 2, name: CATN[p.cat], item: SITE + catPage(p.cat).split('#')[0] }]),
+    ...(catPage(p.cat).startsWith('/#') ? [] : [{ '@type': 'ListItem', position: 2, name: catPageName(p.cat), item: SITE + catPage(p.cat).split('#')[0] }]),
     { '@type': 'ListItem', position: catPage(p.cat).startsWith('/#') ? 2 : 3, name: p.name, item: `${SITE}/urunler/${p.slug}` }] };
   const faq = p.faq || [];
   const faqLd = faq.length ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) } : null;
@@ -63,7 +63,7 @@ export default async function Urun({ params }) {
 
   return (
     <Shell cat={cat} waMsg={`Merhaba, ${p.name} hakkında bilgi almak istiyorum.`}>
-      <div className="wrap crumbs"><a href="/">Ana Sayfa</a> › <a href={catPage(p.cat)}>{CATN[p.cat]}</a> › {short(p)}</div>
+      <div className="wrap crumbs"><a href="/">Ana Sayfa</a> › <a href={catPage(p.cat)}>{catPageName(p.cat)}</a> › {short(p)}</div>
       <section className="wrap phead">
         <small>{CATN[p.cat]}</small><h1>{p.name}</h1><p className="tag">{p.tagline}</p><p className="pint">{p.intro}</p>
         <div className="badges">

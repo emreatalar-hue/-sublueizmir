@@ -5,13 +5,14 @@ name: Görseller
 on:
   push:
     branches: [main]
-    paths: ['content/**', 'scripts/gorselleri-cek.mjs']
+    paths: ['content/**', 'scripts/gorselleri-cek.mjs', 'lib/site.js']
   schedule:
     - cron: '20 3 * * 1'   # her pazartesi 06:20 (İstanbul)
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: gorseller
@@ -26,17 +27,23 @@ jobs:
         with:
           node-version: 22
       - name: sharp kur (yalnızca bu iş için)
-        run: npm install --no-save --prefix /tmp/arac sharp@0.34
+        run: npm install --no-save --ignore-scripts --prefix /tmp/arac sharp@0.34.5
       - name: Görselleri indir ve boyutlandır
         run: NODE_PATH=/tmp/arac/node_modules node scripts/gorselleri-cek.mjs
       - name: Değişiklik varsa kaydet ve yayınla
         env:
-          URL: ${{ secrets.EASYPANEL_DEPLOY_URL }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           git add public/img
           if git diff --cached --quiet; then echo "Yeni görsel yok."; exit 0; fi
           git config user.name "sublueizmir-bot"
           git config user.email "bot@sublueizmir.com"
           git commit -m "Görseller kendi sunucumuza alındı"
-          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
-          if [ -n "$URL" ]; then curl -fsS -X POST --max-time 60 "$URL" -o /dev/null && echo "Easypanel yayını başlattı."; fi
+          ok=0
+          for i in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then ok=1; break; fi
+            git rebase --abort 2>/dev/null || true; sleep 5
+          done
+          [ "$ok" = 1 ] || { echo "::error::main'e gönderilemedi"; exit 1; }
+          # yayın her zaman testlerden geçerek: GITHUB_TOKEN ile yapılan gönderim test akışını tetiklemediği için elle başlatılır
+          gh workflow run yayinla.yml --ref main

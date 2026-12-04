@@ -20,14 +20,14 @@ const HEAD_JS = `window.SCFG={ga:${JSON.stringify(GA_ID)},api:"/api/",pre:"/"};w
 
 // app.js adresine içerik özeti eklenir: yayından sonra tarayıcılar eski dosyayı önbellekten kullanmaz
 let APP_V = '';
-try { APP_V = crypto.createHash('sha1').update(fs.readFileSync(path.join(process.cwd(), 'public', 'assets', 'app.js'))).digest('hex').slice(0, 8); } catch { /* dosya okunamazsa sürümsüz */ }
+try { APP_V = crypto.createHash('sha1').update(fs.readFileSync(path.join(process.cwd(), 'public', 'assets', 'app.js'))).digest('hex').slice(0, 8); } catch (e) { console.error('UYARI: app.js okunamadı:', e.message); }
+if (!APP_V && process.env.NEXT_PHASE === 'phase-production-build') throw new Error('public/assets/app.js okunamadı');
 
 export default function RootLayout({ children }) {
   return (
     <html lang="tr">
       <head>
         <script dangerouslySetInnerHTML={{ __html: HEAD_JS }} />
-        <link rel="preconnect" href="https://cdn.shopify.com" crossOrigin="" />
       </head>
       <body>
         {children}

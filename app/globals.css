@@ -484,3 +484,6 @@ dl.gloss dt{font-weight:800;padding-right:16px}
 .ftr{background:linear-gradient(180deg,var(--dusk-1),var(--dusk-0) 260px);position:relative}
 .ftr:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--dusk-2),var(--dusk-4),var(--dusk-5))}
 @media(prefers-reduced-transparency:reduce){.finder:after,.ig-box:after,.wa-box:after{display:none}}
+
+/* yönlendirme ve içindekiler bağlantılarında başlık sabit menünün altında kalmasın */
+.gbody [id],.kbody [id],.ksec[id]{scroll-margin-top:96px}

@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { GUIDES, GCATN, SITE, ORG_ID, YTALL, wa, trDate, img } from '@/lib/site';
+import { GUIDES, GCATN, SITE, ORG_ID, YTALL, wa, trDate, img, ogImage } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, Card, GuideCard, Player, JsonLd, ext } from '@/components/parcalar';
@@ -16,7 +16,7 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const g = GUIDES.find((x) => x.slug === slug);
   if (!g) return {};
-  return meta(`rehber/${slug}.html`, `/rehber/${slug}`, `${g.title} | SUBLUE İzmir Rehber`, g.desc, { image: img(g.img, 1200), type: 'article' });
+  return meta(`rehber/${slug}.html`, `/rehber/${slug}`, `${g.title} | SUBLUE İzmir Rehber`, g.desc, { image: ogImage(g.img, g.title), type: 'article' });
 }
 
 /** Yazıdaki <h2> başlıklarına sıra numaralı kimlik verir ve içindekiler listesini çıkarır */
@@ -49,7 +49,7 @@ export default async function Rehber({ params }) {
   const ald = { '@context': 'https://schema.org', '@type': 'Article', headline: g.title, description: g.desc, inLanguage: 'tr',
     datePublished: g.date, dateModified: g.updated || g.date, wordCount: g.words,
     author: { '@type': 'Organization', '@id': ORG_ID, name: 'SUBLUE İzmir' }, publisher: { '@type': 'Organization', '@id': ORG_ID, name: 'SUBLUE İzmir', logo: { '@type': 'ImageObject', url: SITE + '/assets/icon-512.png' } },
-    mainEntityOfPage: `${SITE}/rehber/${g.slug}`, image: g.img };
+    mainEntityOfPage: `${SITE}/rehber/${g.slug}`, image: ogImage(g.img).url };
   const gbc = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Ana Sayfa', item: SITE + '/' },
     { '@type': 'ListItem', position: 2, name: 'Rehber', item: SITE + '/rehber' },
@@ -61,7 +61,7 @@ export default async function Rehber({ params }) {
       <article className="gart">
         <header className="ghero" style={{ backgroundImage: `url('${img(g.img, 1600)}')` }}>
           <div className="wrap">
-            <nav className="bc"><a href="/">Ana Sayfa</a> › <a href="/rehber">Rehber</a> › <span>{GCATN[g.cat]}</span></nav>
+            <nav className="bc" aria-label="Konum"><a href="/">Ana Sayfa</a> › <a href="/rehber">Rehber</a> › <span>{GCATN[g.cat]}</span></nav>
             <h1>{g.title}</h1><p>{g.desc}</p>
             <div className="gmeta"><Ic n="book" size={16} /> {g.mins} dk okuma · {g.words} kelime · {g.updated ? 'Güncelleme' : 'Yayın'}: {trDate(g.updated || g.date)} · SUBLUE İzmir</div>
           </div>

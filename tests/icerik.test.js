@@ -114,3 +114,35 @@ test('kullanıcı yorumları: yalnızca kaynağı belli gerçek yorumlar', () =>
   }
   assert.deepStrictEqual(errs, []);
 });
+
+// ---- kategori sayfaları, karşılaştırma ve yönlendirmeler: sayfaya doğrudan HTML olarak basılan içerik güvenli olmalı
+const HTML_BAD = [/<(script|iframe|style|object|embed|form|input|link|meta|base|svg|math)\b/i, /\son[a-z]+\s*=/i, /javascript:|vbscript:|data:text\/html/i, /\bsrcdoc\s*=/i];
+const htmlOk = (w, h, errs) => { if (typeof h === 'string') for (const re of HTML_BAD) if (re.test(h)) errs.push(`${w}: ${re}`); };
+test('kategori sayfaları, karşılaştırma metni ve yönlendirmeler güvenli ve tutarlı', () => {
+  const errs = [];
+  const RES = new Set([...fs.readdirSync(path.join(ROOT, 'app'), { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name),
+    'api', 'img', 'assets', '_next', 'robots.txt', 'sitemap.xml', 'manifest.webmanifest', 'favicon.ico']);
+  const K = fs.existsSync(path.join(ROOT, 'content', 'kategoriler.json')) ? C('kategoriler.json').pages || [] : [];
+  for (const k of K) {
+    if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(k.slug) || RES.has(k.slug)) errs.push('kategori adresi geçersiz veya mevcut bir sayfayla çakışıyor: ' + k.slug);
+    for (const f of ['title', 'desc', 'h1', 'intro']) if (!k[f]) errs.push(`${k.slug}: ${f} eksik`);
+    htmlOk(k.slug + '.intro', k.intro, errs);
+    for (const s of k.sections || []) { htmlOk(`${k.slug}#${s.id}`, s.html, errs); if (!/^[a-z0-9-]+$/.test(s.id || '')) errs.push('bölüm kimliği: ' + s.id); }
+    for (const p of k.products || []) if (!SLUGS.has(p)) errs.push(`${k.slug}: ürün yok ${p}`);
+    for (const g of k.guides || []) if (!SIRA.order.includes(g)) errs.push(`${k.slug}: rehber yok ${g}`);
+    for (const re of BAD) if (re.test(JSON.stringify(k))) errs.push(`${k.slug}: yasak ifade ${re}`);
+  }
+  htmlOk('karsilastirma.guideHtml', C('karsilastirma.json').guideHtml, errs);
+  for (const g of SIRA.order) htmlOk('rehber/' + g, fs.readFileSync(path.join(ROOT, 'content', 'rehber', g + '.html'), 'utf8').replace(/^<!--[\s\S]*?-->/, ''), errs);
+  const Y = fs.existsSync(path.join(ROOT, 'content', 'yonlendirmeler.json')) ? C('yonlendirmeler.json') : {};
+  for (const [a, b] of Object.entries(Y)) {
+    if (!/^\/[a-z0-9/-]+$/.test(a)) errs.push('yönlendirme kaynağı: ' + a);
+    if (!/^\/[a-z0-9/-]+(#[a-z0-9-]+)?$/.test(b)) errs.push('yönlendirme hedefi yalnızca site içi yol olmalı: ' + b);
+    if (Y[b.split('#')[0]]) errs.push('zincirleme yönlendirme: ' + a);
+    const [p, h] = b.split('#');
+    const f = path.join(ROOT, 'content', p.slice(1) + '.html');
+    if (p.startsWith('/rehber/') && !fs.existsSync(f)) errs.push('yönlendirme hedefi yok: ' + b);
+    else if (h && p.startsWith('/rehber/') && !fs.readFileSync(f, 'utf8').includes(`id="${h}"`)) errs.push('çapa yok: ' + b);
+  }
+  assert.deepStrictEqual(errs, []);
+});

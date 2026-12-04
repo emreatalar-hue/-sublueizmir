@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: guncelle
@@ -26,9 +27,11 @@ jobs:
           node-version: 22
       - name: Bağımlılıkları en yeni yama sürümüne getir
         run: |
+          # 3 günlük bekleme: yeni yayımlanmış (henüz topluluk tarafından denenmemiş) paket sürümleri alınmaz
+          ONCE=$(date -u -d '3 days ago' +%FT%TZ)
           if [ -f package-lock.json ]; then npm ci --no-audit --no-fund; fi
-          npm install --no-audit --no-fund next@^15 react@^19 react-dom@^19
-          npm update --no-audit --no-fund
+          npm install --no-audit --no-fund --before="$ONCE" next@^15 react@^19 react-dom@^19
+          npm update --no-audit --no-fund --before="$ONCE"
           git status --short package.json package-lock.json
       - name: Değişiklik var mı?
         id: fark
@@ -53,12 +56,18 @@ jobs:
       - name: Kaydet ve yayınla
         if: steps.fark.outputs.degisti == '1'
         env:
-          URL: ${{ secrets.EASYPANEL_DEPLOY_URL }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           v=$(node -e "console.log(require('next/package.json').version)")
           git config user.name "sublueizmir-bot"
           git config user.email "bot@sublueizmir.com"
           git add package.json package-lock.json
           git commit -m "Güvenlik güncellemesi: Next.js $v"
-          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
-          if [ -n "$URL" ]; then curl -fsS -X POST --max-time 60 "$URL" -o /dev/null && echo "Easypanel yayını başlattı."; else echo "::warning::EASYPANEL_DEPLOY_URL tanımlı değil; Easypanel'de Deploy'a basın."; fi
+          ok=0
+          for i in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then ok=1; break; fi
+            git rebase --abort 2>/dev/null || true; sleep 5
+          done
+          [ "$ok" = 1 ] || { echo "::error::main'e gönderilemedi"; exit 1; }
+          # yayın her zaman testlerden geçerek: GITHUB_TOKEN ile yapılan gönderim test akışını tetiklemediği için elle başlatılır
+          gh workflow run yayinla.yml --ref main

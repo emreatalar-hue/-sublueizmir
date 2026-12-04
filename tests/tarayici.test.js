@@ -190,6 +190,17 @@ test('etkileşimler', { skip }, async () => {
   assert.ok(await mp.isVisible('.mega a >> text=Navbow')); await m.close();
 });
 
+test('çerez onayı yokken hiçbir dış sunucuya istek gitmez (Google, YouTube, Instagram, Shopify…)', { skip }, async () => {
+  const ctx = await browser.newContext({ viewport: { width: 1366, height: 900 } }); const pg = await ctx.newPage();
+  const host = new URL(BASE).host; const dis = new Set();
+  pg.on('request', (r) => { const u = new URL(r.url()); if (/^https?:$/.test(u.protocol) && u.host !== host) dis.add(u.host + u.pathname.slice(0, 40)); });
+  for (const p of ['/', '/urunler/vapor', '/urunler/mix', '/rehber/su-alti-cekim', '/iletisim', '/su-alti-scooter', '/aksesuarlar']) {
+    await pg.goto(BASE + p, { waitUntil: 'load' }); await pg.evaluate(() => window.scrollTo(0, document.body.scrollHeight)); await pg.waitForTimeout(400);
+  }
+  await ctx.close();
+  assert.deepStrictEqual([...dis], [], 'onaysız dış istekler');
+});
+
 test('zor koşullar: localStorage kapalı, JS kapalı, hareket azaltma, açık/kapalı saatleri', { skip }, async () => {
   let ctx = await browser.newContext(); await ctx.addInitScript(() => Object.defineProperty(window, 'localStorage', { get() { throw new Error('blocked'); } }));
   let pg = await ctx.newPage(); const errs = []; pg.on('pageerror', (e) => errs.push(String(e)));

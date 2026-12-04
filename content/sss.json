@@ -6,11 +6,11 @@
    "items": [
     {
      "q": "Hangi SUBLUE scooter bana uygun?",
-     "a": "Kullanım alanınıza göre seçim yapmanızı öneririz. Tekne ve yat sahipleri için pump-jet itkili VAPOR (10 km/sa) ve VAPOR Pro (12 km/sa, çift batarya) en güçlü seçeneklerdir. Serbest dalış, şnorkel ve su altı çekimi için çift motorlu, 2 m/s hıza ulaşan ve kamera montajlı Navbow; derinlik, pusula ve sıcaklık verisi ile derinlik alarmı isteyenler için Navbow+ öne çıkar. Aile tatilleri ve havuz için 3,5 kg civarındaki Mix ve MixPro; çocuklar ve yeni başlayanlar için yüzme tahtası formundaki Swii ile iki hızlı Hagul EZ idealdir. Ana sayfadaki Model Bulucu'yu kullanabilir veya Karşılaştırma sayfasında tüm değerleri yan yana görebilirsiniz."
+     "a": "Kullanım alanınıza göre seçim yapmanızı öneririz. Tekne ve yat sahipleri için pompa-jet (pump-jet) itkili VAPOR (10 km/sa) ve VAPOR Pro (12 km/sa, çift batarya) en güçlü seçeneklerdir. Serbest dalış, şnorkel ve su altı çekimi için çift motorlu, 2 m/s hıza ulaşan ve kamera montajlı Navbow; derinlik, pusula ve sıcaklık verisi ile derinlik alarmı isteyenler için Navbow+ öne çıkar. Aile tatilleri ve havuz için 3,5 kg civarındaki Mix ve MixPro; çocuklar ve yeni başlayanlar için yüzme tahtası formundaki Swii ile iki hızlı Hagul EZ idealdir. Ana sayfadaki Model Bulucu'yu kullanabilir veya Karşılaştırma sayfasında tüm değerleri yan yana görebilirsiniz."
     },
     {
      "q": "VAPOR ile VAPOR Pro arasındaki fark nedir?",
-     "a": "Her ikisi de pump-jet itkili, 40 m derinliğe dayanıklı ve 60 dakikaya kadar çalışan amiral gemisi modellerdir. VAPOR Pro'da en yüksek hız 12 km/sa hıza (VAPOR'da 10 km/sa), itki 249 N'a (VAPOR'da 210 N) çıkar; dört hız modu sunar ve çift 384,8 Wh batarya ile gelir. VAPOR ise üç hız modu ve tek batarya ile daha uygun bir başlangıç noktasıdır."
+     "a": "Her ikisi de pompa-jet itkili, 40 m derinliğe dayanıklı ve 60 dakikaya kadar çalışan amiral gemisi modellerdir. VAPOR Pro'da en yüksek hız 12 km/sa hıza (VAPOR'da 10 km/sa), itki 249 N'a (VAPOR'da 210 N) çıkar; dört hız modu sunar ve çift 384,8 Wh batarya ile gelir. VAPOR ise üç hız modu ve tek batarya ile daha uygun bir başlangıç noktasıdır."
     },
     {
      "q": "Navbow ile Navbow+ arasındaki fark nedir?",
@@ -35,7 +35,7 @@
     },
     {
      "q": "Kargo ne kadar sürer?",
-     "a": "Hafta içi saat 14.00'e kadar verilen siparişler aynı gün kargoya teslim edilir; daha sonra verilen siparişler bir sonraki iş günü kargolanır. Türkiye'nin her yerine gönderim yapılır; teslim süresi bulunduğunuz şehre ve kargo firmasına göre değişir."
+     "a": "Hafta içi saat 14.00'e kadar verilen siparişler aynı gün kargoya teslim edilir; daha sonra verilen siparişler bir sonraki iş günü kargolanır. Türkiye'nin her yerine gönderim yapılır; teslim süresi bulunduğunuz şehre ve kargo firmasına göre değişir. Kargo ücreti ve teslim süresi sipariş sırasında sualtiscooter.com'da gösterilir."
     },
     {
      "q": "İzmir'de aynı gün teslimat var mı?",
@@ -47,7 +47,7 @@
     },
     {
      "q": "İade ve değişim nasıl yapılır?",
-     "a": "Mesafeli satışlarda ürünü teslim aldığınız günden itibaren 14 gün içinde gerekçe göstermeden cayma hakkınız vardır; koşullar sualtiscooter.com'daki Mesafeli Satış Sözleşmesi'nde yer alır. İade, değişim ve arıza talepleri siparişin verildiği sualtiscooter.com üzerindeki Arıza / İade Formu ile iletilir. Süreçle ilgili sorularınız için WhatsApp hattımıza yazabilirsiniz."
+     "a": "Mesafeli satışlarda ürünü teslim aldığınız günden itibaren 14 gün içinde gerekçe göstermeden cayma hakkınız vardır; koşullar sualtiscooter.com'daki Mesafeli Satış Sözleşmesi'nde yer alır. Cayma bildiriminizi sualtiscooter.com'daki Arıza / İade Formu veya e-posta ile yazılı olarak iletebilirsiniz; değişim ve arıza talepleri de aynı form üzerinden alınır. Süreçle ilgili sorularınız için WhatsApp hattımıza yazabilirsiniz."
     }
    ]
   },
@@ -56,7 +56,7 @@
    "items": [
     {
      "q": "Garanti süresi ne kadar?",
-     "a": "Ürünler garanti belgesiyle satılır ve kanunen en az 2 yıl garantilidir. Garanti ve servis işlemleri Sublue Türkiye Dağıtıcısı Erke Marine güvencesiyle yürütülür."
+     "a": "Ürünler garanti belgeli satılır ve 2 yıl yasal garanti kapsamındadır; servis Erke Marine (SUBLUE Türkiye distribütörü) üzerinden yürütülür. Garanti başvurusunda garanti belgesi ve faturanızı hazır bulundurun."
     },
     {
      "q": "Servis ve teknik destek için kime başvurmalıyım?",
@@ -85,7 +85,7 @@
     },
     {
      "q": "Scooter elimden kaçarsa batar mı?",
-     "a": "VAPOR ve VAPOR Pro deniz suyunda hafif pozitif yüzerliğe sahiptir; bırakıldığında yüzeye çıkar. Navbow+ da pozitif yüzerliklidir. Mix ve MixPro çıkarılabilir şamandıra ile pozitif yüzerlik sağlar. Tüm modellerde kayıp önleyici güvenlik ipini kullanmanızı öneririz."
+     "a": "VAPOR ve VAPOR Pro deniz suyunda hafif pozitif yüzerliğe sahiptir; bırakıldığında yüzeye çıkar. Navbow ve Navbow+'ın yüzerliği denge çubuğuyla ayarlanır. Mix ve MixPro çıkarılabilir şamandıra ile pozitif yüzerlik sağlar. Tüm modellerde kayıp önleyici güvenlik ipini kullanmanızı öneririz."
     }
    ]
   },
@@ -111,11 +111,11 @@
    "items": [
     {
      "q": "Havuz robotları hangi havuzlara uygun?",
-     "a": "BN Pro 400 m²'ye, BlueNexus 200 m²'ye kadar havuzlar için önerilir. Her ikisi de 0,4–3 m su derinliğinde çalışır; vinil, fayans, beton ve fiberglas yüzeylerde zemin, duvar ve su hattını temizler. Tuzlu su havuzlarında BN Pro için opsiyonel ağırlık gerekir."
+     "a": "BN Pro 400 m²'ye, BlueNexus 200 m²'ye kadar havuzlar için önerilir. Her ikisi de 0,4–3 m su derinliğinde çalışır; vinil, fayans, beton ve fiberglas yüzeylerde zemin ve duvarları temizler. BlueNexus ayrıca basamak ve su hattını da temizler; BN Pro paletli tekerlekleriyle basamaklara tırmanabilir, ancak basamak temizliği için tasarlanmamıştır. Tuzlu su havuzlarında BN Pro için opsiyonel ağırlık gerekir."
     },
     {
      "q": "Robotun kablosu var mı, nasıl çıkarılır?",
-     "a": "BN Pro ve BlueNexus tamamen kablosuzdur; dolanma veya kablo uzunluğu sınırı yoktur. Temizlik bittiğinde ya da batarya %5'in altına düştüğünde havuz kenarına yanaşır; BN Pro'da uygulamadaki LIFT komutuyla su hattına gelir ve sizi 2 dakika bekler."
+     "a": "BN Pro ve BlueNexus tamamen kablosuzdur; dolanma veya kablo uzunluğu sınırı yoktur. BN Pro, temizlik bittiğinde ya da batarya %5'in altına düştüğünde su hattında havuz kenarına yanaşır (park eder); uygulamadaki LIFT komutuyla da su hattına gelir ve sizi 2 dakika bekler. Bu park özelliği yalnızca BN Pro'da bulunur."
     },
     {
      "q": "Tek şarj kaç temizliğe yeter?",
@@ -128,11 +128,11 @@
    "items": [
     {
      "q": "Çalışma saatleriniz nedir?",
-     "a": "Hafta İçi 09.00-17.00. WhatsApp'tan bu saatler dışında da yazabilirsiniz; ilk mesai saatinde dönüş yapılır."
+     "a": "Hafta içi 09.00–17.00. WhatsApp'tan bu saatler dışında da yazabilirsiniz; ilk mesai saatinde dönüş yapılır."
     },
     {
-     "q": "Mağazanızı ziyaret edebilir miyim?",
-     "a": "Adresimiz: Mansuroğlu Mah. 288 Sokak No:31A, Bayraklı / İzmir. Ziyaret öncesinde ürünün stokta olduğundan emin olmak için WhatsApp'tan (+90 532 171 48 64) bilgi almanızı öneririz. Yol tarifi İletişim sayfasında."
+     "q": "Sizi ziyaret edebilir miyim?",
+     "a": "Adresimiz: Mansuroğlu Mah. 288 Sokak No:31A, Bayraklı / İzmir. Ziyaretleri randevu ile planlıyoruz; ürünü görmek veya danışmak için WhatsApp'tan (+90 532 171 48 64) yazarak gün ve saat belirleyebilir, stok durumunu da öğrenebilirsiniz. Yol tarifi İletişim sayfasında."
     }
    ]
   }

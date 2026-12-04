@@ -12,9 +12,9 @@ const SECURITY = [
     "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.instagram.com",
     "style-src 'self' 'unsafe-inline'",
     "img-src 'self' data: https:",
-    "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com",
+    "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://*.g.doubleclick.net https://www.google.com",
     "frame-src https://www.youtube-nocookie.com https://www.instagram.com https://www.google.com https://maps.google.com",
-    'upgrade-insecure-requests'].join('; ') },
+    'report-uri /api/csp'].join('; ') },
 ];
 
 export default {
@@ -29,6 +29,8 @@ export default {
       { source: '/assets/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=604800' }] },
       // kendi sunucumuzdaki görseller (public/img) değişmez: 1 yıl önbellek
       { source: '/img/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }] },
+      { source: '/img/manifest.json', headers: [{ key: 'Cache-Control', value: 'no-store' }, { key: 'X-Robots-Tag', value: 'noindex' }] },
+      { source: '/assets/app.js', headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }] },
     ];
   },
 };

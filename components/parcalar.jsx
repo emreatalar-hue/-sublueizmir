@@ -2,7 +2,7 @@
 // Hepsi sunucu bileşenidir; etkileşimler public/assets/app.js tarafından eklenir (aynı sınıf adları).
 import { Fragment } from 'react';
 import { tl, pyRound, quote } from '@/lib/util';
-import { CATEGORIES, catPage, CONTACT, SERVIS, INSTAGRAM, IG_HANDLE, SS, SITE, GUIDES, GCATN, OOS_TXT, DISTRICTS, YORUMLAR, trDate, short, wa, img } from '@/lib/site';
+import { CATEGORIES, catPage, KPAGES, CONTACT, SERVIS, INSTAGRAM, IG_HANDLE, SS, SITE, GUIDES, GCATN, OOS_TXT, DISTRICTS, YORUMLAR, trDate, short, wa, img, srcset } from '@/lib/site';
 import { Logo, IgIcon, Truck, Pin, Shield, Chat, Ic } from './ikonlar';
 
 /** <script> içine güvenle gömülecek JSON */
@@ -89,19 +89,20 @@ export function Shell({ cat, waMsg = 'Merhaba, SUBLUE ürünleri hakkında bilgi
             <a href={INSTAGRAM} {...ext}>Instagram · @{IG_HANDLE}</a><a href="/aksesuarlar">Aksesuarlar</a><a href="/karsilastirma">Model Karşılaştırma</a>
             <a href="/rehber">Rehber &amp; Bilgi</a><a href="/sss">Sıkça Sorulan Sorular</a><a href="/iletisim">İletişim</a><a href={SERVIS} {...ext}>Servis</a>
             <a href="/gizlilik">Gizlilik</a><a href="/cerez-politikasi">Çerez Politikası</a><button type="button" className="ck-open flink">Çerez Ayarları</button>
-            <a href={SS} {...ext}>Online Mağaza</a><a href={`${SS}/ariza-iade-takibi`} {...ext}>Arıza / İade Formu</a>
+            <a href={SS} {...ext}>Online Mağaza</a><a href={`${SS}/satis-sozlesmesi`} {...ext}>Mesafeli Satış Sözleşmesi</a><a href={`${SS}/ariza-iade-takibi`} {...ext}>Arıza / İade / Cayma Formu</a><a href={`${SS}/kvkk`} {...ext}>Mağaza KVKK Metni</a>
           </div>
+          {KPAGES.length > 0 && <div><h4>Kategoriler</h4>{KPAGES.map((k) => <a key={k.slug} href={`/${k.slug}`}>{k.h1.split(':')[0]}</a>)}</div>}
         </div>
         <div className="wrap legal">
-          <p><b>Bu site Sublue Türkiye Dağıtıcısı Erke Marine&apos;nin İzmir bayisi Batı Teknoloji Elektronik Ticaret Limited Şirketi tarafından işletilmektedir.</b></p>
+          <p><b>Bu site Sublue Türkiye Dağıtıcısı Erke Marine&apos;in İzmir bayisi Batı Teknoloji Elektronik Ticaret Limited Şirketi tarafından işletilmektedir.</b></p>
           <p className="kunye">Ünvan: {CONTACT.unvan} · Vergi Dairesi: {CONTACT.vergi_dairesi} · VKN: {CONTACT.vkn}{CONTACT.mersis ? <> · MERSİS: {CONTACT.mersis}</> : null}{CONTACT.etbis ? ' · ETBİS\'e kayıtlıdır' : ''} · Adres: {CONTACT.adres}</p>
-          <p>SUBLUE ve ilgili ürün adları SUBLUE&apos;nun markalarıdır. Online satışlar sualtiscooter.com üzerinden gerçekleştirilir. © 2027 sublueizmir.com</p>
+          <p>SUBLUE ve ilgili ürün adları SUBLUE&apos;nun markalarıdır. Online satışlar şirketimizin sualtiscooter.com mağazası üzerinden gerçekleştirilir. © 2027 sublueizmir.com</p>
         </div>
         <button type="button" className="totop" aria-label="Yukarı çık">↑</button>
         <div className="ck" role="dialog" aria-live="polite" aria-label="Çerez tercihleri" hidden>
           <div className="ck-in">
             <div><b>Çerezler</b><p>Zorunlu çerezler kullanıyoruz. Instagram, harita ve istatistik (Google Analytics) çerezleri yalnızca onayınızla yüklenir; YouTube videoları siz oynatınca, çerezsiz modda açılır. <a className="ck-l" href="/cerez-politikasi">Çerez Politikası</a></p></div>
-            <div className="ck-b"><button type="button" className="btn ck-all">Tümünü Kabul Et</button><button type="button" className="btn btn-ghost2 ck-nec">Yalnızca Zorunlu</button></div>
+            <div className="ck-b"><button type="button" className="btn ck-all">Tümünü Kabul Et</button><button type="button" className="btn ck-nec">Yalnızca Zorunlu</button></div>
           </div>
         </div>
         <div className="srch" hidden>
@@ -151,7 +152,8 @@ export function BuyBlock({ p, cat }) {
   if (vs) {
     const cur = vs.find((v) => v.s) || vs[0];
     const ins = cur.s;
-    const qwa = ins ? `Merhaba, ${p.name} (${cur.n}) hakkında bilgi almak istiyorum.` : `Merhaba, ${p.name} (${cur.n}) için talepte bulunmak istiyorum.`;
+    const nm = p.name.endsWith(cur.n) ? p.name : `${p.name} (${cur.n})`; // "Hagul EZ (Hagul EZ)" tekrarı olmasın
+    const qwa = ins ? `Merhaba, ${nm} hakkında bilgi almak istiyorum.` : `Merhaba, ${nm} için talepte bulunmak istiyorum.`;
     return (
       <div className="vbox" data-prod={p.name}>
         <div className="vlab">Renk / paket: <b className="vname">{cur.n}</b></div>
@@ -167,13 +169,11 @@ export function BuyBlock({ p, cat }) {
         <div className="vprice">
           <div className="pvr">
             <span className="pv" data-pmu={cur.pmu}>{tl(cur.p)}</span>
-            <s className="plp" hidden={!cur.lp}>{cur.lp ? tl(cur.lp) : ''}</s>
-            <span className="pdisc" hidden={!cur.lp}>{cur.lp ? '%' + pyRound((1 - cur.p / cur.lp) * 100) : ''} indirim</span>
           </div>
           <small>sualtiscooter.com fiyatı · <span className="pdate">{cat.priceDate}</span> · KDV dahil</small>
         </div>
         <div className={`stock ${ins ? 'in' : 'out'} vstock`}>● {ins ? 'Stokta' : 'Bu renk şu an stokta yok'}</div><div className="vqty" hidden />
-        <p className="oos voos" hidden={ins}>{OOS_TXT}</p>
+        <p className="oos voos" hidden={ins}>Bu renk şu an stokta yok; başka bir renk seçebilir ya da talep bırakabilirsiniz.</p>
         <Trust />
         <div className="btns">
           <a className="btn vbuy" href={cur.u} {...ext} data-ev="buy_click">{ins ? 'Satın Al' : "sualtiscooter.com'da Gör"}</a>
@@ -284,7 +284,7 @@ export function StickyBar({ p, cat }) {
   if (cat.isIn(p)) {
     const cur = cat.VARIANTS[p.slug].find((v) => v.s);
     b = <a className="btn sbuy" href={cur.u} {...ext} data-ev="buy_click">Satın Al</a>;
-    sub = <><span className="spv">{tl(cur.p)}</span> · Stokta · aynı gün kargo</>;
+    sub = <><span className="spv">{tl(cur.p)}</span> · KDV dahil · Stokta</>;
   } else {
     b = <a className="btn btn-wa" href={wa('Merhaba, ' + p.name + ' için talepte bulunmak istiyorum.')} {...ext} data-ev="whatsapp_click">Talep Et</a>;
     sub = 'Stokta yok · talep için yazın';
@@ -297,17 +297,17 @@ export function PriceFrom({ p, cat }) {
   if (!vs) return null;
   let ps = vs.filter((v) => v.s).map((v) => v.p);
   if (!ps.length) ps = vs.map((v) => v.p);
-  const lab = vs.some((v) => v.s) ? '' : 'Son fiyat: ';
-  return <p className="cprice">{lab}{tl(Math.min(...ps))}{new Set(ps).size > 1 ? "'den başlayan" : ''}</p>;
+  const lab = vs.some((v) => v.s) ? '' : 'Son satış fiyatı: ';
+  return <p className="cprice">{lab}{tl(Math.min(...ps))}{new Set(ps).size > 1 ? "'den başlayan" : ''} <small>KDV dahil</small></p>;
 }
 
 export function Card({ p, cat }) {
   const ins = cat.isIn(p);
   return (
     <a className="card" href={`/urunler/${p.slug}`}>
-      <div className="card-img"><img loading="lazy" src={img(p.card, 800)} alt={p.name} /></div>
+      <div className="card-img"><img loading="lazy" decoding="async" src={img(p.card, 480)} srcSet={srcset(p.card)} sizes="(max-width: 600px) 92vw, (max-width: 1024px) 45vw, 360px" alt={p.name} /></div>
       <div className="card-body">
-        <span className={`pill${ins ? ' on' : ''}`}>{ins ? 'Stokta · Aynı gün kargoda' : 'Stokta yok'}</span>
+        <span className={`pill${ins ? ' on' : ''}`}>{ins ? 'Stokta' : 'Stokta yok'}</span>
         <h3>{short(p)}</h3><PriceFrom p={p} cat={cat} /><p className="tagl">{p.tagline}</p><p>{p.summary || ''}</p><span className="more">İncele →</span>
       </div>
     </a>
@@ -317,7 +317,7 @@ export function Card({ p, cat }) {
 export function GuideCard({ g }) {
   return (
     <a className="gcard" href={`/rehber/${g.slug}`} data-gc={g.cat}>
-      <div className="gc-img"><img loading="lazy" decoding="async" src={img(g.img, 800)} alt="" /></div>
+      <div className="gc-img"><img loading="lazy" decoding="async" src={img(g.img, 480)} srcSet={srcset(g.img)} sizes="(max-width: 600px) 92vw, (max-width: 1024px) 45vw, 380px" alt="" /></div>
       <div className="gc-b"><span className="gc-c">{GCATN[g.cat]} · {g.mins} dk okuma</span><h3>{g.title}</h3><p>{g.desc}</p><span className="more">Oku →</span></div>
     </a>
   );

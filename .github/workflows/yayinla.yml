@@ -42,6 +42,8 @@ jobs:
             done
           done
           code=$(curl -s -o /dev/null -w '%{http_code}' -H "Host: www.sublueizmir.com" http://127.0.0.1:3000/sss); echo "$code  www yönlendirmesi"; [ "$code" = "301" ] || hata=1
+          loc=$(curl -s -o /dev/null -D - -H "Host: sublueizmir.com" -H "X-Forwarded-Proto: https" http://127.0.0.1:3000/rehber/scooter-sozlugu | tr -d '\r' | awk 'tolower($1)=="location:"{print $2}')
+          echo "eski rehber adresi → $loc"; [ "$loc" = "https://sublueizmir.com/rehber/su-alti-scooter-nedir#sozluk" ] || hata=1
           echo "----- sunucu çıktısı -----"; cat /tmp/sunucu.log
           exit $hata
   deploy:
@@ -51,7 +53,14 @@ jobs:
     # yayınlar sırayla yapılır (biri sürerken gelen sonraki bekler, iptal edilmez)
     concurrency: { group: yayin, cancel-in-progress: false }
     steps:
+      # Easypanel main'in en son hâlini derler: test edilen commit artık en son değilse yayını yeni çalışma yapar
+      - id: uc
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          head=$(gh api repos/${{ github.repository }}/commits/main --jq .sha)
+          if [ "$head" != "${{ github.sha }}" ]; then echo "::notice::main ilerledi; yayını en son commit'in test çalışması yapacak."; echo "atla=1" >> "$GITHUB_OUTPUT"; fi
       - name: Easypanel'e yayın sinyali
+        if: steps.uc.outputs.atla != '1'
         env: { URL: "${{ secrets.EASYPANEL_DEPLOY_URL }}" }
         run: |
           if [ -z "$URL" ]; then echo "::warning::EASYPANEL_DEPLOY_URL tanımlı değil; testler geçti ama yayın tetiklenmedi."; exit 0; fi

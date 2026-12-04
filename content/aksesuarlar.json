@@ -9,13 +9,13 @@
   {
    "title": "Navbow / Navbow+ Batarya",
    "img": "Navbow_-_Navbow_Battery.png",
-   "desc": "Navbow ve Navbow+ için orijinal 10.670 mAh / 158 Wh yedek batarya. 60 dakikaya kadar çalışma, standart şarj cihazıyla yaklaşık 3,5 saatte şarj. 158 Wh bataryalar için havayolu onayı gerekebilir.",
+   "desc": "Navbow ve Navbow+ için orijinal 10.670 mAh / 158 Wh yedek batarya. 60 dakikaya kadar çalışma, standart şarj cihazıyla yaklaşık 3,5 saatte şarj. 158 Wh bataryalar için havayolu onayı gerekir.",
    "url": "https://www.sualtiscooter.com/sublue-navbow-yedek-aku-pmu25"
   },
   {
    "title": "Mix / MixPro Batarya",
    "img": "Mix_-_MixPro_Battery.png",
-   "desc": "Mix ve MixPro için 122 Wh yedek lityum-iyon batarya. 60 dakikaya kadar çalışma, hızlı şarj cihazıyla yaklaşık 2 saatte şarj.",
+   "desc": "Mix ve MixPro için 122 Wh yedek lityum-iyon batarya. MixPro'da 60, Mix'te 30 dakikaya kadar çalışma, hızlı şarj cihazıyla yaklaşık 2 saatte şarj.",
    "url": "https://www.sualtiscooter.com/sublue-whiteshark-mixpro-batarya-pmu7"
   },
   {
@@ -105,7 +105,7 @@
   {
    "title": "Kayıp Önleyici Güvenlik İpi",
    "img": "80421cfbee79414eb1fdb8e1b7a6a108.jpg",
-   "desc": "Hızlı açılan toka ile tek elle ayrılabilir. Mix, MixPro, Navbow, Navbow+ ve Vapor ile birlikte gelir; yedek veya ek olarak alınabilir.",
+   "desc": "Hızlı açılan toka ile tek elle ayrılabilir. Mix, MixPro, Navbow, Navbow+ ve VAPOR ile birlikte gelir; yedek veya ek olarak alınabilir.",
    "url": null
   }
  ],

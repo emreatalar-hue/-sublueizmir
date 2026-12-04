@@ -16,9 +16,9 @@
    "battery": "384,8 Wh ×2",
    "charge": "1,5 sa (hızlı, dahil)",
    "screen": "4,3\" LCD",
-   "app": "SublueGo · OTA · Oto. temizleme",
+   "app": "SublueGo · OTA · oto. temizleme",
    "camera": "Aksiyon kamerası (dahil)",
-   "airline": "—"
+   "airline": "Uçağa alınamaz (160 Wh üstü)"
   },
   {
    "slug": "vapor",
@@ -37,7 +37,7 @@
    "screen": "4,3\" LCD",
    "app": "SublueGo · OTA",
    "camera": "Aksiyon kamerası (dahil)",
-   "airline": "—"
+   "airline": "Uçağa alınamaz (160 Wh üstü)"
   },
   {
    "slug": "navbow-plus",
@@ -54,9 +54,9 @@
    "battery": "158 Wh",
    "charge": "2 sa (hızlı, dahil)",
    "screen": "OLED",
-   "app": "SublueGo · pusula, derinlik, sıcaklık",
+   "app": "SublueGo · oto. temizleme · pusula, derinlik, sıcaklık",
    "camera": "2 nokta (¼″)",
-   "airline": "Kabinde, onaylı*"
+   "airline": "Kabinde, havayolu onayıyla*"
   },
   {
    "slug": "navbow",
@@ -75,7 +75,7 @@
    "screen": "OLED",
    "app": "SublueGo · oto. temizleme",
    "camera": "2 nokta (¼″-20)",
-   "airline": "Kabinde, onaylı*"
+   "airline": "Kabinde, havayolu onayıyla*"
   },
   {
    "slug": "mixpro",
@@ -94,7 +94,7 @@
    "screen": "—",
    "app": "—",
    "camera": "Aksiyon kamerası + telefon tutucu",
-   "airline": "—"
+   "airline": "Kabinde, havayolu onayıyla*"
   },
   {
    "slug": "mix",
@@ -113,7 +113,7 @@
    "screen": "—",
    "app": "—",
    "camera": "Aksiyon kamerası",
-   "airline": "—"
+   "airline": "Kabinde, havayolu onayıyla*"
   },
   {
    "slug": "hagul-ez",
@@ -132,7 +132,7 @@
    "screen": "Çift LED",
    "app": "—",
    "camera": "—",
-   "airline": "—"
+   "airline": "Kabinde (100 Wh altı)"
   },
   {
    "slug": "swii",
@@ -151,7 +151,7 @@
    "screen": "Renkli durum ışıkları",
    "app": "SublueGo · çocuk kilidi · oto. temizleme",
    "camera": "—",
-   "airline": "—"
+   "airline": "98 Wh: kabinde; 158 Wh: onaylı*"
   }
  ],
  "pool": {
@@ -270,5 +270,5 @@
    ]
   ]
  },
- "guideHtml": "<div class=\"feats\">\n<div class=\"feat\"><h3>Tekne / yat sahibiyseniz</h3><p>Pump-jet itki, 10–12 km/sa hız ve 60 dakika süre ile <a href=\"urunler/vapor.html\">VAPOR</a> veya <a href=\"urunler/vapor-pro.html\">VAPOR Pro</a>. VAPOR Pro'da dört hız modu ve çift batarya var.</p></div>\n<div class=\"feat\"><h3>Dalış ve su altı çekimi</h3><p>Kamera montajı, 2 m/s hız ve havayolu uyumlu batarya ile <a href=\"urunler/navbow.html\">Navbow</a>; derinlik, pusula ve sıcaklık verisi ile derinlik alarmı için <a href=\"urunler/navbow-plus.html\">Navbow+</a>.</p></div>\n<div class=\"feat\"><h3>Aile ve tatil</h3><p>3,5 kg civarı hafif gövde ile <a href=\"urunler/mix.html\">Mix</a>; daha hızlı (1,8 m/s) ve daha uzun süreli (60 dk) <a href=\"urunler/mixpro.html\">MixPro</a>.</p></div>\n<div class=\"feat\"><h3>Çocuklar ve yeni başlayanlar</h3><p>Yüzme tahtası formunda <a href=\"urunler/swii.html\">Swii</a> veya iki hızlı, kolay kullanımlı <a href=\"urunler/hagul-ez.html\">Hagul EZ</a>.</p></div>\n<div class=\"feat\"><h3>Havuz sahipleri</h3><p>Büyük havuzlar ve tuzlu su için <a href=\"urunler/bn-pro.html\">BN Pro</a>; 200 m²'ye kadar havuzlar için <a href=\"urunler/bluenexus.html\">BlueNexus</a>.</p></div>\n<div class=\"feat\"><h3>Telefonla çekim</h3><p>Su altı fotoğraf ve 4K video için <a href=\"urunler/h1.html\">H1</a>; dalış verisi ve günlük isteyenler için <a href=\"urunler/h1-plus.html\">H1+</a>.</p></div>\n</div>"
+ "guideHtml": "<div class=\"feats\">\n<div class=\"feat\"><h3>Tekne / yat sahibiyseniz</h3><p>Pompa-jet (pump-jet) itki, 10–12 km/sa hız ve 60 dakika süre ile <a href=\"urunler/vapor.html\">VAPOR</a> veya <a href=\"urunler/vapor-pro.html\">VAPOR Pro</a>. VAPOR Pro'da dört hız modu ve çift batarya var.</p></div>\n<div class=\"feat\"><h3>Dalış ve su altı çekimi</h3><p>Kamera montajı, 2 m/s hız ve havayolu uyumlu batarya ile <a href=\"urunler/navbow.html\">Navbow</a>; derinlik, pusula ve sıcaklık verisi ile derinlik alarmı için <a href=\"urunler/navbow-plus.html\">Navbow+</a>.</p></div>\n<div class=\"feat\"><h3>Aile ve tatil</h3><p>3,5 kg civarı hafif gövde ile <a href=\"urunler/mix.html\">Mix</a>; daha hızlı (1,8 m/s) ve daha uzun süreli (60 dk) <a href=\"urunler/mixpro.html\">MixPro</a>.</p></div>\n<div class=\"feat\"><h3>Çocuklar ve yeni başlayanlar</h3><p>Yüzme tahtası formunda <a href=\"urunler/swii.html\">Swii</a> veya iki hızlı, kolay kullanımlı <a href=\"urunler/hagul-ez.html\">Hagul EZ</a>.</p></div>\n<div class=\"feat\"><h3>Havuz sahipleri</h3><p>Büyük havuzlar ve tuzlu su için <a href=\"urunler/bn-pro.html\">BN Pro</a>; 200 m²'ye kadar havuzlar için <a href=\"urunler/bluenexus.html\">BlueNexus</a>.</p></div>\n<div class=\"feat\"><h3>Telefonla çekim</h3><p>Su altı fotoğraf ve 4K video için <a href=\"urunler/h1.html\">H1</a>; dalış verisi ve günlük isteyenler için <a href=\"urunler/h1-plus.html\">H1+</a>.</p></div>\n</div>"
 }
