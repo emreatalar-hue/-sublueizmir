@@ -8,7 +8,7 @@ export const metadata = { title: { absolute: 'Sayfa bulunamadı | SUBLUE İzmir'
 export default function NotFound() {
   return (
     <Shell cat={liveCatalog()}>
-      <section className="wrap sec narrow" style={{ textAlign: 'center' }}>
+      <section className="wrap sec nf">
         <h1>Sayfa bulunamadı</h1><p className="lead">Aradığınız sayfa taşınmış veya kaldırılmış olabilir.</p>
         <div className="btns" style={{ justifyContent: 'center' }}><a className="btn" href="/">Ana Sayfaya Dön</a><a className="btn btn-wa" href={wa('Merhaba, sitede aradığımı bulamadım.')} {...ext}>WhatsApp&apos;tan Sorun</a></div>
       </section>

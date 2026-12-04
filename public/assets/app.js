@@ -185,9 +185,11 @@
   });
   document.addEventListener('keydown', function (ev) {
     if (ev.key !== 'Escape') return;
-    document.querySelectorAll('.dd').forEach(function (d) { if (ddShown(d)) { setDD(d, false); d.querySelector('.dd-btn').focus(); } });
+    document.querySelectorAll('.dd').forEach(function (d) { if (ddShown(d)) { var had = d.contains(document.activeElement); setDD(d, false); if (had) d.querySelector('.dd-btn').focus(); } });
     if (document.body.classList.contains('menu-open')) { setMenu(false); if (bg) bg.focus(); }
   });
+  // mobil menü: odak menüden çıkınca kapanır
+  if (navEl) navEl.addEventListener('focusout', function (e) { if (document.body.classList.contains('menu-open') && e.relatedTarget && !navEl.contains(e.relatedTarget) && e.relatedTarget !== bg) setMenu(false); });
   document.querySelectorAll('.nav a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); document.querySelectorAll('.dd').forEach(function (d) { setDD(d, false); }); }); });
 
   // --- E-posta (bot koruması)
@@ -376,7 +378,7 @@
   // --- Yapışkan satın al çubuğu
   var sb = document.querySelector('.sticky-buy'), buy = document.querySelector('.buy');
   if (sb && buy && 'IntersectionObserver' in window) {
-    new IntersectionObserver(function (es) { var on = !es[0].isIntersecting && es[0].boundingClientRect.top < 0; sb.classList.toggle('show', on); document.body.classList.toggle('sb-on', on); }).observe(buy);
+    new IntersectionObserver(function (es) { var on = !es[0].isIntersecting && es[0].boundingClientRect.top < 0; sb.classList.toggle('show', on); document.body.classList.toggle('sb-on', on); if (on) document.documentElement.style.setProperty('--sbh', sb.offsetHeight + 'px'); }).observe(buy);
   }
 })();
 

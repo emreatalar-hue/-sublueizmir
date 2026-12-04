@@ -27,7 +27,7 @@ export default function Iletisim() {
           </div>
           <div className="map blocked">
             <iframe className="consent-frame" title={`Harita: ${CONTACT.adres}`} data-src={`https://www.google.com/maps?q=${MAPQ}&output=embed`} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
-            <div className="map-off">Haritayı görmek için <button type="button" className="ck-open">çerez tercihlerinden</button> harici içeriklere izin verin.</div>
+            <div className="map-off"><p>Haritayı görmek için <button type="button" className="ck-open">çerez tercihlerinden</button> harici içeriklere izin verin.</p></div>
             <a className="map-fb" href={mapsLink} {...ext}><b>📍 {CONTACT.adres}</b><span>Haritada açmak için dokunun</span></a>
           </div>
         </div>

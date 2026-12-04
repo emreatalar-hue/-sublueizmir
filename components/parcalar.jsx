@@ -324,7 +324,7 @@ export function GuideCard({ g }) {
 }
 
 const DIL = { en: 'İngilizce', de: 'Almanca', fr: 'Fransızca', es: 'İspanyolca', it: 'İtalyanca', ru: 'Rusça', ar: 'Arapça', nl: 'Felemenkçe', pl: 'Lehçe' };
-const Stars = ({ n }) => <span className="ystar" aria-label={`5 üzerinden ${n}`}>{'★★★★★'.slice(0, n)}<i>{'★★★★★'.slice(n)}</i></span>;
+const Stars = ({ n }) => <span className="ystar" role="img" aria-label={`5 üzerinden ${n}`}>{'★★★★★'.slice(0, n)}<i>{'★★★★★'.slice(n)}</i></span>;
 
 /**
  * Gerçek kullanıcı yorumları (content/yorumlar.json). Her yorum kaynağına bağlantı verir.

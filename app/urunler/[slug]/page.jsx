@@ -63,13 +63,11 @@ export default async function Urun({ params }) {
 
   return (
     <Shell cat={cat} waMsg={`Merhaba, ${p.name} hakkında bilgi almak istiyorum.`}>
-      <div className="wrap crumbs"><a href="/">Ana Sayfa</a> › <a href={catPage(p.cat)}>{catPageName(p.cat)}</a> › {short(p)}</div>
+      <nav className="wrap crumbs" aria-label="Konum"><a href="/">Ana Sayfa</a> › <a href={catPage(p.cat)}>{catPageName(p.cat)}</a> › {short(p)}</nav>
       <section className="wrap phead">
         <small>{CATN[p.cat]}</small><h1>{p.name}</h1><p className="tag">{p.tagline}</p><p className="pint">{p.intro}</p>
         <div className="badges">
           <span className={`bdg ${ins ? 'in' : 'out'}`}>{ins ? '● Stokta' : '● Stokta yok'}</span>
-          {ins && <span className="bdg dl"><Truck /> Hafta içi 14.00&apos;e kadar verilen siparişler aynı gün kargoda</span>}
-          {ins && <span className="bdg dl"><Pin /> {DISTRICTS}</span>}
           <span className="bdg"><Shield /> Garanti belgeli · 2 yıl yasal garanti</span>
         </div>
       </section>
