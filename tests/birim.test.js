@@ -58,7 +58,8 @@ test('yeni SUBLUE ürünü/rengi tespit edilir, e-posta günde 1 kez', async () 
   const sent = []; const svc = mkSvc(tmp(), both(f), { mailer: { send: async (s, t) => { sent.push(t); } } });
   await svc.refresh(); await svc.refresh();
   assert.match(svc.report(), /pmu106 — Sublue Vapor Su Altı Deniz Scooter BEYAZ/);
-  assert.strictEqual(sent.filter((t) => /yeni renk/.test(t)).length, 1);
+  assert.strictEqual(sent.filter((t) => /renk\/paket/.test(t)).length, 1);
+  assert.strictEqual(svc.cached().extra.pmu106.title, 'Sublue Vapor Su Altı Deniz Scooter BEYAZ', 'yeni ürün sitede kullanılmak üzere saklanır');
   assert.ok(!/Başka Marka/.test(svc.report()));
 });
 
