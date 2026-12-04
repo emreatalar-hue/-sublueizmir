@@ -73,11 +73,11 @@ test('www adresi tek adrese yönlenir', async () => {
 
 test('/api/fiyat: JSON, .php uyumluluğu, yetki, durum raporu, yenile', async () => {
   let r = await req('/api/fiyat.php'); assert.strictEqual(r.status, 200);
-  const j = await r.json(); assert.strictEqual(Object.keys(j.items).length, 16); assert.strictEqual(j.items.pmu104.stock, true);
+  const j = await r.json(); assert.strictEqual(Object.keys(j.items).length, 17); assert.strictEqual(j.items.pmu104.stock, true);
   assert.match(r.headers.get('cache-control'), /max-age=300/);
   assert.strictEqual((await req('/api/fiyat?durum=yanlis')).status, 403);
   assert.strictEqual((await req('/api/fiyat?yenile=yanlis')).status, 403);
-  r = await req('/api/fiyat?durum=' + KEY); assert.match(await r.text(), /Ürün sayısı {12}: 16 \/ 16/);
+  r = await req('/api/fiyat?durum=' + KEY); assert.match(await r.text(), /Ürün sayısı {12}: 17 \/ 17/);
   const before = H.revalidateCalls.length;
   r = await req('/api/fiyat?yenile=' + KEY); assert.strictEqual(r.status, 200);
   assert.strictEqual(H.revalidateCalls.length, before + 1, 'yenile sonrası sayfalar da tazelenmeli');

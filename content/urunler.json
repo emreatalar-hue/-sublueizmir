@@ -1056,13 +1056,22 @@
      "swatch": "#c7d92b"
     },
     {
-     "name": "Navbow ve Yedek Akü Paketi",
+     "name": "Alev Kırmızı ve Yedek Akü Paketi",
      "url": "https://www.sualtiscooter.com/sublue-navbow-su-alti-sea-scooter-yedek-aku-pmu101",
      "pmu": "pmu101",
      "price": 95725.15,
      "listPrice": null,
      "inStock": true,
      "swatch": "linear-gradient(135deg,#f26a1b 50%,#9aa0a6 50%)"
+    },
+    {
+     "name": "Aktif Yeşil ve Yedek Akü Paketi",
+     "url": "https://www.sualtiscooter.com/sublue-navbow-su-alti-sea-scooter-yesil-yedek-aku-seti-pmu109",
+     "pmu": "pmu109",
+     "price": 95976.73,
+     "listPrice": null,
+     "inStock": true,
+     "swatch": "linear-gradient(135deg,#c7d92b 50%,#9aa0a6 50%)"
     }
    ],
    "faq": [

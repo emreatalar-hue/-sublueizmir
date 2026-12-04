@@ -28,7 +28,7 @@ test('besleme ayrıştırma: CDATA, varlık kodları, yorumlar', () => {
 test('normal: 16/16 ürün, liste fiyatı, adet, link', async () => {
   const r = await mkSvc(tmp(), both(feeds())).refresh();
   assert.strictEqual(r.status, 200); assert.strictEqual(r.body.fresh, true);
-  assert.strictEqual(Object.keys(r.body.items).length, 16);
+  assert.strictEqual(Object.keys(r.body.items).length, 17);
   assert.deepStrictEqual(r.body.items.pmu4, { price: 194523, list: 205638.6, stock: true, qty: 2, url: B + '/sublue-vapor-su-alti-deniz-scooter-pmu4' });
   assert.deepStrictEqual(r.body.items.pmu104, { price: 200080.8, list: 206750.16, stock: true, qty: 1, url: B + '/sublue-vapor-su-alti-deniz-scooter-mavi-pmu104' });
   assert.strictEqual(r.body.items.pmu99.list, null);
@@ -37,7 +37,7 @@ test('normal: 16/16 ürün, liste fiyatı, adet, link', async () => {
 test('local_inventory çökerse merchant2 ile devam', async () => {
   const svc = mkSvc(tmp(), { '/xml-cikti/google_merchant2': feeds().m2 });
   const r = await svc.refresh();
-  assert.strictEqual(r.body.fresh, true); assert.strictEqual(Object.keys(r.body.items).length, 16);
+  assert.strictEqual(r.body.fresh, true); assert.strictEqual(Object.keys(r.body.items).length, 17);
   assert.strictEqual(r.body.items.pmu4.qty, null);
   assert.match(svc.report(), /google_local_inventory okunamadı/);
 });
@@ -80,7 +80,7 @@ test('beslemeler yoksa ürün sayfasından okunur', async () => {
   const page = (price, stock) => `<html><meta property="product:price:amount" content="${price}" />${'x'.repeat(300)}${stock ? '<a id="sepete_ekle_buton">' : '<div class="urun_stok_yok">'}</html>`;
   const map = {}; for (const [id, u] of Object.entries(URLS)) map[u.replace(B, '')] = page(1000 + Number(id.slice(3)), id !== 'pmu98');
   const r = await mkSvc(tmp(), map).refresh();
-  assert.strictEqual(Object.keys(r.body.items).length, 16);
+  assert.strictEqual(Object.keys(r.body.items).length, 17);
   assert.strictEqual(r.body.items.pmu98.stock, false); assert.strictEqual(r.body.items.pmu4.price, 1004);
 });
 
@@ -222,4 +222,26 @@ test('kırık görsel sitede gizlenir, kart ilk sağlam fotoğrafa düşer', asy
   assert.deepStrictEqual(c.PM.vapor.imgs, kalan);
   assert.strictEqual(c.PM.vapor.card, isLocal(v.card) ? v.card : kalan[0]);
   assert.strictEqual(catalog(null).PM.vapor.imgs.length, v.imgs.length, 'kırık yoksa dokunulmaz');
+});
+
+test('beslemeye yeni eklenen SUBLUE renk/paketi ilgili ürüne otomatik eklenir, tek başına aksesuar eklenmez', async () => {
+  const { autoVariants, catalog } = await import('../lib/site.js');
+  const u = (s) => 'https://www.sualtiscooter.com/' + s;
+  const extra = {
+    pmu901: { title: 'Sublue Navbow Su Altı Sea Scooter MAVİ + Yedek Akü Seti', price: 96000, stock: true, url: u('navbow-mavi-set-pmu901') },
+    pmu902: { title: 'Sublue Navbow+ Su Altı Sea Scooter', price: 99000, stock: true, url: u('navbow-plus-pmu902') },
+    pmu903: { title: 'Sublue Navbow+ Yedek Akü', price: 25000, stock: true, url: u('navbow-plus-aku-pmu903') },
+    pmu904: { title: 'Sublue Vapor Pro Su Altı Deniz Scooter', price: 250000, stock: false, url: u('vapor-pro-pmu904') },
+    pmu905: { title: 'Sublue WhiteShark Mix Pembe Su Altı Deniz Scooter', price: 40000, stock: true, url: u('mix-pembe-pmu905') },
+    pmu906: { title: 'Sublue Navbow Su Altı Scooter', price: 70000, stock: true, url: 'https://kotu.example/pmu906' },
+  };
+  const a = autoVariants(extra);
+  assert.deepStrictEqual(a.navbow.map((v) => [v.pmu, v.n]), [['pmu901', 'Mavi + Yedek Akü Seti']]);
+  assert.deepStrictEqual(a['navbow-plus'].map((v) => v.pmu), ['pmu902'], 'Navbow+ ayrı ürün; yedek akü aksesuar sayılmaz');
+  assert.deepStrictEqual(a['vapor-pro'].map((v) => v.pmu), ['pmu904']);
+  assert.deepStrictEqual(a.mix.map((v) => v.n), ['Pembe']);
+  assert.ok(!Object.values(a).flat().some((v) => v.pmu === 'pmu906'), 'başka alan adındaki bağlantı alınmaz');
+  const c = catalog({ updated: 'x', items: {}, extra });
+  assert.ok(c.VARIANTS['navbow-plus'] && c.isIn(c.PM['navbow-plus']), 'variantı olmayan ürün beslemede çıkınca satın alınabilir olur');
+  assert.ok(c.VARIANTS.navbow.some((v) => v.pmu === 'pmu901'));
 });
