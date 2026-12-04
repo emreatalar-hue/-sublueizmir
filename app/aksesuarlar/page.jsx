@@ -24,7 +24,7 @@ export default function Aksesuarlar() {
                 {pm in cat.accPrice && <p className="acc-price"><span data-acc-pmu={pm}>{tl(cat.accPrice[pm])}</span> <small>KDV dahil</small></p>}
                 <p>{a.desc}</p>
                 {a.url && cat.accStock[pm] !== false ? (
-                  <><div className="stock in">● Stokta</div><p className="dl-s"><Truck /> Türkiye&apos;nin her yerine aynı gün kargo</p><a className="btn sm" href={a.url} {...ext}>Satın Al</a></>
+                  <><div className="stock in">● Stokta</div><p className="dl-s"><Truck /> Hafta içi 14.00&apos;e kadar verilen siparişler aynı gün kargoda</p><a className="btn sm" href={a.url} {...ext}>Satın Al</a></>
                 ) : (
                   <><div className="stock out">● Stokta yok</div><p className="dl-s">{OOS_TXT}</p><a className="btn sm btn-wa" href={wa('Merhaba, ' + a.title + ' için talepte bulunmak istiyorum.')} {...ext}>Talep Et</a></>
                 )}

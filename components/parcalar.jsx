@@ -94,6 +94,7 @@ export function Shell({ cat, waMsg = 'Merhaba, SUBLUE ürünleri hakkında bilgi
         </div>
         <div className="wrap legal">
           <p><b>Bu site Sublue Türkiye Dağıtıcısı Erke Marine&apos;nin İzmir bayisi Batı Teknoloji Elektronik Ticaret Limited Şirketi tarafından işletilmektedir.</b></p>
+          <p className="kunye">Ünvan: {CONTACT.unvan} · Vergi Dairesi: {CONTACT.vergi_dairesi} · VKN: {CONTACT.vkn}{CONTACT.mersis ? <> · MERSİS: {CONTACT.mersis}</> : null}{CONTACT.etbis ? ' · ETBİS\'e kayıtlıdır' : ''} · Adres: {CONTACT.adres}</p>
           <p>SUBLUE ve ilgili ürün adları SUBLUE&apos;nun markalarıdır. Online satışlar sualtiscooter.com üzerinden gerçekleştirilir. © 2027 sublueizmir.com</p>
         </div>
         <button type="button" className="totop" aria-label="Yukarı çık">↑</button>
@@ -120,7 +121,7 @@ export function Shell({ cat, waMsg = 'Merhaba, SUBLUE ürünleri hakkında bilgi
 export function Trust({ stok = true }) {
   return (
     <ul className="trust">
-      {stok && <li><Truck /><span>Türkiye&apos;nin her yerine aynı gün kargo</span></li>}
+      {stok && <li><Truck /><span>Hafta içi 14.00&apos;e kadar verilen siparişler aynı gün kargoda</span></li>}
       {stok && <li><Pin /><span>{DISTRICTS}</span></li>}
       <li><Shield /><span>Garanti belgeli · 2 yıl yasal garanti</span></li>
     </ul>

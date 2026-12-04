@@ -1,0 +1,42 @@
+# Sitede kullanılan dış görselleri (sublue.fr, sublue.cn, Shopify CDN…) kendi sunucumuza alır: public/img/*.webp
+# İçerik değişince (otomatik görevler yeni görsel ekleyince) ve haftada bir çalışır; yalnızca eksik görseller indirilir.
+name: Görseller
+
+on:
+  push:
+    branches: [main]
+    paths: ['content/**', 'scripts/gorselleri-cek.mjs']
+  schedule:
+    - cron: '20 3 * * 1'   # her pazartesi 06:20 (İstanbul)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gorseller
+  cancel-in-progress: false
+
+jobs:
+  cek:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: sharp kur (yalnızca bu iş için)
+        run: npm install --no-save --prefix /tmp/arac sharp@0.34
+      - name: Görselleri indir ve boyutlandır
+        run: NODE_PATH=/tmp/arac/node_modules node scripts/gorselleri-cek.mjs
+      - name: Değişiklik varsa kaydet ve yayınla
+        env:
+          URL: ${{ secrets.EASYPANEL_DEPLOY_URL }}
+        run: |
+          git add public/img
+          if git diff --cached --quiet; then echo "Yeni görsel yok."; exit 0; fi
+          git config user.name "sublueizmir-bot"
+          git config user.email "bot@sublueizmir.com"
+          git commit -m "Görseller kendi sunucumuza alındı"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
+          if [ -n "$URL" ]; then curl -fsS -X POST --max-time 60 "$URL" -o /dev/null && echo "Easypanel yayını başlattı."; fi

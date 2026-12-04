@@ -39,8 +39,8 @@ img{max-width:100%;display:block}
 .more{display:inline-block;margin-top:10px;color:var(--sea);font-weight:600;font-size:14px}
 .pill{font-size:11px;text-transform:uppercase;letter-spacing:.08em;background:var(--bg);color:var(--mut);padding:3px 9px;border-radius:20px}
 .pill.on{background:#fdeee2;color:var(--acc)}
-.btn{display:inline-block;background:var(--acc);color:#fff;padding:13px 30px;border-radius:30px;font-weight:700;letter-spacing:.03em;transition:.2s}
-.btn:hover{background:#c95d10}
+.btn{display:inline-block;background:#c2570c;color:#fff;padding:13px 30px;border-radius:30px;font-weight:700;letter-spacing:.03em;transition:.2s}
+.btn:hover{background:#a8480a}
 .btn-alt{background:var(--sea)}.btn-alt:hover{background:#073a6a}
 .btn.sm{padding:9px 20px;font-size:14px}
 .crumbs{font-size:13px;color:var(--mut);padding-top:20px}.crumbs a:hover{color:var(--acc)}
@@ -91,17 +91,17 @@ img{max-width:100%;display:block}
 }
 .topbar{background:#06101a;color:#9fb0c1;font-size:13px;padding:6px 0}.topbar a{color:#7ee2a8;font-weight:600}
 .btns{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.btn-wa{background:#1fa855}.btn-wa:hover{background:#178a45}
+.btn-wa{background:#15803d}.btn-wa:hover{background:#116a32}
 .intro-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
 .why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding-top:28px;padding-bottom:0}
 .why div{border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}.why b{display:block;font-size:18px}.why span{font-size:13px;color:var(--mut)}
-.wa-box{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;background:linear-gradient(135deg,#0f7a3e,#1fa855);color:#fff;border-radius:20px;padding:32px}
+.wa-box{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;background:linear-gradient(135deg,#0f7a3e,#15803d);color:#fff;border-radius:20px;padding:32px}
 .wa-l{display:flex;gap:18px;align-items:flex-start}.wa-ic{flex:none;width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center}
 .wa-box h2{font-size:26px;margin-bottom:6px}.wa-box p{opacity:.92}.wa-num{font-weight:700;margin-top:8px}
 .wa-r{display:flex;flex-wrap:wrap;gap:8px}.wa-chip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:20px;font-size:14px}.wa-chip:hover{background:rgba(255,255,255,.3)}
 .wa-r .btn-wa{background:#fff;color:#0f7a3e;margin-top:6px}
-.wa-float{position:fixed;right:18px;bottom:18px;z-index:80;display:flex;align-items:center;gap:8px;background:#1fa855;color:#fff;border-radius:40px;padding:12px 18px 12px 14px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-.wa-float:hover{background:#178a45}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:80;display:flex;align-items:center;gap:8px;background:#15803d;color:#fff;border-radius:40px;padding:12px 18px 12px 14px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.wa-float:hover{background:#116a32}
 .scroll{overflow-x:auto}
 .cmp{width:100%;border-collapse:collapse;min-width:760px}.cmp th,.cmp td{padding:12px 10px;border-bottom:1px solid var(--line);text-align:left;font-size:14px;white-space:nowrap}
 .cmp thead th{background:var(--bg);color:var(--mut)}.cmp td a{color:var(--sea);font-weight:700}
@@ -441,3 +441,11 @@ dl.gloss dt{font-weight:800;padding-right:16px}
 /* v14 — ana sayfa aksesuar bölümü ortalı */
 .acc-cta{text-align:center}.acc-cta .lead{margin-left:auto;margin-right:auto}
 @media(max-width:860px){.ftr .legal{padding-bottom:96px}}
+/* Okunabilirlik (WCAG AA 4.5:1): turuncu/yeşil düğme zeminleri ve küçük renkli yazılar bir ton koyu; marka turuncusu süslemelerde kalır */
+.pdisc{background:#c2570c}
+.gc-c,.phead small,.info small,.pill.on{color:#b45309}
+.plp,.vc.vx span{color:#6b7782}
+.stock.in,.cmp .in,.cmp2 .in,.bdg.in,.f-card em.in,.srch-res em.in{color:#167a3f}
+.vprice small{color:#5b6b7c}
+.ig-box{background:linear-gradient(120deg,#c2570c,#c1205f 50%,#8134af)}.ig-box p{opacity:1}
+.kunye{font-size:12px;opacity:.8}

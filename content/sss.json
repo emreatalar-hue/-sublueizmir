@@ -35,11 +35,11 @@
     },
     {
      "q": "Kargo ne kadar sürer?",
-     "a": "Türkiye'nin her yerine aynı gün kargo yapılır. Siparişiniz aynı gün kargoya teslim edilir; teslim süresi bulunduğunuz şehre ve kargo firmasına göre değişir."
+     "a": "Hafta içi saat 14.00'e kadar verilen siparişler aynı gün kargoya teslim edilir; daha sonra verilen siparişler bir sonraki iş günü kargolanır. Türkiye'nin her yerine gönderim yapılır; teslim süresi bulunduğunuz şehre ve kargo firmasına göre değişir."
     },
     {
      "q": "İzmir'de aynı gün teslimat var mı?",
-     "a": "Evet. İzmir Bornova, Bayraklı, Karşıyaka, Çiğli, Konak ve Buca'ya aynı gün teslimat yapılır. Diğer ilçeler için WhatsApp'tan bize yazabilirsiniz."
+     "a": "Evet. İzmir Bornova, Bayraklı, Karşıyaka, Çiğli, Konak ve Buca'ya hafta içi 14.00'e kadar verilen siparişlerde aynı gün teslimat yapılır. Diğer ilçeler için WhatsApp'tan bize yazabilirsiniz."
     },
     {
      "q": "Ürün stokta yoksa ne yapmalıyım?",
