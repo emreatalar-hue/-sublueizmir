@@ -552,3 +552,7 @@ body.sb-on .wa-float,body.sb-on .totop{bottom:calc(var(--sbh,70px) + 12px)}
 @media(min-width:601px) and (max-width:860px){.hero{grid-template-columns:1fr 1fr}.slide{min-height:30vh}}
 /* mobil üst bar: Instagram bağlantısı alt bilgide zaten var */
 @media(max-width:600px){.topbar .tb-ig{display:none}}
+
+/* kategori sayfası güncel fiyat tablosu */
+.tbl-wrap{overflow-x:auto}.ptab{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0 10px}.ptab th,.ptab td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.ptab thead th{font-size:13px;color:var(--mut);border-bottom:2px solid var(--line)}.ptab tbody th a{color:var(--sea);font-weight:700}
+.muted{color:var(--mut)}

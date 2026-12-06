@@ -1,7 +1,8 @@
 // Kategori ve yerel açılış sayfaları: /su-alti-scooter, /havuz-robotu, /su-alti-goruntuleme, /izmir-su-alti-scooter
 // Metinler content/kategoriler.json'dan gelir; ürün listesi canlı fiyat/stokla gösterilir.
 import { notFound } from 'next/navigation';
-import { CATEGORIES, GUIDES, KPAGES, SITE, cleanLinks, wa, ogImage } from '@/lib/site';
+import { CATEGORIES, CATN, GUIDES, KPAGES, SITE, cleanLinks, wa, ogImage } from '@/lib/site';
+import { tl } from '@/lib/util';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, Card, GuideCard, JsonLd, ext } from '@/components/parcalar';
@@ -57,6 +58,29 @@ export default async function Kategori({ params }) {
           <div className="grid">{ps.map((p) => <Card key={p.slug} p={p} cat={cat} />)}</div>
         </section>
       ))}
+      {k.priceH2 && shown.length > 0 && (
+        // canlı fiyat listesi: sualtiscooter.com beslemesinden (30 dk'da bir), elle yazılmış fiyat yok
+        <section className="wrap sec narrow ksec" id="fiyatlar">
+          <h2>{k.priceH2}</h2>
+          <div className="tbl-wrap"><table className="ptab">
+            <thead><tr><th scope="col">Model</th><th scope="col">Sınıf</th><th scope="col">Güncel fiyat</th><th scope="col">Durum</th></tr></thead>
+            <tbody>{shown.map((p) => {
+              const vs = cat.VARIANTS[p.slug] || [];
+              const ps = vs.map((v) => v.p).filter((x) => x > 0);
+              const ins = cat.isIn(p);
+              return (
+                <tr key={p.slug}>
+                  <th scope="row"><a href={`/urunler/${p.slug}`}>{p.name}</a></th>
+                  <td>{CATN[p.cat]}</td>
+                  <td>{ps.length ? <>{new Set(ps).size > 1 ? `${tl(Math.min(...ps))}'den başlayan` : tl(ps[0])}</> : 'Bize sorun'}</td>
+                  <td>{ins ? 'Stokta' : 'Stokta yok · talep edin'}</td>
+                </tr>
+              );
+            })}</tbody>
+          </table></div>
+          <p className="muted"><small>Fiyatlar KDV dahildir ve sualtiscooter.com mağazasından otomatik alınır (son güncelleme: {cat.priceDate}). Satın alma sırasında mağazadaki fiyat geçerlidir.</small></p>
+        </section>
+      )}
       {(k.sections || []).map((s) => (
         <section key={s.id} className="wrap sec narrow ksec" id={s.id}>
           <h2>{s.h2}</h2>

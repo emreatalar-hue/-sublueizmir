@@ -91,7 +91,8 @@
      "q": "Garanti ve servis nasıl işliyor?",
      "a": "Ürünler garanti belgeli, 2 yıl yasal garanti ile satılır; servis Erke Marine üzerinden yürütülür. Sorun yaşarsanız önce WhatsApp'tan bize kısa bir video gönderin; servis gerekirse kayıt Erke Marine üzerinden açılır."
     }
-   ]
+   ],
+   "priceH2": "Su altı scooter (deniz scooter) fiyatları"
   },
   {
    "slug": "havuz-robotu",
@@ -170,7 +171,8 @@
      "q": "Robot varken kimyasal kullanmaya gerek var mı?",
      "a": "Evet. Robot fiziksel temizliği yapar; pH, klor ve alkalinite dengesini ayrıca ölçüp düzeltmeniz gerekir."
     }
-   ]
+   ],
+   "priceH2": "Kablosuz havuz temizleme robotu fiyatları"
   },
   {
    "slug": "su-alti-goruntuleme",
@@ -255,7 +257,8 @@
      "q": "Her telefonla uyumlu mu?",
      "a": "Hayır, uyumluluk telefon modeline bağlıdır. Satın almadan önce telefon modelinizi bize iletin, kontrol edelim."
     }
-   ]
+   ],
+   "priceH2": "Su geçirmez telefon kılıfı fiyatları"
   },
   {
    "slug": "izmir-su-alti-scooter",

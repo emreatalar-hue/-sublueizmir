@@ -24,6 +24,7 @@ Rakipler: Akakçe, Cimri ve Epey kategori/karşılaştırma sayfaları; MediaMar
 - 2026-12-04: Başlıklara ve açıklamalara "deniz scooter" / "sea scooter" / "kablosuz havuz temizleme robotu" / "su altı kılıfı" eklendi (ana sayfa, ürünler, kategori sayfaları); /su-alti-scooter'a "aynı şey mi?" sorusu.
 
 - 2026-12-05: Site Google'da henüz görünmüyor (yayın + Search Console bekliyor). "sea scooter nasıl kullanılır" için Türkçe sonuç yok → güvenli kullanım rehberinin başlık/açıklaması bu aramaya göre; "deniz scooter İzmir" için yerel rakip yok → İzmir sayfası başlığına "deniz scooter".
+- 2026-12-06: Hâlâ indekste değil. "deniz scooter fiyatları"nda Teknosa, Akakçe, MediaMarkt, Epey fiyat listeleri üstte → kategori sayfalarına beslemeden canlı "güncel fiyat" tablosu (#fiyatlar).
 
 ## Günlük rutin (her gün 10.00 raporu)
 
