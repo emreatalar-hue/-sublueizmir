@@ -25,6 +25,7 @@ Rakipler: Akakçe, Cimri ve Epey kategori/karşılaştırma sayfaları; MediaMar
 
 - 2026-12-05: Site Google'da henüz görünmüyor (yayın + Search Console bekliyor). "sea scooter nasıl kullanılır" için Türkçe sonuç yok → güvenli kullanım rehberinin başlık/açıklaması bu aramaya göre; "deniz scooter İzmir" için yerel rakip yok → İzmir sayfası başlığına "deniz scooter".
 - 2026-12-06: Hâlâ indekste değil. "deniz scooter fiyatları"nda Teknosa, Akakçe, MediaMarkt, Epey fiyat listeleri üstte → kategori sayfalarına beslemeden canlı "güncel fiyat" tablosu (#fiyatlar).
+- 2026-12-06: Yeni rehber "Sea scooter nereden alınır? Güvenli alışveriş rehberi" (sualtiscooter.com ürün, sözleşme, arıza/iade ve KVKK sayfalarına bağlantılı).
 
 ## Günlük rutin (her gün 10.00 raporu)
 
