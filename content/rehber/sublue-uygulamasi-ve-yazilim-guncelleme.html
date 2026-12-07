@@ -1,0 +1,94 @@
+<!--
+{
+ "title": "SUBLUE uygulaması: SublueGo kurulumu ve yazılım (OTA) güncellemesi rehberi",
+ "desc": "SublueGo ve SUBLUE ROBOT uygulamaları hangi ürünlerle çalışır, cihaz nasıl eşleştirilir, yazılım güncellemesi nasıl yapılır? Resmi kılavuzlara göre adım adım.",
+ "cat": "teknik",
+ "mins": 6,
+ "img": "https://cdn.shopify.com/s/files/1/0036/9203/6214/files/2021-10-25-13-24-24-26-CanonEOSR6.jpg?width=1600",
+ "related": [
+  "navbow",
+  "navbow-plus",
+  "vapor-pro",
+  "swii"
+ ],
+ "date": "2026-12-07"
+}
+-->
+<p class="lede">SUBLUE'nun scooter'larının, telefon kılıflarının ve havuz robotlarının bir kısmı akıllı telefon uygulamasıyla çalışır. Uygulama; güvenlik kilidi, otomatik temizleme ve hız ayarı gibi işlevlerin yanında cihazın yazılımını (firmware) güncellemenin de yoludur. Bu rehberde hangi ürünün hangi uygulamayı kullandığını, ilk eşleştirmeyi ve güncellemeyi adım adım anlatıyoruz. Bilgiler SUBLUE'nun resmi kullanım kılavuzlarından ve uygulama mağazalarındaki resmi uygulama sayfalarından alınmıştır.</p>
+
+<h2><span id="hangi-uygulama"></span>Hangi ürün hangi uygulamayı kullanır?</h2>
+<p>SUBLUE'nun iki ayrı uygulaması vardır. Scooter'lar ve telefon kılıfları Bluetooth ile <b>SublueGo</b> uygulamasına bağlanır. Havuz robotları ise ev ağınız üzerinden, Wi-Fi ile <b>SUBLUE ROBOT</b> uygulamasıyla yönetilir. İki uygulamanın da geliştiricisi SUBLUE'nun kendisidir (Sublue Underwater AI Co., Ltd).</p>
+<table>
+ <tr><th>Ürün</th><th>Uygulama</th><th>Uygulamada öne çıkanlar</th></tr>
+ <tr><td><a href="../urunler/vapor-pro.html">VAPOR Pro</a></td><td>SublueGo</td><td>Ayarlar, kullanım verileri, OTA yazılım güncellemesi, otomatik temizleme</td></tr>
+ <tr><td><a href="../urunler/vapor.html">VAPOR</a></td><td>SublueGo</td><td>Ayarlar, kullanım verileri, OTA yazılım güncellemesi, derinlik uyarısı ayarı</td></tr>
+ <tr><td><a href="../urunler/navbow.html">Navbow</a></td><td>SublueGo</td><td>Güvenlik kilidi, otomatik temizleme, kendi kendini test, tek el kullanım modu, yazılım güncellemesi</td></tr>
+ <tr><td><a href="../urunler/navbow-plus.html">Navbow+</a></td><td>SublueGo</td><td>Ayarlar, otomatik temizleme, yazılım güncellemesi; pusula, derinlik ve sıcaklık verilerinin kaydı</td></tr>
+ <tr><td><a href="../urunler/swii.html">Swii</a></td><td>SublueGo</td><td>Hız kontrolü, çocuk kilidi, ışık ayarları, kendi kendini temizleme</td></tr>
+ <tr><td><a href="../urunler/h1.html">H1</a> ve <a href="../urunler/h1-plus.html">H1+</a></td><td>SublueGo</td><td>Kamera kontrolü, AI renk düzeltme; H1+'ta dalış günlüğü</td></tr>
+ <tr><td><a href="../urunler/bn-pro.html">BN Pro</a> ve <a href="../urunler/bluenexus.html">BlueNexus</a></td><td>SUBLUE ROBOT</td><td>Wi-Fi ile uzaktan kontrol, OTA güncelleme; BN Pro'da temizlik haritası, zamanlama, bildirimler ve temizlik kayıtları</td></tr>
+</table>
+<p>WhiteShark Mix, MixPro ve Hagul EZ'nin ürün bilgilerinde bir uygulama bağlantısı yer almaz. Uygulama sizin için önemli bir ölçütse model seçerken bunu hesaba katın; modellerin genel karşılaştırması için <a href="model-secim-rehberi.html">model seçim rehberimize</a> bakabilirsiniz.</p>
+
+<h2><span id="kurulum"></span>SublueGo'yu indirme ve ilk eşleştirme</h2>
+<p>SublueGo, iPhone'da App Store'dan, Android telefonlarda Google Play'den "SublueGo" aranarak indirilir; kılavuzlardaki ve kutudaki QR kodu da sizi indirme sayfasına götürür. App Store'daki güncel sayfaya göre uygulama iOS 15.0 veya üstünü gerektirir. Eski basım kılavuzlarda daha düşük sistem sürümleri yazabilir; telefonunuzun uyumlu olup olmadığını uygulama mağazasındaki güncel sayfadan kontrol etmeniz en doğrusudur.</p>
+<p>Navbow'un resmi SublueGo kullanım kılavuzu ilk bağlantıyı şu sırayla anlatır:</p>
+<ol class="nums">
+ <li>Telefonunuzda Bluetooth'u açın.</li>
+ <li>Scooter'ı tam şarj edin ve açın.</li>
+ <li>Uygulamada satın aldığınız modeli cihaz listesinden seçin ve "Add Device" (cihaz ekle) adımına geçin.</li>
+ <li>QR kod simgesine dokunup cihazın üzerindeki QR kodu okutun, ardından devam edin.</li>
+ <li>Cihazınıza bir ad verin. Birden fazla SUBLUE ürününüz varsa sonrakileri sağ üstteki menüden "Add a device" ile eklersiniz.</li>
+</ol>
+<p>App Store'daki uygulama açıklaması, QR kod yerine cihazın Bluetooth adını aratarak da bağlanabileceğinizi belirtir. Bu, cihaz üzerindeki etiketin okunamadığı durumlarda işinize yarar.</p>
+<div class="tip"><b>İpucu:</b> İlk eşleştirmeyi suya girmeden önce, evde ve cihaz tam şarjlıyken yapın. Tekne ya da plaj kenarında ayarlarla uğraşmak yerine, kullanım günü yalnızca suya odaklanırsınız.</div>
+
+<h2><span id="islevler"></span>Uygulamadan neler yapılabilir?</h2>
+<p>İşlevler modele göre değişir. Navbow kılavuzu, kontrol ekranındaki başlıca işlevleri şöyle sıralar:</p>
+<ul class="ticks">
+ <li><b>Güvenlik kilidi:</b> Çocukların gözetimsiz kullanımını ya da yanlışlıkla çalıştırmayı önler. Kilit devredeyken cihaz açılır ama motor çalıştırılamaz. App Store açıklaması, taşıma ve kargoya verme sırasında da bu kilidin kullanılmasını önerir.</li>
+ <li><b>Otomatik temizleme:</b> Pervaneyi derinlemesine temizlemek içindir ve 3 dakika sonra kendiliğinden durur. Kılavuz, bu sırada üzerinize su sıçrayabileceği konusunda uyarır.</li>
+ <li><b>Kendi kendini test:</b> Yaklaşık 10 saniye sürer ve bir anormallik varsa bildirir. Test sırasında pervane döner; içine hiçbir cisim sokmayın.</li>
+ <li><b>Tek el kullanım ayarı:</b> Cihazı sol elle, sağ elle ya da iki elle çalıştırmayı seçebilirsiniz.</li>
+ <li><b>Düşük batarya titreşimi:</b> Batarya azaldığında cihaz titreşimle uyarır; bu özellik varsayılan olarak açıktır.</li>
+ <li><b>Yazılım güncellemesi:</b> Aşağıda ayrıntılı anlatıyoruz.</li>
+</ul>
+<p>VAPOR'un resmi kılavuzuna göre uygulama cihazın ayarlarını yapmanızı, kullanım verilerini yüklemenizi ve paylaşmanızı sağlar. VAPOR'da bir derinlik uyarısı ve derinlik değişim hızı sınırı da tanımlanabilir: belirlediğiniz derinliğe ulaşıldığında ya da derinlik çok hızlı değiştiğinde motor durur. Bu ayarlar cihazın ekranından veya uygulamadan yapılır. Navbow+'ta ise dahili pusula, derinlik ve sıcaklık sensörlerinin verileri SublueGo'ya kaydedilir.</p>
+<p>Ailece kullanılan Swii'de uygulamanın en pratik yanı hız kontrolü ve çocuk kilididir; çocuklarla kullanım için diğer önerileri <a href="cocuklar-ve-aile.html">çocuklar ve aileler rehberinde</a> topladık. H1 ve H1+ telefon kılıflarında uygulama kamera kontrolü ve gerçek zamanlı renk düzeltme için kullanılır; çekim tarafını <a href="su-alti-cekim.html">su altı çekim rehberimizde</a> anlattık.</p>
+
+<h2><span id="guncelleme"></span>Yazılım (OTA) güncellemesi adım adım</h2>
+<p>OTA (over-the-air), cihazın yazılımının kablo ya da servis gerektirmeden telefon üzerinden güncellenmesidir. VAPOR kılavuzuna göre SUBLUE yeni yazılımları zaman zaman SublueGo üzerinden yayınlar; uygulama cihaza bağlandığında yeni sürüm olup olmadığını kontrol eder ve güncellemeyi yapıp yapmamaya siz karar verirsiniz.</p>
+<p>Navbow kılavuzundaki güncelleme adımları şöyledir:</p>
+<ol class="nums">
+ <li>Cihazı <b>tam şarj edin</b>. Kılavuz, güncellemeden önce tam şarjı ve güncelleme süresince gücün kesilmemesini açıkça ister.</li>
+ <li>Cihazı açın ve uygulamaya bağlayın. Güncelleme varsa cihaz satırında kırmızı bir simge görünür.</li>
+ <li>"Device Update" (cihaz güncelleme) seçeneğine dokunun. İşlem 3–5 dakika sürer.</li>
+ <li>Ekranda "ERROR" simgesi görünürse cihazı yeniden başlatın, uygulamaya tekrar bağlayın ve güncellemeyi yeniden başlatın.</li>
+</ol>
+<div class="tip"><b>İpucu:</b> Cihazın yazılımı kadar uygulamanın kendisi de güncellenmelidir. Navbow kılavuzu, uygulama güncellemeleri için ayrıca bildirim gelmediğini belirtir; bu yüzden zaman zaman uygulama mağazasından SublueGo'nun güncel sürümünü kontrol edin.</div>
+<p>Güncellemeyi tekrar tekrar denemenize rağmen tamamlanmıyorsa cihazı kurcalamayın; ürününüzün modelini ve gördüğünüz uyarıyı not alıp bize ulaşın. Garanti ve servis sürecinin nasıl işlediğini <a href="batarya-ve-bakim.html#garanti-servis">garanti ve servis bölümünde</a> anlattık.</p>
+
+<h2><span id="havuz-robotu"></span>Havuz robotlarında SUBLUE ROBOT uygulaması</h2>
+<p>BN Pro ve BlueNexus, Bluetooth yerine ev Wi-Fi ağınız üzerinden SUBLUE ROBOT uygulamasına bağlanır. App Store'daki güncel sayfaya göre uygulama iOS 14.0 veya üstünü gerektirir. Uygulamanın resmi açıklamasında şu işlevler yer alır:</p>
+<ul class="ticks">
+ <li>Temizlik sürecini, izlenen rotayı ve havuz haritasını takip etme</li>
+ <li>Uzaktan kontrol ve zamanlanmış temizlik (haftalık plan dahil)</li>
+ <li>Zemin, duvar ve su hattı için temizlik modu seçimi</li>
+ <li>Anlık temizlik verileri ve temizlik kayıtlarını paylaşma</li>
+ <li>Robotu kaldırma (çıkarma) kontrolü ve havuz suyu sıcaklığı gösterimi</li>
+ <li>Robot yazılımını uzaktan güncelleme (OTA)</li>
+</ul>
+<p>Robot seçimi, filtreler ve havuz bakımıyla ilgili ayrıntılar için <a href="havuz-robotu-rehberi.html">havuz robotu rehberimize</a> bakabilirsiniz.</p>
+
+<h2><span id="kis-donemi"></span>Kış dönemi: güncellemeler için doğru zaman</h2>
+<p>Scooter'ınızı ve robotunuzu sezon kapalıyken depoya kaldırıyorsanız, kış ayları uygulama ve yazılım işlerini halletmek için iyi bir fırsattır. Yaz başında ilk kez suya gireceğiniz gün bir güncellemeyle karşılaşmak yerine şu kısa listeyi kışın tamamlayabilirsiniz:</p>
+<ol class="nums">
+ <li>Telefonunuzdaki SublueGo veya SUBLUE ROBOT uygulamasını en güncel sürüme getirin.</li>
+ <li>Cihazı tam şarj edip uygulamaya bağlayın ve yeni bir yazılım sürümü olup olmadığına bakın.</li>
+ <li>Güncelleme varsa yukarıdaki adımlarla tamamlayın.</li>
+ <li>Navbow'da kendi kendini test işlevini çalıştırıp sonucu kontrol edin.</li>
+ <li>Taşıma veya depolama öncesinde güvenlik kilidini etkinleştirin.</li>
+ <li>Cihazı, kılavuzdaki depolama önerilerine göre kaldırın. Uzun süreli depolamada batarya için dikkat edilmesi gerekenleri <a href="batarya-ve-bakim.html">batarya ve bakım rehberimizde</a> bulabilirsiniz.</li>
+</ol>
+<p>Bu rehberde kullandığımız resmi kaynaklar: <a href="https://www.sublue.com/Uploads/files/2024-06-04/665eb2077b8d5.pdf">SUBLUE Navbow SublueGo kullanım kılavuzu</a>, <a href="https://www.sublue.com/Uploads/files/2024-06-04/665eaf516ce76.pdf">SUBLUE VAPOR kullanım kılavuzu</a>, App Store'daki <a href="https://apps.apple.com/us/app/subluego/id1447862018">SublueGo</a> ve <a href="https://apps.apple.com/us/app/sublue-robot/id6451402821">SUBLUE ROBOT</a> uygulama sayfaları. Uygulamaların arayüzü sürümden sürüme değişebilir; menü adları farklı görünürse kılavuzun güncel sürümüne bakın.</p>
+<p>Eşleştirme ya da güncelleme sırasında takıldığınız bir adım olursa WhatsApp hattımızdan cihazınızın modelini yazarak bize ulaşabilirsiniz.</p>
