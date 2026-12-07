@@ -26,6 +26,7 @@ Rakipler: Akakçe, Cimri ve Epey kategori/karşılaştırma sayfaları; MediaMar
 - 2026-12-05: Site Google'da henüz görünmüyor (yayın + Search Console bekliyor). "sea scooter nasıl kullanılır" için Türkçe sonuç yok → güvenli kullanım rehberinin başlık/açıklaması bu aramaya göre; "deniz scooter İzmir" için yerel rakip yok → İzmir sayfası başlığına "deniz scooter".
 - 2026-12-06: Hâlâ indekste değil. "deniz scooter fiyatları"nda Teknosa, Akakçe, MediaMarkt, Epey fiyat listeleri üstte → kategori sayfalarına beslemeden canlı "güncel fiyat" tablosu (#fiyatlar).
 - 2026-12-06: Yeni rehber "Sea scooter nereden alınır? Güvenli alışveriş rehberi" (sualtiscooter.com ürün, sözleşme, arıza/iade ve KVKK sayfalarına bağlantılı).
+- 2026-12-07: Hâlâ indekste değil (sitemap 6 Aralık'ta gönderildi). "en iyi sea scooter" Türkçe sonuçlarında yalnızca liste siteleri → model seçim rehberinin başlığı bu aramaya göre. Not: ABD'de SUBLUE Mix siyah bataryaları için CPSC geri çağırması (25-169) var — sitede ifade sahibin kararına bırakıldı.
 
 ## Günlük rutin (her gün 10.00 raporu)
 
