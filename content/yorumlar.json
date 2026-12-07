@@ -1,4 +1,23 @@
 {
  "_aciklama": "Ürün sayfalarında gösterilen GERÇEK kullanıcı yorumları. Her yorumun kaynağı (url) olmak zorundadır; uydurma, düzenlenmiş veya kaynaksız yorum eklenmez. İzinli kaynaklar ve kurallar: OTOMASYON.md. Yabancı dildeki yorum Türkçeye çevrilirse 'ceviri' alanına orijinal dil yazılır ('en' gibi) ve orijinal metin 'orijinal' alanında saklanır.",
- "yorumlar": {}
+ "yorumlar": {
+  "navbow": [
+   {
+    "ad": "M*** Ö****",
+    "puan": 5,
+    "metin": "Mükemmel ürün kesinlikle tavsiye ederim güvenilir satıcı iyi bakarsanız uzun yıllar keyifle kullanılır",
+    "tarih": "2025-10-13",
+    "kaynak": "Hepsiburada",
+    "url": "https://www.hepsiburada.com/sublue-navbow-sea-scooter-pm-HBC000013IC46-yorumlari"
+   },
+   {
+    "ad": "F**** S****",
+    "puan": 5,
+    "metin": "Çok moda sürede harika bir ambalaj ve cihaza özel çanta içinde geldi.Henüz kullanamadım ama tertemiz ve harika görünüyor",
+    "tarih": "2023-05-25",
+    "kaynak": "Hepsiburada",
+    "url": "https://www.hepsiburada.com/sublue-navbow-sea-scooter-pm-HBC000013IC46-yorumlari"
+   }
+  ]
+ }
 }
