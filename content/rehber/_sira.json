@@ -1,6 +1,7 @@
 {
  "_aciklama": "Rehber yazılarının sırası. Yeni yazı: content/rehber/<slug>.html oluşturup slug'ı buraya ekleyin.",
  "order": [
+  "kisin-scooter-saklama",
   "sublue-uygulamasi-ve-yazilim-guncelleme",
   "sea-scooter-nereden-alinir",
   "kiralamak-mi-satin-almak-mi",
