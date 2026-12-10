@@ -48,7 +48,8 @@ export function Shell({ cat, waMsg = 'Merhaba, SUBLUE ürünleri hakkında bilgi
     <>
       <a className="skip" href="#icerik">İçeriğe geç</a>
       <div className="topbar"><div className="wrap">
-        <span><b className="open-now" data-open="" hidden />WhatsApp: <a href={waLink} {...ext} data-ev="whatsapp_click">{CONTACT.gsm}</a> · {CONTACT.saat}</span>
+        <span>WhatsApp: <a href={waLink} {...ext} data-ev="whatsapp_click">{CONTACT.gsm}</a> · {CONTACT.saat}</span>
+        <b className="open-now" data-open="" hidden />
         <a className="tb-ig" href={INSTAGRAM} {...ext}><IgIcon />@{IG_HANDLE}</a>
       </div></div>
       <header className="hdr">

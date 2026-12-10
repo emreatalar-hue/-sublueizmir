@@ -556,3 +556,9 @@ body.sb-on .wa-float,body.sb-on .totop{bottom:calc(var(--sbh,70px) + 12px)}
 /* kategori sayfası güncel fiyat tablosu */
 .tbl-wrap{overflow-x:auto}.ptab{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0 10px}.ptab th,.ptab td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.ptab thead th{font-size:13px;color:var(--mut);border-bottom:2px solid var(--line)}.ptab tbody th a{color:var(--sea);font-weight:700}
 .muted{color:var(--mut)}
+
+/* Üst şerit: "şu an açık/kapalı" rozeti sayfa açıldıktan sonra doldurulur. Yeri baştan ayrılır ki içerik aşağı kaymasın (CLS). */
+.topbar .wrap{justify-content:flex-start;align-items:center}
+.topbar .open-now{margin:0 auto 0 12px;min-height:21px}
+.topbar .open-now[hidden]{display:inline-flex;visibility:hidden}
+@media(max-width:900px){.topbar .wrap{gap:2px 12px}.topbar .open-now{flex-basis:100%;margin:0;order:2}.topbar .tb-ig{margin-left:auto}}
