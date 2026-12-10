@@ -28,6 +28,7 @@ Rakipler: Akakçe, Cimri ve Epey kategori/karşılaştırma sayfaları; MediaMar
 - 2026-12-06: Yeni rehber "Sea scooter nereden alınır? Güvenli alışveriş rehberi" (sualtiscooter.com ürün, sözleşme, arıza/iade ve KVKK sayfalarına bağlantılı).
 - 2026-12-07: Hâlâ indekste değil (sitemap 6 Aralık'ta gönderildi). "en iyi sea scooter" Türkçe sonuçlarında yalnızca liste siteleri → model seçim rehberinin başlığı bu aramaya göre. Not: ABD'de SUBLUE Mix siyah bataryaları için CPSC geri çağırması (25-169) var — sitede ifade sahibin kararına bırakıldı.
 - 2026-12-08: Hâlâ indekste değil. "su geçirmez telefon kılıfı ipx8" aramasında evrensel poşet kılıflar (Decathlon, Cellularline) üstte → /su-alti-goruntuleme'ye "H1 ile sıradan IPX8 poşet kılıf farkı" sorusu.
+- 2026-12-10: /su-alti-scooter sayfasına "Su altı scooter kaç metreye iner?" ve "Şarjı kaç saatte dolar?" soruları (model model üretici verisi); "Bir şarjla ne kadar kullanılır?" cevabına Hagul EZ ve Swii eklendi.
 
 ## Günlük rutin (her gün 10.00 raporu)
 

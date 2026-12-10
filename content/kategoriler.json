@@ -82,8 +82,16 @@
      "a": "Mix ve MixPro (122 Wh) ile Navbow ve Navbow+ (158 Wh) havayolu onayıyla kabin bagajında taşınabilir. Swii'nin standart bataryası ve Hagul EZ'nin dahili bataryası 100 Wh'nin altındadır. VAPOR serisinin 384,8 Wh bataryası yolcu uçağında taşınamaz."
     },
     {
+     "q": "Su altı scooter kaç metreye iner?",
+     "a": "Üretici verilerine göre VAPOR, VAPOR Pro, Navbow, Navbow+, MixPro ve Mix 40 metreye kadar dayanıklıdır (Mix şamandıra takılıyken 10 m). Hagul EZ 15 metreye kadar, Swii ise yüzeyde kullanım için tasarlanmıştır (0–1 m, sızdırmazlık 5 m). Bu değerler cihazın dayanım sınırıdır; sizin inebileceğiniz derinliği dalış eğitiminiz ve sertifika sınırınız belirler."
+    },
+    {
      "q": "Bir şarjla ne kadar kullanılır?",
-     "a": "Üretici verilerine göre normal kullanımda MixPro, Navbow ve VAPOR serisi 60 dakikaya, Mix 30 dakikaya kadar çalışır. Süre hız moduna, akıntıya ve su sıcaklığına göre değişir; en yüksek hızda kısalır."
+     "a": "Üretici verilerine göre normal kullanımda MixPro, Navbow ve VAPOR serisi 60 dakikaya, Hagul EZ aralıklı kullanımda 50 dakikaya, Mix 30 dakikaya, Swii ise standart bataryayla 30, opsiyonel büyük bataryayla 45 dakikaya kadar çalışır. Süre hız moduna, akıntıya ve su sıcaklığına göre değişir; en yüksek hızda kısalır."
+    },
+    {
+     "q": "Şarjı kaç saatte dolar?",
+     "a": "Üretici verilerine göre dahil şarj cihazıyla VAPOR Pro yaklaşık 1,5 saatte, Navbow+ ve MixPro yaklaşık 2 saatte, Hagul EZ yaklaşık 2,5 saatte dolar. VAPOR standart şarjla 3 saatte (opsiyonel hızlı şarjla 1,5 saatte), Navbow standart şarjla yaklaşık 3,5 saatte, Mix yaklaşık 4 saatte dolar; Navbow ve Mix opsiyonel hızlı şarj cihazıyla yaklaşık 2 saate iner. Bataryası çıkarılabilen modellerde (Mix, MixPro, Navbow, Navbow+, VAPOR serisi) yedek bataryayla şarjı beklemeden devam edebilirsiniz."
     },
     {
      "q": "Deniz suyu cihaza zarar verir mi?",
