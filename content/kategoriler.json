@@ -166,6 +166,14 @@
      "a": "BlueNexus 200 m²'ye, BN Pro 400 m²'ye kadar havuzlar için tasarlanmıştır. Her iki model de 0,4–3 m su derinliğinde çalışır."
     },
     {
+     "q": "Şarjlı havuz temizlik makinesi, havuz süpürge robotu ve kablosuz havuz robotu aynı şey mi?",
+     "a": "Bu adlar çoğu zaman aynı ürün grubu için kullanılır: kendi bataryasıyla çalışan, havuzun pompasına ya da uzatma kablosuna bağlanmadan havuzda kendi başına dolaşan temizleyiciler. Elle gezdirilen şarjlı süpürgeler, havuzun filtre sistemine hortumla bağlanan süpürgeler ve kablolu robotlar ise ayrı gruplardır. BlueNexus ve BN Pro kablosuz, şarjlı havuz robotlarıdır: 28600 mAh dahili bataryayla 180 dakikaya kadar çalışır, yaklaşık 3,5 saatte şarj olur ve temizlikten önce havuzun haritasını çıkarır."
+    },
+    {
+     "q": "Robot ne kadar ağır, havuzdan nasıl çıkarılır?",
+     "a": "Üretici verisine göre her iki model de 11,5 kg'dır. BN Pro, temizlik bittiğinde veya batarya %5'in altına düştüğünde su hattında havuz kenarına yanaşır (park eder); böylece kenardan almak kolaylaşır. BlueNexus'ta bu otomatik park özelliği bulunmaz. Robotu sudan çıkardıktan sonra filtre sepetini boşaltıp tatlı suyla durulayın ve şarja takmadan önce tamamen kurumasını bekleyin."
+    },
+    {
      "q": "Kablosuz robot kaç saat çalışır?",
      "a": "BlueNexus 3 saate kadar çalışır. BN Pro da 180 dakikaya (3 saat) kadar çalışır. Her iki model de yaklaşık 3,5 saatte şarj olur."
     },
