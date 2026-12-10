@@ -21,6 +21,8 @@ export default {
   poweredByHeader: false,
   reactStrictMode: true,
   compress: true,
+  // 1024 MB bellekle derleme: tek işçi ve webpack bellek tasarrufu (küçük site; derleme süresi birkaç saniye uzar)
+  experimental: { cpus: 1, webpackMemoryOptimizations: true },
   // içerik dosyaları sunucuda çalışma anında okunur
   outputFileTracingIncludes: { '/**': ['./content/**/*'] },
   async headers() {
