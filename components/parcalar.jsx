@@ -10,6 +10,8 @@ export const js = (o) => JSON.stringify(o).replace(/</g, '\\u003c').replace(/\u2
 export const JsonLd = ({ data }) => <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: js(data) }} />;
 export const InlineScript = ({ code }) => <script dangerouslySetInnerHTML={{ __html: code }} />;
 const ext = { target: '_blank', rel: 'noopener' };
+/** Telif yılı: İstanbul saatine göre güncel yıl (derlemede ve her ISR yenilemesinde yeniden hesaplanır) */
+const yilIstanbul = () => new Intl.DateTimeFormat('en', { timeZone: 'Europe/Istanbul', year: 'numeric' }).format(new Date());
 
 /** E-posta adresi, botlardan gizlenmiş (app.js tıklanınca mailto açar) */
 export function Email({ cls = '' }) {
@@ -96,8 +98,8 @@ export function Shell({ cat, waMsg = 'Merhaba, SUBLUE ürünleri hakkında bilgi
         </div>
         <div className="wrap legal">
           <p><b>Bu site Sublue Türkiye Dağıtıcısı Erke Marine&apos;in İzmir bayisi Batı Teknoloji Elektronik Ticaret Limited Şirketi tarafından işletilmektedir.</b></p>
-          <p className="kunye">Ünvan: {CONTACT.unvan} · Vergi Dairesi: {CONTACT.vergi_dairesi} · VKN: {CONTACT.vkn}{CONTACT.mersis ? <> · MERSİS: {CONTACT.mersis}</> : null}{CONTACT.etbis ? ' · ETBİS\'e kayıtlıdır' : ''} · Adres: {CONTACT.adres}</p>
-          <p>SUBLUE ve ilgili ürün adları SUBLUE&apos;nun markalarıdır. Online satışlar şirketimizin sualtiscooter.com mağazası üzerinden gerçekleştirilir. © 2027 sublueizmir.com</p>
+          <p className="kunye">Unvan: {CONTACT.unvan} · Vergi Dairesi: {CONTACT.vergi_dairesi} · VKN: {CONTACT.vkn}{CONTACT.mersis ? <> · MERSİS: {CONTACT.mersis}</> : null}{CONTACT.etbis ? ' · ETBİS\'e kayıtlıdır' : ''} · Adres: {CONTACT.adres}</p>
+          <p>SUBLUE ve ilgili ürün adları SUBLUE&apos;nun markalarıdır. Online satışlar şirketimizin sualtiscooter.com mağazası üzerinden gerçekleştirilir. © {yilIstanbul()} sublueizmir.com</p>
         </div>
         <button type="button" className="totop" aria-label="Yukarı çık">↑</button>
         <div className="ck" role="dialog" aria-live="polite" aria-label="Çerez tercihleri" hidden>

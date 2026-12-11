@@ -348,6 +348,8 @@ html{scroll-padding-bottom:90px}.ptabs [id]{scroll-margin-top:130px}
 .fact-grid b{display:block;font-size:28px;color:#5fb8ff}.fact-grid span{font-size:13px;color:#c9d7e3}
 .gbody .small{font-size:13px;color:#6b7782}
 .gtab{width:100%;border-collapse:collapse;margin:10px 0 20px;font-size:15px}
+.gtab-kap{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}.gtab-kap-b{margin:10px 0 20px}.gtab-kap>.gtab{margin:0}
+.glay>*{min-width:0}
 .gtab th,.gtab td{border:1px solid #dfe6ec;padding:10px 12px;text-align:left;vertical-align:top}.gtab th{background:#f4f8fb}
 .mgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0 20px}
 .mgrid>div{border:1px solid #dfe6ec;border-radius:14px;padding:16px;font-size:15px;line-height:1.55}.mgrid p{margin:0 0 8px}
@@ -360,7 +362,7 @@ html{scroll-padding-bottom:90px}.ptabs [id]{scroll-margin-top:130px}
 .gchips{display:flex;flex-wrap:wrap;gap:8px}
 .gch{padding:8px 14px;border-radius:999px;border:1px solid #cdd8e1;background:#fff;font-weight:600;font-size:14px;cursor:pointer}.gch.on{background:#0b1622;color:#fff;border-color:#0b1622}
 @media(max-width:960px){.gcards{grid-template-columns:1fr 1fr}.glay{grid-template-columns:1fr}.gtoc{position:static}.fact-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:620px){.gcards{grid-template-columns:1fr}.mgrid{grid-template-columns:1fr}.gbody{font-size:16px}.ghero{padding:46px 0 36px}.gtab{font-size:13px}}
+@media(max-width:620px){.gcards{grid-template-columns:1fr}.mgrid{grid-template-columns:1fr}.gbody{font-size:16px}.ghero{padding:46px 0 36px}.gtab{font-size:13px}.gtab th,.gtab td{padding:8px 9px;overflow-wrap:break-word;hyphens:auto}}
 [hidden]{display:none!important}
 .vprice small{text-transform:none;letter-spacing:0;font-weight:500}
 .ck-l{display:inline!important}
@@ -392,6 +394,8 @@ dl.gloss dt{font-weight:800;padding-right:16px}
  .specs th{white-space:normal;width:40%}
  .specs th,.specs td{padding:10px 6px;font-size:14px;overflow-wrap:anywhere}
  .narrow table,.gbody table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+/* rehber tabloları: kaydırma .gtab-kap kabında (klavyeyle odaklanan öğe kayar), tablo normal tablo düzeninde */
+.gbody .gtab-kap>table{display:table;overflow:visible}
 }
 /* ürün sayfası: fotoğrafların altındaki sık sorulan sorular */
 .pd{grid-template-areas:"gal info" "faq info"}

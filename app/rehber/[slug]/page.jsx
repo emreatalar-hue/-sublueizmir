@@ -27,7 +27,25 @@ function withToc(html) {
     heads.push([id, inner.replace(/<[^>]+>/g, '')]);
     return `<h2 id="${id}">${inner}</h2>`;
   });
-  return { body, heads };
+  return { body: kaydirilabilirTablo(body), heads };
+}
+/**
+ * Tabloları dar ekranda yatay kaydırılabilir bir kaba alır: sayfa taşmaz, tablo kendi içinde kayar (masaüstünde görünüm aynı).
+ * Her kap benzersiz bir ad alır ("Tablo 2: Özellik / BlueNexus / BN Pro"). tabindex="0" klavyeyle kaydırma içindir;
+ * app.js taşmayan kaplardan kaldırır (JS kapalıysa hepsinde kalır, böylece klavye erişimi hiç kaybolmaz).
+ */
+const metin = (h) => h.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+function kaydirilabilirTablo(html) {
+  let n = 0;
+  return html.replace(/<table\b([^>]*)>[\s\S]*?<\/table>/g, (t, attrs) => {
+    n++;
+    const ilkSatir = (t.match(/<tr\b[^>]*>([\s\S]*?)<\/tr>/) || [])[1] || '';
+    const basliklar = [...ilkSatir.matchAll(/<th\b[^>]*>([\s\S]*?)<\/th>/g)].map((m) => metin(m[1])).filter(Boolean);
+    const ad = (`Tablo ${n}` + (basliklar.length ? ': ' + basliklar.join(' / ') : '')).replace(/"/g, '&quot;').replace(/</g, '&lt;');
+    // eski boşluk birebir korunur: .gtab'ın kendi dış boşluğu kaba taşınır, sınıfsız tablolarda boşluk yoktur
+    const sinif = /class="[^"]*\bgtab\b/.test(attrs) ? 'gtab-kap gtab-kap-b' : 'gtab-kap';
+    return `<div class="${sinif}" role="region" aria-label="${ad}" tabindex="0">${t}</div>`;
+  });
 }
 const decode = (s) => s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'");
 

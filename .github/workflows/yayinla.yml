@@ -5,6 +5,10 @@
 # Gerekli GitHub Secret (Settings > Secrets and variables > Actions > New repository secret):
 #   EASYPANEL_DEPLOY_URL   Easypanel → servis → Dağıtımlar (Deployments) bölümündeki "Deploy Webhook" adresi
 # Önemli: Easypanel'de "Otomatik Dağıtım / Auto Deploy" KAPALI olmalı; aksi hâlde testler beklenmeden yayınlanır.
+#
+# Görsel sırası: içerikte henüz kendi sunucumuza alınmamış dış görsel varsa (yeni rehber/fotoğraf), bu gönderimin
+# test ve yayını atlanır; "Görseller" iş akışı görselleri public/img'ye alıp kaydeder ve Yayınla'yı yeniden başlatır.
+# Böylece yayın her zaman görseller yerelleştikten sonra yapılır (aksi hâlde dış görsel testi kırmızıya düşerdi).
 name: Yayınla
 on:
   push:
@@ -13,7 +17,29 @@ on:
   workflow_dispatch:
 permissions: { contents: read }
 jobs:
+  gorsel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions: { contents: read, actions: write }
+    outputs: { eksik: "${{ steps.k.outputs.eksik }}" }
+    steps:
+      - uses: actions/checkout@v7
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v6
+        with: { node-version: 22 }
+      - id: k
+        name: Tüm görseller yerelde mi?
+        run: node scripts/gorselleri-cek.mjs --kontrol
+      - name: Eksik görsel varsa Görseller iş akışını başlat (o, bitince Yayınla'yı yeniden çalıştırır)
+        if: steps.k.outputs.eksik == '1' && github.event_name == 'push'
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          echo "::notice::İçerikte henüz yerelleştirilmemiş görsel var; test ve yayın Görseller iş akışından sonra yapılacak."
+          gh workflow run gorseller.yml --ref main
   test:
+    needs: gorsel
+    # yalnız main'e gönderimde beklenir; PR ve elle/Görseller'den başlatılan çalışmalar her zaman test edilir
+    if: github.event_name != 'push' || needs.gorsel.outputs.eksik != '1'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -49,6 +75,8 @@ jobs:
   # Easypanel'in yaptığının aynısı: Dockerfile ile görüntü derle ve 1024 MB bellek sınırıyla çalıştır.
   # Derleme de 1024 MB sınırlı bir kapsayıcıda ayrıca denenir. Bellek yetersizliği, açılmayan sunucu veya hatalı sayfa varsa yayın durur.
   docker:
+    needs: gorsel
+    if: github.event_name != 'push' || needs.gorsel.outputs.eksik != '1'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:

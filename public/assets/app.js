@@ -532,4 +532,11 @@
     document.querySelectorAll('.gch').forEach(function (b) { b.addEventListener('click', function () {
       document.querySelectorAll('.gch').forEach(function (x) { x.classList.toggle('on', x === b); }); cat = b.dataset.c; apply(); }); });
   }
+
+  // --- Rehber tabloları: klavyeyle kaydırma (tabindex) yalnız gerçekten taşan tablo kaplarında kalır
+  var kaplar = document.querySelectorAll('.gtab-kap');
+  if (kaplar.length) {
+    var kapAyarla = function () { kaplar.forEach(function (k) { if (k.scrollWidth > k.clientWidth + 1) k.setAttribute('tabindex', '0'); else if (document.activeElement !== k) k.removeAttribute('tabindex'); }); };
+    kapAyarla(); var kapZ; window.addEventListener('resize', function () { clearTimeout(kapZ); kapZ = setTimeout(kapAyarla, 150); });
+  }
 })();

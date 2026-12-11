@@ -3,6 +3,8 @@
 // lib/site.js img() manifestte olan görseli yerelden sunar; olmayan görsel eskisi gibi kaynağından gelir.
 // Çalıştırma (GitHub Actions "Görseller" iş akışı yapar): npm i --no-save sharp && node scripts/gorselleri-cek.mjs
 // Yeni görsel eklendikçe yalnızca eksikler indirilir; kaynağı silinen görselin kopyası korunur.
+// --kontrol: hiçbir şey indirmez (sharp gerekmez); henüz yerelleştirilmemiş görselleri listeler, GITHUB_OUTPUT'a eksik=0/1 yazar.
+//            "Yayınla" iş akışı bununla, görseller yerele alınmadan test/yayın yapılmasını önler.
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -12,7 +14,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 process.chdir(ROOT);
 const require = createRequire(import.meta.url);
-const sharp = require(require.resolve('sharp', { paths: [ROOT, ...(process.env.NODE_PATH || '').split(path.delimiter).filter(Boolean)] }));
+const KONTROL = process.argv.includes('--kontrol');
 const site = await import(path.join(ROOT, 'lib', 'site.js'));
 
 const OUT = path.join(ROOT, 'public', 'img');
@@ -45,6 +47,16 @@ for (const g of site.GUIDES) for (const v of g.videos || []) urls.add(`https://i
 const eski = (u) => man.images[u] && (man.images[u].v || 1) < SURUM;
 const todo = [...urls].filter((u) => hostOk(u) && (!man.images[u] || eski(u)));
 console.log(`kullanılan görsel: ${urls.size} · zaten yerelde: ${Object.keys(man.images).length} · indirilecek: ${todo.length}`);
+
+if (KONTROL) {
+  // daha önce denenip alınamamış (failed) görseller "eksik" sayılmaz: onlar testlerde görünür hata olarak kalır
+  const eksik = todo.filter((u) => !man.failed[u]);
+  for (const u of eksik) console.log('yerelde yok:', u);
+  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `eksik=${eksik.length ? 1 : 0}\n`);
+  console.log(eksik.length ? `${eksik.length} görsel henüz yerelde değil.` : 'Tüm görseller yerelde.');
+  process.exit(0);
+}
+const sharp = require(require.resolve('sharp', { paths: [ROOT, ...(process.env.NODE_PATH || '').split(path.delimiter).filter(Boolean)] }));
 
 async function fetchBuf(u) {
   for (let i = 0; i < 3; i++) {
