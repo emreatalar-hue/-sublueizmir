@@ -30,6 +30,7 @@ Rakipler: Akakçe, Cimri ve Epey kategori/karşılaştırma sayfaları; MediaMar
 - 2026-12-08: Hâlâ indekste değil. "su geçirmez telefon kılıfı ipx8" aramasında evrensel poşet kılıflar (Decathlon, Cellularline) üstte → /su-alti-goruntuleme'ye "H1 ile sıradan IPX8 poşet kılıf farkı" sorusu.
 - 2026-12-10: /su-alti-scooter sayfasına "Su altı scooter kaç metreye iner?" ve "Şarjı kaç saatte dolar?" soruları (model model üretici verisi); "Bir şarjla ne kadar kullanılır?" cevabına Hagul EZ ve Swii eklendi.
 - 2026-12-10 (2. tur): Hâlâ indekste değil. "kablosuz havuz temizleme robotu" aramasında idefix, n11, Akakçe ürün sayfaları (Aiper, Goodrob, Beatbot) üstte → /havuz-robotu'ya "Şarjlı havuz temizlik makinesi, havuz süpürge robotu ve kablosuz havuz robotu aynı şey mi?" ve "Robot ne kadar ağır, havuzdan nasıl çıkarılır?" soruları (ürün verisiyle).
+- 2026-12-11: Hâlâ indekste değil ("sublueizmir.com" aramasında da çıkmıyor). "sea scooter yedek batarya" aramalarında yalnızca yabancı kılavuzlar/iFixit var → /su-alti-scooter'a "Bataryası çıkarılabilir mi, yedek batarya alınabilir mi?" sorusu (model model, Hagul EZ entegre batarya notu; ürün ve aksesuar verisiyle).
 
 ## Günlük rutin (her gün 10.00 raporu)
 
