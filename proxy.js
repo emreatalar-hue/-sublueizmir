@@ -24,12 +24,8 @@ export function proxy(req) {
   const ORIGIN = host === 'sublueizmir.com' ? 'https://sublueizmir.com' : url.origin;
   const yeni = YON[clean(p)];
   if (yeni) { const [yp, yh] = yeni.split('#'); return NextResponse.redirect(`${ORIGIN}${yp}${url.search}${yh ? '#' + yh : ''}`, 301); }
-  if (p.startsWith('/api/') && p.endsWith('.php')) {
-    const u = url.clone(); u.pathname = p.slice(0, -4);
-    return NextResponse.rewrite(u);
-  }
   if (p.endsWith('.html')) return NextResponse.redirect(`${ORIGIN}${clean(p)}${url.search}`, 301);
-  if (p === '/favicon.ico') return NextResponse.rewrite(new URL('/assets/favicon.svg', req.url));
+  // /api/*.php ve /favicon.ico iç yeniden yazımları next.config.mjs → rewrites() içindedir (protokolden bağımsız)
   return NextResponse.next();
 }
 

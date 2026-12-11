@@ -36,4 +36,14 @@ export default {
       { source: '/assets/app.js', headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }] },
     ];
   },
+  // Eski adresler sunucu içinde yeni karşılıklarına bağlanır (yönlendirme değil). proxy.js'te değil burada: iç yeniden yazım
+  // istek adresinden/X-Forwarded-Proto başlığından bağımsızdır (proxy'deki rewrite https iç isteğe dönüp 500 verebiliyordu).
+  async rewrites() {
+    return {
+      beforeFiles: [
+        { source: '/api/:ad([^/.]+)\\.php', destination: '/api/:ad' },
+        { source: '/favicon.ico', destination: '/assets/favicon.svg' },
+      ],
+    };
+  },
 };
