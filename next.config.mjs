@@ -21,7 +21,8 @@ export default {
   poweredByHeader: false,
   reactStrictMode: true,
   compress: true,
-  // 1024 MB bellekle derleme: tek işçi ve webpack bellek tasarrufu (küçük site; derleme süresi birkaç saniye uzar)
+  // 1024 MB bellekle derleme: tek işçi (küçük site; derleme süresi birkaç saniye uzar).
+  // Next.js 16 varsayılan olarak Turbopack ile derler; webpackMemoryOptimizations yalnız `next build --webpack` ile etkilidir.
   experimental: { cpus: 1, webpackMemoryOptimizations: true },
   // içerik dosyaları sunucuda çalışma anında okunur
   outputFileTracingIncludes: { '/**': ['./content/**/*'] },

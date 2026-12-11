@@ -1,6 +1,6 @@
 # sublueizmir.com — Next.js
 
-SUBLUE ürün sitesi. **Next.js 15 (App Router) + React 19**, JavaScript. Veritabanı yok.
+SUBLUE ürün sitesi. **Next.js 16 (App Router) + React 19**, JavaScript. Veritabanı yok.
 
 - **Sayfalar** React sunucu bileşenleridir (`app/`, `components/`). Her sayfa derlemede statik üretilir, ardından **ISR** ile en geç 10 dakikada bir canlı fiyat/stok ile yenilenir. Ziyaretçi her zaman hazır HTML alır: hızlıdır ve arama motorları için idealdir.
 - **Canlı fiyat/stok**: sualtiscooter.com XML beslemeleri sunucuda 30 dakikada bir okunur (`instrumentation.js`, cron gerekmez). Fiyat doğrudan sayfanın HTML'ine yazılır, tarayıcıda ayrıca `/api/fiyat` ile tazelenir.
@@ -31,7 +31,7 @@ npm run build && npm start   # yayın modu
 | `app/api/fiyat/route.js` | Canlı fiyat/stok API'si |
 | `app/api/talep/route.js` | Stok bildirimi formu |
 | `app/saglik/route.js` | `/saglik` sağlık kontrolü |
-| `middleware.js` | `.html` → temiz adres (301), `.php` uyumluluğu |
+| `proxy.js` | `.html` → temiz adres (301), `.php` uyumluluğu (Next.js 16'da middleware'in yeni adı) |
 | `instrumentation.js` | Sunucu açılınca fiyat zamanlayıcısını başlatır |
 | `components/parcalar.jsx` | Ortak bileşenler: `Shell` (üst bar, menü, alt bilgi), `BuyBlock`, `Card`, `Player`, `NotifyForm` … |
 | `components/ikonlar.jsx` | SVG ikonlar, metne göre ikon seçimi |

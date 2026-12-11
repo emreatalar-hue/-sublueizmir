@@ -3,7 +3,7 @@
 Çalışma dili Türkçedir; commit mesajları ve raporlar Türkçe yazılır.
 
 ## Yapı
-- Next.js 15 (App Router) + React 19, veritabanı yok. GitHub `emreatalar-hue/-sublueizmir` → Easypanel (`batipro` projesi, `sublueizmir` servisi). Easypanel'de Auto Deploy **kapalıdır**.
+- Next.js 16 (App Router) + React 19, veritabanı yok. GitHub `emreatalar-hue/-sublueizmir` → Easypanel (`batipro` projesi, `sublueizmir` servisi). Easypanel'de Auto Deploy **kapalıdır**.
 - Yayın akışı: `main`'e gönderim → GitHub Actions **"Yayınla"** (`.github/workflows/yayinla.yml`: güvenlik denetimi, `npm test`, `test:browser`, `build`, canlı sunucu ve 1024 MB Docker denemesi) → hepsi geçerse Easypanel deploy webhook'u (`EASYPANEL_DEPLOY_URL`) tetiklenir ve Easypanel `main`'i derleyip yayınlar. Test düşerse yayın olmaz, site önceki hâliyle kalır.
 - İçerikte henüz yerelleştirilmemiş dış görsel varsa Yayınla o gönderimde test/yayını atlar; **"Görseller"** iş akışı (`gorseller.yml`) görselleri `public/img`'ye alıp kaydeder ve Yayınla'yı yeniden başlatır. Bot gönderimleri (Görseller, Güvenlik güncellemesi) Yayınla'yı `gh workflow run` ile başlatır.
 - Gönderim tek başına "yayında" demek değildir: yayın, ilgili Yayınla çalışması yeşil bittikten ve Easypanel derlemesi tamamlandıktan sonra gerçekleşir.

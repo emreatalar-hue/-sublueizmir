@@ -5,7 +5,8 @@ import { NextResponse } from 'next/server';
 // Birleştirilen/kaldırılan rehber yazılarının eski adresleri → yeni yazı ve bölüm (content/yonlendirmeler.json)
 import YON from './content/yonlendirmeler.json';
 
-export function middleware(req) {
+// Next.js 16: eski adıyla middleware.js → proxy.js (Node.js çalışma ortamında çalışır; davranış aynı)
+export function proxy(req) {
   const url = req.nextUrl;
   // Yalnızca Host başlığı (istemcinin değiştirebildiği X-Forwarded-Host değil) ve sabit hedef: açık yönlendirme olmaz
   const host = (req.headers.get('host') || '').split(':')[0].toLowerCase();
