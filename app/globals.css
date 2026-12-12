@@ -563,6 +563,7 @@ body.sb-on .wa-float,body.sb-on .totop{bottom:calc(var(--sbh,70px) + 12px)}
 
 /* Üst şerit: "şu an açık/kapalı" rozeti sayfa açıldıktan sonra doldurulur. Yeri baştan ayrılır ki içerik aşağı kaymasın (CLS). */
 .topbar .wrap{justify-content:flex-start;align-items:center}
-.topbar .open-now{margin:0 auto 0 12px;min-height:21px}
-.topbar .open-now[hidden]{display:inline-flex;visibility:hidden}
+.topbar .open-now{margin:0 auto 0 12px;min-height:21px;font-size:min(13px,3.3vw);white-space:nowrap}
+.topbar .open-now[hidden]{display:inline-flex!important;visibility:hidden}
 @media(max-width:900px){.topbar .wrap{gap:2px 12px}.topbar .open-now{flex-basis:100%;margin:0;order:2}.topbar .tb-ig{margin-left:auto}}
+@media(max-width:380px){.topbar .open-now{font-size:12px;white-space:normal;min-height:40px;align-items:flex-start}}
