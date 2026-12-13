@@ -86,6 +86,10 @@
      "a": "Üretici verilerine göre VAPOR, VAPOR Pro, Navbow, Navbow+, MixPro ve Mix 40 metreye kadar dayanıklıdır (Mix şamandıra takılıyken 10 m). Hagul EZ 15 metreye kadar, Swii ise yüzeyde kullanım için tasarlanmıştır (0–1 m, sızdırmazlık 5 m). Bu değerler cihazın dayanım sınırıdır; sizin inebileceğiniz derinliği dalış eğitiminiz ve sertifika sınırınız belirler."
     },
     {
+     "q": "Su altı scooter ne kadar hızlı gider?",
+     "a": "Üretici verilerine göre en yüksek hızda VAPOR saatte 10 km'ye, VAPOR Pro saatte 12 km'ye (4. vites, 2 dakikalık atak modu) kadar çıkar. Navbow ve Navbow+ 1 / 1,5 / 2 m/s (yaklaşık 3,6 / 5,4 / 7,2 km/sa), MixPro 1,2 / 1,8 m/s (yaklaşık 4,3 / 6,5 km/sa), Mix tek hızda 1,5 m/s (yaklaşık 5,4 km/sa), Hagul EZ 1,1 / 1,4 m/s (yaklaşık 4 / 5 km/sa), Swii ise 0,6 / 1,0 m/s (yaklaşık 2,2 / 3,6 km/sa) hızla ilerler. Yüksek hız modları bataryayı daha çabuk tüketir; örneğin Navbow'un sürekli kullanım süresi Serbest modda 45, Turbo modda 8 dakikadır. Gerçek hız akıntıya, ekipmanınıza ve vücut duruşunuza göre değişebilir."
+    },
+    {
      "q": "Bir şarjla ne kadar kullanılır?",
      "a": "Üretici verilerine göre normal kullanımda MixPro, Navbow ve VAPOR serisi 60 dakikaya, Hagul EZ aralıklı kullanımda 50 dakikaya, Mix 30 dakikaya, Swii ise standart bataryayla 30, opsiyonel büyük bataryayla 45 dakikaya kadar çalışır. Süre hız moduna, akıntıya ve su sıcaklığına göre değişir; en yüksek hızda kısalır."
     },
