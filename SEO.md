@@ -34,6 +34,8 @@ Rakipler: Akakçe, Cimri ve Epey kategori/karşılaştırma sayfaları; MediaMar
 - 2026-12-12: Hâlâ indekste değil ("sublueizmir.com" aramasında yok). Kış sezonunda "kışın scooter / havuz robotu nasıl saklanır" aramalarında yalnızca yabancı üretici blogları var → /su-alti-scooter'a "Kışın su altı scooter'ı nasıl saklanır?" sorusu (VAPOR ve Navbow kılavuz değerleri, kış depolama rehberine yönlendirme). Havuz robotu için SUBLUE resmi depolama kaynağı bulunamadığından aynı soru eklenmedi.
 - 2026-12-13: Hâlâ indekste değil ("sublueizmir.com" aramasında yok). "deniz scooter fiyatları"nda Cimri, Akakçe, Teknosa, MediaMarkt, Epey, idefix; "sublue navbow/vapor fiyat"ta idefix, Epey, Cimri ve yabancı mağazalar üstte → /su-alti-scooter'a model model "Su altı scooter ne kadar hızlı gider?" sorusu (ürün verisi, m/s → km/sa karşılıkları, hız-süre ilişkisi).
 
+- 2026-12-14: Hâlâ indekste değil ("sublueizmir.com" aramasında yok). "kablosuz havuz temizleme robotu"nda idefix, n11, Akakçe (Aiper, Goodrob, Beatbot) ve Ecovacs; "sublue mix fiyat"ta Cimri ve Migros (Mix Space Blue / Aqua Blue ürün sayfaları) üstte → /havuz-robotu'ya "Tuzlu su havuzunda kullanılabilir mi?" sorusu (BN Pro opsiyonel karşı ağırlık, ürün verisi); Mix meta açıklamasına renk adları (Uzay Mavi/Space Blue, Arktik Beyaz, Aqua Mavi).
+
 ## Günlük rutin (her gün 10.00 raporu)
 
 1. Hedef kelimelerde Google sonuçlarını kontrol et (WebSearch): sublueizmir.com görünüyor mu, hangi sırada, rakipler kim.
