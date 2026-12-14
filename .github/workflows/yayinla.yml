@@ -135,4 +135,5 @@ jobs:
         env: { URL: "${{ secrets.EASYPANEL_DEPLOY_URL }}" }
         run: |
           if [ -z "$URL" ]; then echo "::warning::EASYPANEL_DEPLOY_URL tanımlı değil; testler geçti ama yayın tetiklenmedi."; exit 0; fi
-          curl -fsS -X POST --max-time 60 "$URL" -o /dev/null && echo "Easypanel yayını başlattı."
+          # sunucu bir an yanıt vermezse (13 Ara'daki bağlantı zaman aşımı gibi) 20 sn arayla 3 kez daha denenir
+          curl -fsS -X POST --connect-timeout 20 --max-time 60 --retry 3 --retry-delay 20 --retry-connrefused "$URL" -o /dev/null && echo "Easypanel yayını başlattı."
