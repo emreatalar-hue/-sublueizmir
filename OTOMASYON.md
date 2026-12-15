@@ -29,12 +29,28 @@ Değişiklikler **doğrudan yayına girer**: `main` dalına gönderilen her değ
 
 **Amaç:** su altı scooter'ı ve havuz robotu almayı düşünenlere ve sahiplerine gerçekten yararlı, Google'da aranan sorulara cevap veren bir yazı.
 
+### sublue.com.tr ile çakışma yasağı (Emre'nin kararı, 15.12.2026)
+sublue.com.tr'de her gün blog yazısı yazan ayrı bir otomatik görev var ve aynı yazı şablonunu kullanıyor. İki site aynı konuyu, aynı biçimde yazarsa birbirinin aramadaki yerini yer. Bu yüzden:
+- **Her çalışmada önce** `curl -s https://sublue.com.tr/blog/` ile oradaki yazı başlıklarını çıkar. Orada yazılmış bir konuyu veya **aynı arama niyetine** cevap veren bir konuyu (ör. "scooter hızı ne anlama gelir" ↔ "m/s ve km/sa farkı") yazma. Sayfa açılmazsa bunu raporda belirt ve yalnızca yerel açılı (aşağıdaki a) bir konu seç.
+- **Açı zorunlu:** her yazı şu üçünden en az birine dayanmalı; genel "X nedir / X rehberi / tüm modeller karşılaştırması" yazısı yazılmaz:
+  a) **İzmir ve Ege yerel bağlamı:** belirli ilçe/koy, imbat ve deniz durumu, mevsim, tekne/marina, İzmir'den servis ve teslim süreci;
+  b) **belirli bir model veya model ikilisinin sahibi için** derin, uygulamalı bilgi (ör. tek bir modelin bakım, aksesuar, ayar ya da kullanım ayrıntıları);
+  c) **belirli bir kullanıcı senaryosu** (tekne sahibi, serbest dalışçı, çocuklu aile, fotoğrafçı, villa havuzu sahibi).
+- **Biçim sublue.com.tr'den farklı olmalı:**
+  - Başlık "Rehber" ya da "Rehberi" sözcüğüyle bitmez; "… Nedir?" ve "… Ne Anlama Gelir?" kalıplarını kullanmaz. Başlığın ilk 4 sözcüğü sublue.com.tr'deki hiçbir başlığın ilk 4 sözcüğüyle aynı olamaz (büyük/küçük harf ve noktalama dikkate alınmaz).
+  - `<h2>` ara başlıklarının yarıdan fazlası, okurun gerçekten sorduğu bir **soru** olarak yazılır ve "?" ile biter ("Navbow'u teknede nereye bağlamalıyım?"). "İzmir'den notlar" bölümü bu sayıma girmez.
+  - Gövdede en az bir **uygulamalı bölüm** bulunur: numaralı adım listesi (`<ol>`), kontrol listesi ya da "şu durumdaysanız → şunu yapın" senaryo tablosu.
+  - Son `<h2>` her zaman kısa bir **"İzmir'den notlar"** bölümüdür: bu konunun İzmir/Ege'deki karşılığı veya bayiyle (servis, teslim, WhatsApp) ilgili pratik bilgi. Aşağıdaki "Yazının biçimi" bölümündeki tek cümlelik kapanış bu bölümün son cümlesidir.
+  - sublue.com.tr yazısıyla aynı ara başlık sırası veya aynı tablo kurgusu kullanılmaz.
+
 ### Konu seçimi
+- **Öncelik:** yukarıdaki sublue.com.tr çakışma yasağı ve açı kuralı, aşağıdaki konu havuzundan önce gelir. Havuzdaki bir madde sublue.com.tr'de yazılmışsa veya (a)/(b)/(c) açılarından birine oturtulamıyorsa o madde atlanır.
 - `content/rehber/_sira.json` ve mevcut yazıların başlıklarını oku; **aynı konuyu tekrar yazma**. Var olan bir yazıyı yeniden yazmak yerine yeni bir açı bul.
 - Aşağıdaki listeden henüz yazılmamış olanlardan başla. Liste bitince insanların gerçekten aradığı soruları web aramasıyla bul ("su altı scooter …", "sea scooter …", "havuz robotu …").
 - Mevsime uygunluk: Kasım–Mart arası bakım, depolama, seyahat ve satın alma planlaması; Nisan–Ekim arası kullanım, güvenlik ve tatil.
 
-**Konu havuzu:** Su altı scooter'ı kiralamak mı satın almak mı · İlk dalışta yapılan 10 hata · Kışın scooter nasıl saklanır · Bodrum, Kaş, Ayvalık, Çeşme'de scooter ile keşif rotaları · Tekne sahipleri için scooter seçimi · Çocuklar için hangi yaşta hangi model · Su altı fotoğrafçılığı için ışık ve açı · Scooter ile şnorkel arasındaki farklar · Tuzlu su ve klorlu su sonrası bakım · Bataryayı uçakta taşıma kuralları (güncel IATA kuralları; kaynak göster) · Havuz robotu mu, havuz servisi mi: maliyet karşılaştırması · Havuz robotu için havuz tipine göre seçim · Scooter hızları ne anlama geliyor (m/s, km/s) · Yüzerlik ayarı ve trim · Akıntıda güvenli kullanım · Scooter ile serbest dalış antrenmanı · Su altı kamerası montajı · SUBLUE uygulaması ve yazılım güncellemeleri · Garanti kapsamında olan ve olmayan durumlar · Sezon başı kontrol listesi.
+**Konu havuzu** (her madde bir açıya bağlı; 15.12.2026'da sublue.com.tr ile ya da sitedeki mevcut yazılarla örtüşen maddeler çıkarıldı): Navbow+'ta pusula, derinlik ve sıcaklık sensörleriyle yön bulma ve alarm ayarları (b) · BN Pro'da GeoGuru™ haritalama: ilk çalıştırma, rota ve tuzlu su karşı ağırlığı (b) · H1+ ile çekimde derinlik/sıcaklık verisi ve renk düzeltmesini ayar ayar kullanmak (b) · Yazlık ya da villa kiraya verenler için: misafirlere scooter ve havuz robotu teslim ederken kullanım kuralları ve teslim kontrol listesi (c).
+- Konu havuzu bitince yeni konu web aramasıyla bulunur ve iki engel birlikte kontrol edilir: (1) sublue.com.tr'de aynı konu ya da arama niyeti yok; (2) sitemizdeki mevcut bir yazının bir ara başlığı (`<h2>`) veya `content/yonlendirmeler.json` içindeki birleştirilmiş bir eski adres aynı soruya zaten cevap vermiyor. Mevcut bir bölümü genişletmek yeni yazı sayılmaz.
 
 ### Yazının biçimi
 - Dosya: `content/rehber/<slug>.html` (slug: küçük harf, Türkçe karaktersiz, tireli; ör. `kisin-scooter-saklama`).
