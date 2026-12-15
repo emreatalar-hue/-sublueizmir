@@ -865,6 +865,20 @@
    "v": 2,
    "alindi": "2026-12-04"
   },
+  "https://cdn.shopify.com/s/files/1/0036/9203/6214/files/AT9A8024_afa2219a-acc1-46d8-91a4-c8989984543d.jpg?width=1600": {
+   "id": "0e3cb78cea3d",
+   "w": [
+    480,
+    960,
+    1600,
+    2400
+   ],
+   "ow": 4801,
+   "oh": 3840,
+   "v": 2,
+   "kaynak": "https://cdn.shopify.com/s/files/1/0036/9203/6214/files/AT9A8024_afa2219a-acc1-46d8-91a4-c8989984543d.jpg",
+   "alindi": "2026-12-15"
+  },
   "https://cdn.shopify.com/s/files/1/0036/9203/6214/files/BC3A0730.jpg": {
    "id": "e378c9373c47",
    "w": [
