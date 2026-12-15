@@ -144,6 +144,10 @@
   "rehber/snorkel-mi-scooter-mi.html": {
    "title": "Şnorkel mi, su altı scooter'ı mı? Farklar ve seçim",
    "desc": "Yalnızca şnorkelle yüzmek ile scooter'la şnorkel arasındaki farklar: yorgunluk, menzil, güvenlik, ekipman ve bütçe; şnorkel için hangi SUBLUE modeli?"
+  },
+  "rehber/scooter-hizlari-ne-anlama-gelir.html": {
+   "title": "Su Altı Scooter Hızları: m/s, km/sa, İtki ve Süre",
+   "desc": "1,5 m/s kaç km/sa? İtki (N) ve batarya (Wh) ne anlatır, hız arttıkça süre neden kısalır? SUBLUE modellerinin hızları tek tabloda."
   }
  }
 }
