@@ -35,6 +35,7 @@ Rakipler: Akakçe, Cimri ve Epey kategori/karşılaştırma sayfaları; MediaMar
 - 2026-12-13: Hâlâ indekste değil ("sublueizmir.com" aramasında yok). "deniz scooter fiyatları"nda Cimri, Akakçe, Teknosa, MediaMarkt, Epey, idefix; "sublue navbow/vapor fiyat"ta idefix, Epey, Cimri ve yabancı mağazalar üstte → /su-alti-scooter'a model model "Su altı scooter ne kadar hızlı gider?" sorusu (ürün verisi, m/s → km/sa karşılıkları, hız-süre ilişkisi).
 
 - 2026-12-14: Hâlâ indekste değil ("sublueizmir.com" aramasında yok). "kablosuz havuz temizleme robotu"nda idefix, n11, Akakçe (Aiper, Goodrob, Beatbot) ve Ecovacs; "sublue mix fiyat"ta Cimri ve Migros (Mix Space Blue / Aqua Blue ürün sayfaları) üstte → /havuz-robotu'ya "Tuzlu su havuzunda kullanılabilir mi?" sorusu (BN Pro opsiyonel karşı ağırlık, ürün verisi); Mix meta açıklamasına renk adları (Uzay Mavi/Space Blue, Arktik Beyaz, Aqua Mavi).
+- 2026-12-15: Hâlâ indekste değil ("sublueizmir.com" aramasında yok). "çocuk deniz scooter" aramasında kara scooter'ları (n11, Decathlon, Koçtaş, Cimri, Teknosa) ve MediaMarkt CityMate sayfaları üstte, su altı için çocuk odaklı sonuç yok → /su-alti-scooter'a "Çocuklar deniz scooter'ı kullanabilir mi, hangi model uygun?" sorusu (Swii, Hagul EZ, Mix/MixPro ürün verisiyle); çocuklar ve aileler rehberinin SEO başlığına "çocuk deniz scooter".
 
 ## Günlük rutin (her gün 10.00 raporu)
 
