@@ -40,7 +40,7 @@
     {
      "id": "stok-siparis",
      "h2": "Stok, sipariş ve danışma",
-     "html": "<p>Ürün kartlarındaki fiyat ve stok bilgisi sualtiscooter.com'dan alınır. Stokta görünmeyen bir model veya renk için ürün sayfasındaki stok bildirimi formunu doldurabilir ya da WhatsApp'tan yazabilirsiniz; ürün geldiğinde size haber verir, tahmini temin süresini paylaşırız. Sipariş, ödeme ve fatura sualtiscooter.com'da tamamlanır.</p><p>Modelleri yakından görmek veya kararı yüz yüze konuşmak isterseniz Bayraklı'daki adresimizde (Mansuroğlu Mah. 288 Sokak No:31A) randevu ile görüşebiliriz; randevu için WhatsApp'tan gün ve saat belirlemeniz yeterlidir.</p>"
+     "html": "<p>Ürün kartlarındaki fiyat ve stok bilgisi sualtiscooter.com'dan alınır. Stokta görünmeyen bir model veya renk için ürün sayfasındaki stok bildirimi formunu doldurabilir ya da WhatsApp'tan yazabilirsiniz; ürün geldiğinde size haber verir, tahmini temin süresini paylaşırız. Sipariş, ödeme ve fatura sualtiscooter.com'da tamamlanır. Orijinal ürün, garanti belgesi ve cayma hakkı gibi satın almadan önce kontrol etmeniz gerekenleri <a href=\"/rehber/sea-scooter-nereden-alinir\">sea scooter nereden alınır</a> yazısında topladık.</p><p>Modelleri yakından görmek veya kararı yüz yüze konuşmak isterseniz Bayraklı'daki adresimizde (Mansuroğlu Mah. 288 Sokak No:31A) randevu ile görüşebiliriz; randevu için WhatsApp'tan gün ve saat belirlemeniz yeterlidir.</p>"
     }
    ],
    "products": [
@@ -63,6 +63,7 @@
     "kisin-scooter-saklama",
     "ucakla-seyahat",
     "kiralamak-mi-satin-almak-mi",
+    "sea-scooter-nereden-alinir",
     "sublue-uygulamasi-ve-yazilim-guncelleme",
     "scooter-hizlari-ne-anlama-gelir"
    ],
@@ -345,7 +346,7 @@
     {
      "id": "sezon-disi",
      "h2": "Sezon dışında",
-     "html": "<p>Kasım ile mart arası İzmir'de denizde kullanım azalır, ama bu dönem cihazı tanımak ve sezona hazırlanmak için iyi bir zamandır. Kapalı veya ısıtmalı bir havuzda hız modlarını ve yüzerlik ayarını deneyebilirsiniz. Kış depolamasında bataryayı yaklaşık yarı dolulukta, serin ve kuru bir yerde saklayın; birkaç ayda bir kontrol edin. Sezon başında contaları, pervaneyi ve batarya kilidini gözden geçirin. Ayrıntılı liste <a href=\"/rehber/batarya-ve-bakim\">batarya ve bakım rehberinde</a>.</p>"
+     "html": "<p>Kasım ile mart arası İzmir'de denizde kullanım azalır, ama bu dönem cihazı tanımak ve sezona hazırlanmak için iyi bir zamandır. Kapalı veya ısıtmalı bir havuzda hız modlarını ve yüzerlik ayarını deneyebilirsiniz. Kış depolamasında bataryayı yaklaşık yarı dolulukta, serin ve kuru bir yerde saklayın; birkaç ayda bir kontrol edin. Sezon başında contaları, pervaneyi ve batarya kilidini gözden geçirin. Sezon kapanışını adım adım <a href=\"/rehber/kisin-scooter-saklama\">kışın scooter saklama yazısında</a>, genel bakım listesini <a href=\"/rehber/batarya-ve-bakim\">batarya ve bakım rehberinde</a> bulabilirsiniz.</p>"
     },
     {
      "id": "servis",
@@ -365,7 +366,8 @@
     "izmir-ve-ege-kullanim",
     "guvenli-kullanim",
     "model-secim-rehberi",
-    "batarya-ve-bakim"
+    "batarya-ve-bakim",
+    "kisin-scooter-saklama"
    ],
    "faq": [
     {
