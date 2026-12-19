@@ -692,6 +692,20 @@
    "v": 2,
    "alindi": "2026-12-04"
   },
+  "https://cdn.shopify.com/s/files/1/0036/9203/6214/files/2G1A7396.jpg?width=1600": {
+   "id": "24ddf6af2423",
+   "w": [
+    480,
+    960,
+    1600,
+    2400
+   ],
+   "ow": 5376,
+   "oh": 3584,
+   "v": 2,
+   "kaynak": "https://cdn.shopify.com/s/files/1/0036/9203/6214/files/2G1A7396.jpg",
+   "alindi": "2026-12-19"
+  },
   "https://cdn.shopify.com/s/files/1/0036/9203/6214/files/2G1A8883.png": {
    "id": "e5a6b56b1e6f",
    "w": [
