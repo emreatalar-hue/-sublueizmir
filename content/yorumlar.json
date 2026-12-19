@@ -103,6 +103,16 @@
   ],
   "vapor": [
    {
+    "ad": "Serena T.",
+    "puan": 5,
+    "metin": "Tekneden Akdeniz'i keşfetmek için epey bir makine; deneyimi gerçekten heyecanlı kılacak kadar performansı var",
+    "tarih": "2026-11-23",
+    "kaynak": "store.sublue.com",
+    "url": "https://store.sublue.com/products/vapor",
+    "ceviri": "en",
+    "orijinal": "Quite a machine for exploring the Mediterranean from a boat with enough performance to make the experience genuinely exciting"
+   },
+   {
     "ad": "Gareth W.",
     "puan": 5,
     "metin": "İşte teknede geçirilecek bir gün için tam anlamıyla doğru bir ekipman. Ne heyecan ama.",
@@ -177,6 +187,16 @@
   ],
   "hagul-ez": [
    {
+    "ad": "Linnea S.",
+    "puan": 5,
+    "metin": "Havuzda geçen sıradan bir öğleden sonrayı çocuklar için biraz daha heyecanlı hâle getiren türden bir şey.",
+    "tarih": "2026-11-26",
+    "kaynak": "store.sublue.com",
+    "url": "https://store.sublue.com/products/sublue-ez",
+    "ceviri": "en",
+    "orijinal": "Just the sort of thing that makes a regular afternoon in the pool a bit more exciting for the kids"
+   },
+   {
     "ad": "Laura S.",
     "puan": 5,
     "metin": "Su altı scooter'ını ilk denediğimde alışkanlıktan bacaklarımı hareket ettirip duruyordum. Sonra biraz gevşedim ve gezintinin tadını çıkardım; kendimi taşınmaya bırakıp etrafıma baktım. Bana kalsaydı suda daha epey bir süre kalırdım.",
@@ -198,6 +218,16 @@
    }
   ],
   "navbow-plus": [
+   {
+    "ad": "Heath M.",
+    "puan": 5,
+    "metin": "Bu güzelliği kıyıya götürmek için sabırsızlanıyorum",
+    "tarih": "2026-12-10",
+    "kaynak": "store.sublue.com",
+    "url": "https://store.sublue.com/products/navbow-plus",
+    "ceviri": "en",
+    "orijinal": "Can't wait to take this beauty down to the coast"
+   },
    {
     "ad": "Warren D.",
     "puan": 5,
@@ -251,6 +281,16 @@
   ],
   "bn-pro": [
    {
+    "ad": "Elodie W.",
+    "puan": 5,
+    "metin": "Havuz bakımını azaltan her şeye oyum var, özellikle de havuzun sürekli kullanıldığı yaz aylarında.",
+    "tarih": "2026-11-16",
+    "kaynak": "store.sublue.com",
+    "url": "https://store.sublue.com/products/bn-pro",
+    "ceviri": "en",
+    "orijinal": "Anything that cuts down on pool maintenance gets my vote especially during the summer when the pool is in constant use"
+   },
+   {
     "ad": "Imogen C.",
     "puan": 5,
     "metin": "Kahvaltıdan önce çalıştırdım, yüzmeye hazır olduğumuzda havuz halledilmişti; yoğun bir ev için oldukça kullanışlı.",
@@ -283,6 +323,16 @@
   ],
   "swii": [
    {
+    "ad": "Romilly F.",
+    "puan": 5,
+    "metin": "Gözetim altında havuzda geçen bir öğleden sonra küçükleri eğlendirmenin harika bir yolu gibi görünüyor",
+    "tarih": "2026-11-21",
+    "kaynak": "store.sublue.com",
+    "url": "https://store.sublue.com/products/swii",
+    "ceviri": "en",
+    "orijinal": "Looks like a brilliant way to keep the little ones entertained during a supervised afternoon in the pool"
+   },
+   {
     "ad": "Zoe H.",
     "puan": 5,
     "metin": "Ben havuzda onunla birlikteyken kızım Swii'yi denedi. İlk başta oldukça sessizdi, nasıl bir his olduğuna alışmaya çalışıyordu. Sonra başını kaldırıp bana o sırıtışla baktı. Sanırım onu sevdiğine o an karar verdi.",
@@ -314,6 +364,46 @@
    }
   ],
   "mix": [
+   {
+    "ad": "Karl D.",
+    "puan": 5,
+    "metin": "Hâlâ elime ulaşmadı",
+    "tarih": "2026-12-15",
+    "kaynak": "store.sublue.com",
+    "url": "https://store.sublue.com/products/mix",
+    "ceviri": "en",
+    "orijinal": "Still not arrived"
+   },
+   {
+    "ad": "Natalia T.",
+    "puan": 5,
+    "metin": "çocuklar için en iyi Noel hediyesi",
+    "tarih": "2026-12-10",
+    "kaynak": "store.sublue.com",
+    "url": "https://store.sublue.com/products/mix",
+    "ceviri": "en",
+    "orijinal": "best christmas gift for kids"
+   },
+   {
+    "ad": "Jia W.",
+    "puan": 5,
+    "metin": "Berrak suda rahat bir yüzüş için mükemmel. Karmaşık hiçbir şey yok, sadece bol eğlence.",
+    "tarih": "2026-11-21",
+    "kaynak": "store.sublue.com",
+    "url": "https://store.sublue.com/products/mix",
+    "ceviri": "en",
+    "orijinal": "Perfect for a relaxing swim in clear water. Nothing complicated, just a lot of fun."
+   },
+   {
+    "ad": "Reid F.",
+    "puan": 5,
+    "metin": "Bir hafta sonu kaçamağına götürecek kadar küçük ve tur atarak yüzmekten kesinlikle daha ilginç.",
+    "tarih": "2026-11-20",
+    "kaynak": "store.sublue.com",
+    "url": "https://store.sublue.com/products/mix",
+    "ceviri": "en",
+    "orijinal": "Small enough for a weekend away and definitely more interesting than swimming laps"
+   },
    {
     "ad": "佳宜 黄.",
     "puan": 5,
@@ -357,6 +447,16 @@
   ],
   "mixpro": [
    {
+    "ad": "Gilbert C.",
+    "puan": 5,
+    "metin": "İyi görünüyor, denemek için sabırsızlanıyorum.!!",
+    "tarih": "2026-12-16",
+    "kaynak": "store.sublue.com",
+    "url": "https://store.sublue.com/products/mixpro",
+    "ceviri": "en",
+    "orijinal": "Looks good, can’t wait to try it.!!"
+   },
+   {
     "ad": "Eddie T.",
     "puan": 5,
     "metin": "Cozumel'de şnorkelle dolaşmak için harika. Bu kadar kompakt olmasına göre epey güçlü ve fazla yorulmadan resifin iyi bir bölümünü gezebiliyorsunuz. Karayipler'deki tatilleri daha da keyifli hâle getiren aletlerden.",
@@ -398,6 +498,26 @@
    }
   ],
   "h1": [
+   {
+    "ad": "Sam P.",
+    "puan": 5,
+    "metin": "kargo süper hızlı",
+    "tarih": "2026-12-10",
+    "kaynak": "store.sublue.com",
+    "url": "https://store.sublue.com/products/h1-smart-waterproof-phone-case",
+    "ceviri": "en",
+    "orijinal": "shipping super fast"
+   },
+   {
+    "ad": "Dawson K.",
+    "puan": 5,
+    "metin": "Tatilde ayrı bir su altı kamerası taşımaya pratik bir alternatif.",
+    "tarih": "2026-11-15",
+    "kaynak": "store.sublue.com",
+    "url": "https://store.sublue.com/products/h1-smart-waterproof-phone-case",
+    "ceviri": "en",
+    "orijinal": "A practical alternative to carrying a separate underwater camera on holiday"
+   },
    {
     "ad": "Emiliano C.",
     "puan": 5,
