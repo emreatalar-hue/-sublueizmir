@@ -152,6 +152,10 @@
   "rehber/navbow-plus-sensorler-ve-alarm-ayarlari.html": {
    "title": "Navbow+ sensörleri: pusula kalibrasyonu ve alarm ayarları",
    "desc": "Navbow+'ta pusula ve derinlik sensörü kalibrasyonu, manyetik sapma, tatlı/tuzlu su ayarı, derinlik ve dönüş alarmları ile dalış günlüğü aktarımı."
+  },
+  "rehber/villa-kiraya-verenler-scooter-ve-havuz-robotu.html": {
+   "title": "Villa kiraya verenler için scooter ve havuz robotu kuralları",
+   "desc": "Kiralık villada misafire hangi scooter teslim edilir, hangi kurallar yazılır, havuz robotu ne zaman çalışır? Teslim ve iade kontrol listesiyle."
   }
  }
 }
