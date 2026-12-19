@@ -203,6 +203,10 @@
      "a": "BlueNexus 3 saate kadar çalışır. BN Pro da 180 dakikaya (3 saat) kadar çalışır. Her iki model de yaklaşık 3,5 saatte şarj olur."
     },
     {
+     "q": "Havuz robotu telefondan kontrol edilir mi, temizlik zamanlanabilir mi?",
+     "a": "Evet, her iki model de SUBLUE ROBOT uygulamasıyla Wi-Fi üzerinden uzaktan kontrol edilir ve OTA (internet üzerinden yazılım) güncellemeleri alır. BN Pro'da uygulamadan temizliği zamanlayabilir, temizlik haritasını gerçek zamanlı izleyebilir, alarm bildirimleri alabilir ve geçmiş temizlik kayıtlarına bakabilirsiniz. Uygulamayı ilk kez kurarken takıldığınız bir adım olursa WhatsApp'tan yazın, birlikte bakalım."
+    },
+    {
      "q": "Duvar, basamak ve su hattını da temizler mi?",
      "a": "Her iki model de zemin ve duvarları temizler. BlueNexus ayrıca basamak ve su hattını da temizler; BN Pro basamaklara tırmanabilir, ancak basamak temizliği için tasarlanmamıştır. Temizlik bitince su hattında havuz kenarına yanaşma (park) özelliği ise yalnızca BN Pro'dadır."
     },
