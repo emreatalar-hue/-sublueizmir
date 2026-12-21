@@ -156,6 +156,10 @@
   "rehber/villa-kiraya-verenler-scooter-ve-havuz-robotu.html": {
    "title": "Villa kiraya verenler için scooter ve havuz robotu kuralları",
    "desc": "Kiralık villada misafire hangi scooter teslim edilir, hangi kurallar yazılır, havuz robotu ne zaman çalışır? Teslim ve iade kontrol listesiyle."
+  },
+  "rehber/bn-pro-ilk-kurulum-ve-geoguru-haritalama.html": {
+   "title": "BN Pro kurulumu: GeoGuru haritalama, modlar ve tuzlu su",
+   "desc": "SUBLUE BN Pro havuz robotunun ilk kurulumu: şamandıra ve uygulama, su koşulları, GeoGuru™ haritalama sınırları, mod seçimi ve tuzlu su karşı ağırlığı."
   }
  }
 }
