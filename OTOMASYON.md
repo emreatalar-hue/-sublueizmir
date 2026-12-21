@@ -109,6 +109,7 @@ Sırayla dört kaynağa bak; her biri için yalnızca **gerçekten yeni ve uygun
 - Yorum metni **değiştirilmeden** alınır (yazım hatası düzeltilmez, kısaltılmaz; çok uzunsa o yorum alınmaz). Yabancı dildeki yorum Türkçeye sadık şekilde çevrilir; `ceviri` alanına dil kodu (`en`), `orijinal` alanına özgün metin yazılır.
 - Kişi adı gizlilik için **ad + soyadın baş harfi** biçiminde yazılır ("Mehmet K."); yalnızca kullanıcı adı varsa o yazılır.
 - Olumsuz yorumlar da gerçekse **ayıklanmaz**; seçici davranmak güveni zedeler. Hakaret, kişisel bilgi (telefon, adres), reklam/spam içeren yorumlar alınmaz.
+- Ürünü henüz kullanmadan yazılmış yorumlar (kargo/teslim durumu, hediye beklentisi, "sabırsızlanıyorum", "henüz kullanmadım", "görünüşe göre" gibi ürün deneyimi içermeyenler) **eklenmez**. Daha önce eklenmişse silinmez, `"kullanilmadan": true` ile işaretlenir; sayfada gösterilmez, ortalama puana ve yorum sayısına katılmaz.
 - Biçim (`content/yorumlar.json` → `yorumlar` → `<ürün slug>`):
 ```json
 { "ad": "Mehmet K.", "puan": 5, "metin": "…", "tarih": "2026-11-20", "kaynak": "sualtiscooter.com", "url": "https://www.sualtiscooter.com/…" }

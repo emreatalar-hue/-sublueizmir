@@ -107,12 +107,45 @@ test('kullanıcı yorumları: yalnızca kaynağı belli gerçek yorumlar', () =>
       if (!hosts) e('kaynak izinli listede değil: ' + y.kaynak);
       let h = ''; try { h = new URL(y.url).host; } catch { e('url geçersiz'); }
       if (hosts && h && (!y.url.startsWith('https://') || !hosts.includes(h))) e('url, kaynak sitesine ait olmalı: ' + y.url);
+      if (y.kullanilmadan !== undefined && typeof y.kullanilmadan !== 'boolean') e('kullanilmadan alanı true/false olmalı');
       if (y.ceviri !== undefined && (!/^[a-z]{2}$/.test(y.ceviri) || typeof y.orijinal !== 'string' || y.orijinal.length < 15)) e('çeviri yorumda dil kodu ve orijinal metin zorunlu');
       const key = (y.metin || '').toLowerCase().replace(/\s+/g, ' ').trim();
       if (seen.has(key)) e('aynı yorum iki kez'); seen.add(key);
     });
   }
   assert.deepStrictEqual(errs, []);
+});
+
+test('ürün kullanılmadan yazılan yorumlar işaretli ve sayfada gösterilmiyor', async () => {
+  const Y = C('yorumlar.json').yorumlar || {};
+  // Emre'nin isteği (2026-12-21): bu yorumlar ürün deneyimi içermez; silinmez, işaretlenir.
+  const KULLANILMADAN = [
+    ['navbow', 'Henüz kullanamadım ama tertemiz ve harika'],
+    ['navbow-plus', "Can't wait to take this beauty down to the coast"],
+    ['mixpro', 'Looks good, can’t wait to try it.!!'],
+    ['mix', 'Still not arrived'],
+    ['swii', 'Looks like a brilliant way to keep the little ones entertained'],
+  ];
+  const { gosterilenYorumlar, kaynakAdi, kaynakOzet } = await import('../lib/site.js');
+  for (const [slug, parca] of KULLANILMADAN) {
+    const y = (Y[slug] || []).find((x) => (x.metin || '').includes(parca) || (x.orijinal || '').includes(parca));
+    assert.ok(y, `${slug}: yorum bulunamadı (${parca})`);
+    assert.strictEqual(y.kullanilmadan, true, `${slug}: kullanilmadan: true olmalı (${parca})`);
+    assert.ok(!gosterilenYorumlar(slug).includes(y), `${slug}: işaretli yorum gösterilmemeli`);
+  }
+  for (const [slug, list] of Object.entries(Y)) {
+    const g = gosterilenYorumlar(slug);
+    assert.strictEqual(g.length, list.filter((y) => y.kullanilmadan !== true).length, slug);
+    assert.ok(g.every((y, i) => i === 0 || g[i - 1].tarih >= y.tarih), `${slug}: en yeni üstte`);
+  }
+  // Saf süzgeç: yalnız işaretli yorumlar düşer; hepsi işaretliyse liste boş kalır (bölüm çıkmaz)
+  const T = { a: [{ tarih: '2026-01-01', kaynak: 'Hepsiburada' }, { tarih: '2026-02-01', kaynak: 'store.sublue.com', kullanilmadan: true }, { tarih: '2026-03-01', kaynak: 'store.sublue.com', kullanilmadan: false }], b: [{ tarih: '2026-01-01', kullanilmadan: true }] };
+  assert.deepStrictEqual(gosterilenYorumlar('a', T).map((y) => y.tarih), ['2026-03-01', '2026-01-01']);
+  assert.deepStrictEqual(gosterilenYorumlar('b', T), []);
+  assert.deepStrictEqual(gosterilenYorumlar('yok', T), []);
+  assert.strictEqual(kaynakOzet(gosterilenYorumlar('a', T)), 'store.sublue.com ve Hepsiburada');
+  assert.strictEqual(kaynakAdi('store.sublue.com'), 'store.sublue.com (SUBLUE resmi mağazası)');
+  assert.strictEqual(kaynakAdi('Hepsiburada'), 'Hepsiburada');
 });
 
 // ---- kategori sayfaları, karşılaştırma ve yönlendirmeler: sayfaya doğrudan HTML olarak basılan içerik güvenli olmalı

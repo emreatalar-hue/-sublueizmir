@@ -2,7 +2,7 @@
 // Hepsi sunucu bileşenidir; etkileşimler public/assets/app.js tarafından eklenir (aynı sınıf adları).
 import { Fragment } from 'react';
 import { tl, pyRound, quote } from '@/lib/util';
-import { CATEGORIES, catPage, KPAGES, CONTACT, SERVIS, INSTAGRAM, IG_HANDLE, SS, SITE, GUIDES, GCATN, OOS_TXT, DISTRICTS, YORUMLAR, trDate, short, wa, img, srcset } from '@/lib/site';
+import { CATEGORIES, catPage, KPAGES, CONTACT, SERVIS, INSTAGRAM, IG_HANDLE, SS, SITE, GUIDES, GCATN, OOS_TXT, DISTRICTS, gosterilenYorumlar, kaynakAdi, kaynakOzet, trDate, short, wa, img, srcset } from '@/lib/site';
 import { Logo, IgIcon, Truck, Pin, Shield, Chat, Ic } from './ikonlar';
 
 /** <script> içine güvenle gömülecek JSON */
@@ -334,14 +334,15 @@ const Stars = ({ n }) => <span className="ystar" role="img" aria-label={`5 üzer
  * Not: Başka sitelerden alınan yorumlar için yapılandırılmış veri (AggregateRating) eklenmez; Google kurallarına aykırıdır.
  */
 export function Yorumlar({ p }) {
-  const ys = [...(YORUMLAR[p.slug] || [])].sort((a, b) => (a.tarih < b.tarih ? 1 : -1));
+  // Ürün kullanılmadan yazılan yorumlar gösterilmez; ortalama ve sayı yalnız gösterilenlerden hesaplanır.
+  const ys = gosterilenYorumlar(p.slug);
   if (!ys.length) return null;
   const ort = ys.reduce((s, y) => s + y.puan, 0) / ys.length;
   return (
     <section className="wrap sec yorumlar" id="yorumlar" aria-labelledby="yorum-h">
       <div className="y-head">
         <h2 id="yorum-h">Kullanıcı yorumları</h2>
-        <div className="y-ort"><b>{ort.toFixed(1).replace('.', ',')}</b><Stars n={Math.round(ort)} /><span>{ys.length} yorum</span></div>
+        <div className="y-ort"><b>{ort.toFixed(1).replace('.', ',')}</b><Stars n={Math.round(ort)} /><span>{ys.length} yorum · {kaynakOzet(ys)}&apos;dan</span></div>
       </div>
       <div className="y-list">
         {ys.slice(0, 12).map((y, i) => (
@@ -349,11 +350,11 @@ export function Yorumlar({ p }) {
             <div className="y-top"><Stars n={y.puan} /><time dateTime={y.tarih}>{trDate(y.tarih)}</time></div>
             <blockquote>{y.metin}</blockquote>
             {y.ceviri && y.orijinal && <details className="y-or"><summary>Orijinal ({DIL[y.ceviri] || y.ceviri})</summary><p lang={y.ceviri}>{y.orijinal}</p></details>}
-            <figcaption><b>{y.ad}</b> · <a href={y.url} {...ext}>{y.kaynak}</a>{y.ceviri ? ` · ${DIL[y.ceviri] || y.ceviri} dilinden çevrildi` : ''}</figcaption>
+            <figcaption><b>{y.ad}</b>{y.ceviri ? ` · ${DIL[y.ceviri] || y.ceviri} dilinden çevrildi` : ''}<span className="y-kay">Kaynak: <a href={y.url} {...ext}>{kaynakAdi(y.kaynak)}</a></span></figcaption>
           </figure>
         ))}
       </div>
-      <p className="y-not">Yorumlar belirtilen kaynaklardan alınmıştır; çevrilenler işaretlidir. İçerikleri yazarlarına aittir.</p>
+      <p className="y-not">Yorumlar, belirtilen kaynaklarda o kaynağın müşterileri tarafından yazılmıştır; sublueizmir.com&apos;da yapılan satın alımlara ait değildir. Çevrilenler işaretlidir. İçerikleri yazarlarına aittir.</p>
     </section>
   );
 }
