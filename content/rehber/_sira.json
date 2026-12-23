@@ -1,6 +1,7 @@
 {
  "_aciklama": "Rehber yazılarının sırası. Yeni yazı: content/rehber/<slug>.html oluşturup slug'ı buraya ekleyin.",
  "order": [
+  "h1-plus-derinlik-verisi-ve-renk-duzeltme",
   "bn-pro-ilk-kurulum-ve-geoguru-haritalama",
   "villa-kiraya-verenler-scooter-ve-havuz-robotu",
   "navbow-plus-sensorler-ve-alarm-ayarlari",

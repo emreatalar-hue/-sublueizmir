@@ -160,6 +160,10 @@
   "rehber/bn-pro-ilk-kurulum-ve-geoguru-haritalama.html": {
    "title": "BN Pro kurulumu: GeoGuru haritalama, modlar ve tuzlu su",
    "desc": "SUBLUE BN Pro havuz robotunun ilk kurulumu: şamandıra ve uygulama, su koşulları, GeoGuru™ haritalama sınırları, mod seçimi ve tuzlu su karşı ağırlığı."
+  },
+  "rehber/h1-plus-derinlik-verisi-ve-renk-duzeltme.html": {
+   "title": "H1+ derinlik verisi, AI renk düzeltme ve dalış günlüğü",
+   "desc": "SUBLUE H1+ kılıfında derinlik ve sıcaklık verisini görüntüye eklemek, AI renk düzeltme, sızdırmazlık testi ve SublueGo eşleştirmesi."
   }
  }
 }
