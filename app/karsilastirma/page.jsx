@@ -42,7 +42,7 @@ export default function Karsilastirma() {
         </div>
       </section>
       <section className="wrap sec reveal" id="scooter">
-        <h2>Su altı scooter&apos;ları — ayrıntılı karşılaştırma</h2>
+        <h2>Su altı scooter&apos;ları: ayrıntılı karşılaştırma</h2>
         <div className="cmp-pick" aria-label="Karşılaştırılacak modeller">{SC.map((r) => <label key={r.slug}><input type="checkbox" defaultChecked data-m={r.slug} /> {nm(r.slug)}</label>)}</div>
         <p className="hint">Modelleri seçin veya çıkarın; hız, süre, derinlik ve ağırlık başlıklarına tıklayarak sıralayın. Tablo yana kaydırılabilir.</p>
         <div className="scroll">

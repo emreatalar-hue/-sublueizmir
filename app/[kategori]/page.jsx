@@ -95,7 +95,7 @@ export default async function Kategori({ params }) {
       )}
       {guides.length > 0 && <section className="wrap sec"><h2>İlgili rehberler</h2><div className="gcards">{guides.map((g) => <GuideCard key={g.slug} g={g} />)}</div></section>}
       <section className="wrap sec reveal">
-        <div className="svc"><div><h2>Karar vermekte zorlanıyor musunuz?</h2><p>Kullanım amacınızı yazın, size uygun modeli birlikte seçelim.</p></div>
+        <div className="svc"><div><h2>Hangisini alacağınızdan emin değil misiniz?</h2><p>Nerede ve kimin kullanacağını yazın, modeli birlikte seçelim.</p></div>
           <a className="btn btn-wa" href={wa(`Merhaba, ${k.h1} için model önerisi almak istiyorum.`)} {...ext} data-ev="whatsapp_click">WhatsApp&apos;tan Danışın</a></div>
       </section>
       {ld.map((d, i) => <JsonLd key={i} data={d} />)}

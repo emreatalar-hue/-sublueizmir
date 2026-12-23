@@ -8,14 +8,13 @@ export const metadata = meta('rehber/index.html', '/rehber', 'Rehber & Bilgi Mer
   'Su altı scooter seçimi, güvenli kullanım, batarya bakımı, uçakla seyahat, su altı çekim ve havuz robotu rehberleri.');
 
 export default function RehberIndex() {
-  const tot = GUIDES.reduce((s, x) => s + x.words, 0);
   return (
     <Shell cat={liveCatalog()}>
       <section className="ghero gidx" style={{ backgroundImage: `url('${img(GUIDES[0].img, 1600)}')` }}>
         <div className="wrap">
           <nav className="bc"><a href="/">Ana Sayfa</a> › <span>Rehber</span></nav>
           <h1>Rehber &amp; Bilgi Merkezi</h1>
-          <p>Su altı scooter&apos;larını ve SUBLUE&apos;yu tanımak, doğru modeli seçmek, güvenle kullanmak ve yıllarca sorunsuz kullanmak için hazırladığımız {GUIDES.length} rehber. Toplam {tot.toLocaleString('tr-TR')} kelime, sade Türkçe.</p>
+          <p>Model seçimi, güvenli kullanım, batarya bakımı, seyahat, su altı çekimi ve havuz robotları üzerine {GUIDES.length} yazı.</p>
         </div>
       </section>
       <section className="wrap sec">

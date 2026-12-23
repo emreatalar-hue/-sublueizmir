@@ -81,7 +81,7 @@ export default async function Rehber({ params }) {
           <div className="wrap">
             <nav className="bc" aria-label="Konum"><a href="/">Ana Sayfa</a> › <a href="/rehber">Rehber</a> › <span>{GCATN[g.cat]}</span></nav>
             <h1>{g.title}</h1><p>{g.desc}</p>
-            <div className="gmeta"><Ic n="book" size={16} /> {g.mins} dk okuma · {g.words} kelime · {g.updated ? 'Güncelleme' : 'Yayın'}: {trDate(g.updated || g.date)} · SUBLUE İzmir</div>
+            <div className="gmeta"><Ic n="book" size={16} /> {g.mins} dk okuma · {g.updated ? 'Güncelleme' : 'Yayın'}: {trDate(g.updated || g.date)} · SUBLUE İzmir</div>
           </div>
         </header>
         <div className="wrap glay">
@@ -95,12 +95,12 @@ export default async function Rehber({ params }) {
             {gv.length > 0 && (
               <>
                 <h2 id={'b' + heads.length}>Videolarla öğrenin</h2>
-                <p>Bu konuyu pekiştirmek için seçtiğimiz videolar. Listeden bir videoya dokunarak oynatabilirsiniz; Türkçe videolar Erke Marine, Sailing Mia ve SUBLUE kanallarından.</p>
+                <p>Konuyla ilgili videolar. Oynatmak için listeden birine dokunun.</p>
                 <div className="gvid"><Player vs={gv} /></div>
               </>
             )}
             <div className="gnext"><span>Sıradaki yazı</span><a href={`/rehber/${nxt.slug}`}>{nxt.title} →</a></div>
-            <p className="gdisc">Bu içerik genel bilgilendirme amaçlıdır. Teknik değerler üreticinin yayımladığı verilere dayanır ve kullanım koşullarına göre değişebilir. Güvenlik için her zaman ürünün kullanım kılavuzunu ve yerel kuralları esas alın.</p>
+            <p className="gdisc">Teknik değerler üretici verileridir ve kullanım koşullarına göre değişebilir; güvenlik için ürünün kullanım kılavuzunu ve yerel kuralları esas alın.</p>
           </div>
         </div>
       </article>

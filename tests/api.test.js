@@ -37,7 +37,7 @@ test('sunucu başlangıç kodu (instrumentation) hata vermeden çalışır', asy
 });
 
 test('sayfalar, 404, sağlık, sitemap/robots/manifest', async () => {
-  let r = await req('/'); assert.strictEqual(r.status, 200); assert.match(await r.text(), /SUBLUE İzmir — Su Altı Scooter/);
+  let r = await req('/'); assert.strictEqual(r.status, 200); assert.match(await r.text(), /SUBLUE İzmir: Su Altı Scooter/);
   r = await req('/urunler/vapor'); assert.strictEqual(r.status, 200); assert.match(await r.text(), /<h1>SUBLUE VAPOR<\/h1>/);
   r = await req('/rehber/batarya-ve-bakim'); assert.strictEqual(r.status, 200);
   r = await req('/urunler/olmayan'); assert.strictEqual(r.status, 404); assert.match(await r.text(), /Sayfa bulunamadı/);

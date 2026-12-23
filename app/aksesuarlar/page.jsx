@@ -14,7 +14,7 @@ export default function Aksesuarlar() {
   return (
     <Shell cat={cat}>
       <section className="wrap sec">
-        <h1>Aksesuarlar</h1><p className="lead">Bataryalar, sırt çantaları ve daha fazlası.</p>
+        <h1>Aksesuarlar</h1><p className="lead">Yedek bataryalar, şarj cihazları, sırt çantaları ve çekim aksesuarları.</p>
         <div className="accs">
           {AKS.accessories.map((a) => {
             const pm = a.url ? a.url.split('-').pop() : '';

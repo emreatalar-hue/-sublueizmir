@@ -59,7 +59,7 @@
   },
   "urunler/hagul-ez.html": {
    "title": "SUBLUE Hagul EZ Çocuk Deniz Scooter | SUBLUE İzmir",
-   "desc": "SUBLUE Hagul EZ: 3,5 kg, 15 m derinlik, 1,4 m/s, 50 dk'ya kadar kullanım. İlk su altı scooter deneyimi için kolay ve sezgisel; 8 yaş altına önerilmez."
+   "desc": "SUBLUE Hagul EZ: 3,5 kg, 15 m derinlik, 1,4 m/s, 50 dk'ya kadar kullanım. İki düğmeyle çalışan basit model; üretici 8 yaş altına önermez."
   },
   "urunler/h1-plus.html": {
    "title": "SUBLUE H1+ Su Geçirmez Telefon Kılıfı | SUBLUE İzmir",
@@ -91,7 +91,7 @@
   },
   "rehber/su-alti-scooter-nedir.html": {
    "title": "Su altı scooter'ı nedir? Prensip, terimler ve efsaneler",
-   "desc": "Su altı scooter'ı (DPV) nasıl çalışır; hız, itki, Wh ve yüzerlik ne demek? Temel terimler sözlüğü ve en yaygın 10 efsanenin doğrusu tek rehberde."
+   "desc": "Su altı scooter'ı (DPV) nasıl çalışır; hız, itki, Wh ve yüzerlik ne demek? Temel terimler sözlüğü ve en yaygın 10 efsanenin doğrusu."
   },
   "rehber/model-secim-rehberi.html": {
    "title": "En iyi sea scooter hangisi? SUBLUE model seçim rehberi",
@@ -115,11 +115,11 @@
   },
   "rehber/su-alti-cekim.html": {
    "title": "Scooter ile su altı çekimi ve doğru şnorkel ekipmanı",
-   "desc": "H1 / H1+ telefon kılıfı ve aksiyon kamerası montajı, çekim teknikleri; maske, şnorkel, palet, neopren ve yüzey şamandırası seçimi tek rehberde."
+   "desc": "H1 / H1+ telefon kılıfı ve aksiyon kamerası montajı, çekim teknikleri; maske, şnorkel, palet, neopren ve yüzey şamandırası seçimi."
   },
   "rehber/izmir-ve-ege-kullanim.html": {
    "title": "İzmir ve Ege'de scooter: koylar, deniz canlıları, tekne",
-   "desc": "Ege'de su altı scooter'ı için mevsim, rüzgâr, bölge seçimi ve yerel kurallar; görebileceğiniz canlılar ve tekneden güvenli kullanım tek rehberde."
+   "desc": "Ege'de su altı scooter'ı için mevsim, rüzgâr, bölge seçimi ve yerel kurallar; görebileceğiniz canlılar ve tekneden güvenli kullanım."
   },
   "rehber/dalis-teknikleri.html": {
    "title": "Scooter'la dalış teknikleri: duruş, trim ve dalış türleri",
@@ -135,7 +135,7 @@
   },
   "rehber/sublue-uygulamasi-ve-yazilim-guncelleme.html": {
    "title": "SublueGo uygulaması ve OTA güncelleme rehberi | SUBLUE",
-   "desc": "SublueGo ve SUBLUE ROBOT uygulamaları: hangi ürünle çalışır, eşleştirme nasıl yapılır, yazılım güncellemesi adım adım. Resmi kılavuzlara göre."
+   "desc": "SublueGo ve SUBLUE ROBOT uygulamaları: hangi ürünle çalışır, eşleştirme ve kablosuz (OTA) yazılım güncellemesi nasıl yapılır?"
   },
   "rehber/kisin-scooter-saklama.html": {
    "title": "Kışın su altı scooter'ı nasıl saklanır? | SUBLUE",

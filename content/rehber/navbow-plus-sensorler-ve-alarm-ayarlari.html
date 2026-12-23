@@ -1,7 +1,7 @@
 <!--
 {
  "title": "Navbow+ pusula, derinlik ve sıcaklık sensörleri: kalibrasyon ve alarm ayarları",
- "desc": "Navbow+'ta pusula ve derinlik sensörü nasıl kalibre edilir, manyetik sapma ve tatlı/tuzlu su ayarı neden önemli, derinlik ve dönüş alarmı nasıl kurulur? Kılavuza göre.",
+ "desc": "Navbow+'ta pusula ve derinlik sensörü nasıl kalibre edilir, manyetik sapma ve tatlı/tuzlu su ayarı neden önemli, derinlik ve dönüş alarmı nasıl kurulur, dalış günlüğü telefona nasıl aktarılır?",
  "cat": "teknik",
  "mins": 7,
  "img": "https://cdn.shopify.com/s/files/1/0036/9203/6214/files/2021-10-09-11-37-41-72-selectEOSR6.jpg?width=1600",
@@ -16,9 +16,9 @@
  "date": "2026-12-17"
 }
 -->
-<p class="lede"><a href="../urunler/navbow-plus.html">Navbow+</a>'ın <a href="../urunler/navbow.html">Navbow</a>'la hızı ve itkisi aynıdır; aradaki en büyük fark sensörlerdir (bir de 2 saatlik hızlı şarj cihazının Navbow+'ın kutusundan çıkması): dahili dijital pusula, derinlik ve sıcaklık sensörleri, ekranda gösterilen yön bilgisi ve SublueGo uygulamasından kurulan derinlik ve batarya alarmları. Bu özellikler doğru ayarlanmazsa ekrandaki yön yanlış gösterilebilir, derinlik değeri suya göre kayabilir ve alarmlar hiç çalmayabilir. Bu yazıda SUBLUE'nun resmi Navbow+ kullanım kılavuzuna ve ürün sayfasına dayanarak sensörleri nasıl kalibre edeceğinizi, hangi ayarları yapmanız gerektiğini ve alarmları kendi dalış tarzınıza göre nasıl kuracağınızı anlatıyoruz. Kış ayları, yaz gelmeden bu ayarları evde sakin sakin yapmak için iyi bir zaman.</p>
+<p class="lede"><a href="../urunler/navbow-plus.html">Navbow+</a>'ın <a href="../urunler/navbow.html">Navbow</a>'la hızı ve itkisi aynıdır; aradaki en büyük fark sensörlerdir (bir de 2 saatlik hızlı şarj cihazının Navbow+'ın kutusundan çıkması): dahili dijital pusula, derinlik ve sıcaklık sensörleri, ekranda gösterilen yön bilgisi ve SublueGo uygulamasından kurulan derinlik ve batarya alarmları. Ayarlar yapılmazsa ekrandaki yön yanlış çıkabilir, derinlik değeri kayabilir, alarmlar hiç çalmayabilir. Aşağıdaki adımlar SUBLUE'nun resmi Navbow+ kullanım kılavuzundan ve ürün sayfasından alındı.</p>
 
-<h2><span id="sensorler"></span>Navbow+'ın sensörleri tam olarak neyi ölçüyor?</h2>
+<h2><span id="sensorler"></span>Navbow+'ın üç sensörü</h2>
 <p>SUBLUE'nun verdiği teknik değerlere göre Navbow+'ta üç sensör bulunur:</p>
 <table class="gtab"><thead><tr><th>Sensör</th><th>Doğruluk</th><th>Çözünürlük</th><th>Ekranda</th></tr></thead><tbody>
 <tr><td>Dijital pusula</td><td>±10°</td><td>1°</td><td>Yön (ör. "S 000°")</td></tr>
@@ -26,9 +26,9 @@
 <tr><td>Su sıcaklığı</td><td>±2 °C</td><td>0,1 °C</td><td>Anlık sıcaklık</td></tr>
 </tbody></table>
 <p>OLED ekranda bu değerlerin yanında batarya seviyesi, hız modu, tek el/çift el modu ve Bluetooth bağlantı durumu da görünür. Cihazın en fazla dalış derinliği 40 m, çalışma sıcaklığı 0–35 °C'dir.</p>
-<p>Tablodaki doğruluk değerleri önemlidir: ±10°'lik bir pusula, birkaç yüz metrelik bir koy geçişinde size genel bir yön verir, ama hassas bir seyir aleti değildir. ±0,5 m'lik derinlik sensörü de bir dalış bilgisayarının yerini tutmaz. SUBLUE'nun kılavuzu da kullanmadan önce derinlik değerini yedek bir derinlik göstergesiyle karşılaştırmanızı önerir. Navbow+'ın sensörlerini dalışınızı kolaylaştıran yardımcılar olarak görün; güvenliğinizi tek başına onlara emanet etmeyin.</p>
+<p>Doğruluk değerlerine dikkat edin: ±10°'lik bir pusula, birkaç yüz metrelik bir koy geçişinde size genel bir yön verir, ama hassas bir seyir aleti değildir. ±0,5 m'lik derinlik sensörü de bir dalış bilgisayarının yerini tutmaz. SUBLUE'nun kılavuzu da kullanmadan önce derinlik değerini yedek bir derinlik göstergesiyle karşılaştırmanızı önerir. Navbow+'ın sensörlerini dalışınızı kolaylaştıran yardımcılar olarak görün; güvenliğinizi tek başına onlara emanet etmeyin.</p>
 
-<h2><span id="kalibrasyon"></span>Pusula ve derinlik sensörünü nasıl kalibre ederim?</h2>
+<h2><span id="kalibrasyon"></span>Pusula ve derinlik sensörü kalibrasyonu</h2>
 <p>Kalibrasyon SublueGo uygulamasının kontrol panelindeki "cihaz kalibrasyonu" bölümünden yapılır ve pusula ile derinlik sensörünü birlikte kalibre eder. Uygulamayı ilk kez kuruyorsanız kurulum ve yazılım güncellemesi adımlarını <a href="sublue-uygulamasi-ve-yazilim-guncelleme.html">SublueGo uygulaması yazısında</a> bulabilirsiniz. Kılavuza göre adımlar şöyle:</p>
 <ol>
  <li>SublueGo'yu açın, telefonun Bluetooth'unu etkinleştirin ve Navbow+'ı uygulamaya bağlayın (iOS 12.0 ve üstü veya Android 7.0 ve üstü gerekir).</li>
@@ -45,14 +45,14 @@
 <p><b>Manyetik sapma (deklinasyon):</b> Pusula manyetik kuzeyi gösterir; haritalar ise coğrafi kuzeye göre çizilir. Aradaki açı bulunduğunuz yere göre değişir. Kılavuz, kullandığınız bölgenin sapma değerini güvenilir bir kaynaktan öğrenip SublueGo'ya girmenizi ister. Değer pozitif ya da negatif olabilir; manyetik iğne coğrafi kuzeyin doğusunu gösteriyorsa pozitiftir. Bulunduğunuz yerin güncel değerini ABD Ulusal Okyanus ve Atmosfer Dairesi'nin (NOAA) <a href="https://www.ngdc.noaa.gov/geomag/calculators/magcalc.shtml">manyetik alan hesaplayıcısı</a> gibi bir kaynaktan bulabilirsiniz. Bu ayar en çok yer değiştirdiğinizde önem kazanır: Ege'de ayarlanmış bir cihazı yurt dışındaki bir tatile götürüyorsanız değeri yeniden girin.</p>
 <p><b>Tatlı su / deniz suyu seçimi:</b> Tuzlu su tatlı sudan yoğundur; aynı basınç farklı derinliklere karşılık gelir. SublueGo'da kullandığınız suyun türünü seçmek derinlik ölçümünün doğruluğunu artırır. Havuzda deneme yapıp ardından denize geçiyorsanız ayarı değiştirmeyi unutmayın.</p>
 
-<h2><span id="alarmlar"></span>Derinlik ve dönüş alarmlarını nasıl kurmalıyım?</h2>
+<h2><span id="alarmlar"></span>Derinlik ve dönüş alarmları</h2>
 <p>Navbow+'ta iki ayarlanabilir alarm vardır; ikisi de SublueGo'dan kurulur ve uyarılar doğrudan cihazın ekranında gösterilir.</p>
 <ul>
  <li><b>Derinlik alarmı:</b> Uygulamada bir derinlik değeri belirlersiniz; bu derinlik aşıldığında cihaz uyarı verir. Kılavuza göre uyarıyı, beş saniye bekledikten sonra çok işlevli anahtara bir kez basarak kapatırsınız. Bundan bağımsız olarak 40 m cihazın sınırıdır: bu derinlik aşılırsa pervane durur, ekran alarm verir ve sesli uyarı çalar.</li>
  <li><b>Dönüş (batarya) hatırlatması:</b> Uygulamada bir batarya yüzdesi seçersiniz. Batarya bu seviyenin altına düştüğünde ekranda "PLEASE TURN BACK" yazısı çıkar. Çok işlevli anahtara bir kez basarak uyarıdan çıkarsınız.</li>
  <li><b>Sesli uyarı:</b> Uygulamada açarsanız batarya %30'un altına indiğinde cihaz sesli uyarı verir. Kılavuz ayrıca %30'da düşük batarya, %20'de çok düşük batarya uyarısı tanımlar; ekrandaki batarya simgesi buna göre yanıp söner.</li>
 </ul>
-<p>Alarmları ayarlarken kendinize şunu sorun: "Bu uyarıyı gördüğüm anda ne yapacağım?" Uyarının bir anlamı olması için ona karşılık gelen bir davranışınız olmalı. Aşağıdaki tablo bunu kurgulamanıza yardım eder:</p>
+<p>Her alarm için uyarıyı gördüğünüzde ne yapacağınızı önceden belirleyin. Kullanım şekline göre öneriler:</p>
 <table class="gtab"><thead><tr><th>Sizin durumunuz</th><th>Ne yapın?</th></tr></thead><tbody>
 <tr><td>Şnorkelle koy gezisi, sığ su</td><td>Derinlik alarmını genellikle indiğiniz derinlikten biraz daha derine kurun; alarm, farkında olmadan derine indiğinizi haber verir.</td></tr>
 <tr><td>Serbest dalış antrenmanı</td><td>Derinlik alarmını o günkü hedef derinliğinize kurun; ama derinliği asıl olarak kendi dalış bilgisayarınızdan takip edin ve asla yalnız dalmayın.</td></tr>
@@ -62,10 +62,10 @@
 </tbody></table>
 <p>Batarya ve dönüş payı konusundaki genel kuralları <a href="guvenli-kullanim.html">güvenli kullanım yazısında</a> ayrıntılı anlattık.</p>
 
-<h2><span id="gunluk"></span>Dalış günlüğü nasıl kaydediliyor, verilerimi nasıl alırım?</h2>
+<h2><span id="gunluk"></span>Dalış günlüğü ve veri aktarma</h2>
 <p>Navbow+ dalış verilerini kendi hafızasına kaydeder. Kılavuza göre kayıt, derinlik 1,2 m'yi geçtiğinde kendiliğinden başlar; derinlik 5 dakikadan uzun süre 1,2 m'nin altında kalınca, cihaz kapanınca, telefon Bluetooth ile bağlanınca veya bir arıza olduğunda biter. Veri saniyede bir örneklenir, bir kayıt en fazla 1 saat sürer ve süre dolunca yeni kayıt kendiliğinden başlar.</p>
 <p>Cihaz en fazla 60 kayıt saklar; hafıza dolunca en eski veriler silinir. Bu yüzden günlükleri düzenli aktarmak gerekir: SublueGo'nun kontrol panelinden günlük senkronizasyon sayfasını açın, aktarmak istediğiniz kayıtları seçin ve senkronize edin. Uygulama derinlik, sıcaklık ve konum bilgisini dalış kaydıyla birlikte gösterir ve paylaşmanızı sağlar.</p>
 <p>Bir püf noktası: telefonu Bluetooth ile bağlamak devam eden kaydı bitirir. Bir dalış gününün tamamını tek kayıtta görmek istiyorsanız senkronizasyonu gün sonunda, cihaz kıyıdayken yapın.</p>
 
 <h2><span id="izmir"></span>İzmir'den notlar</h2>
-<p>İzmir ve çevresinde Navbow+ kullanıyorsanız kalibrasyonu demir iskelelerin, marinaların çelik ponton bağlantılarının ve tekne motorlarının yanında değil, kumsalda ya da açık bir alanda yapın. Ege'de tuzlu suda dalacağınız için SublueGo'da deniz suyu seçiminin açık olduğundan emin olun; kışı havuzda deneme yaparak geçirdiyseniz bu ayar tatlı suda kalmış olabilir. Sezon açılışında cihazınızın yazılımını güncellemek, sensörleri kalibre etmek ya da alarm ayarlarını birlikte gözden geçirmek isterseniz bize WhatsApp'tan (+90 532 171 48 64) yazabilirsiniz; servis gereken durumlar SUBLUE'nun Türkiye distribütörü Erke Marine üzerinden yürütülür. Sensörlü bir model düşünüyorsanız <a href="../urunler/navbow-plus.html">Navbow+ ürün sayfasında</a> tüm teknik değerleri ve güncel fiyatı görebilirsiniz.</p>
+<p>İzmir'de kalibrasyonu demir iskelelerin, marinalardaki çelik ponton bağlantılarının ve tekne motorlarının yanında değil, kumsalda ya da açık bir alanda yapın. Kışı havuzda deneme yaparak geçirdiyseniz SublueGo'daki su ayarı tatlı suda kalmış olabilir; Ege'ye girmeden deniz suyuna alın. Navbow+'ın tüm teknik değerleri <a href="../urunler/navbow-plus.html">ürün sayfasında</a>.</p>

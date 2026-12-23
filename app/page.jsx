@@ -35,13 +35,13 @@ export default function Home() {
         })}
       </section>
       <section className="wrap intro">
-        <h1>SUBLUE İzmir — Su Altı Scooter ve Havuz Robotları</h1>
-        <p>SUBLUE&apos;nun su altı scooter&apos;ları, aile su oyuncakları, su altı görüntüleme ekipmanları ve akıllı havuz temizleme robotları. Tüm modelleri inceleyin, karşılaştırın, size uygun olanı seçin.</p>
+        <h1>SUBLUE İzmir: Su Altı Scooter ve Havuz Robotları</h1>
+        <p>SUBLUE&apos;nun su altı scooter&apos;ları, çocuk ve aile modelleri, su altı telefon kılıfları ve kablosuz havuz robotları. Her modelin teknik değerleri Türkçe; fiyat ve stok sualtiscooter.com&apos;dan güncel gelir.</p>
         <div className="intro-btns"><a className="btn" href="/karsilastirma">Modelleri Karşılaştır</a><a className="btn btn-wa" href={wa('Merhaba, bana uygun su altı scooter modelini öğrenmek istiyorum.')} {...ext}>WhatsApp&apos;tan Danışın</a></div>
       </section>
       <section className="wrap sec why">
         <div><b>12 model</b><span>Scooter, kılıf ve havuz robotu</span></div><div><b>Türkçe bilgi</b><span>Tüm özellikler ve teknik tablolar</span></div>
-        <div><b>Güvenli satın alma</b><span>sualtiscooter.com üzerinden</span></div><div><b>İzmir&apos;de destek</b><span>WhatsApp ve telefon ile</span></div>
+        <div><b>Faturalı, garanti belgeli</b><span>Satış sualtiscooter.com&apos;da</span></div><div><b>Bayraklı&apos;da bayi</b><span>WhatsApp, telefon, randevu</span></div>
       </section>
       <section className="wrap sec reveal" id="model-bulucu">
         <div className="finder">
@@ -56,7 +56,7 @@ export default function Home() {
       </section>
       <section className="wrap sec reveal">
         <div className="sec-h"><h2>Rehber &amp; Bilgi</h2><a className="more-l" href="/rehber">Tüm yazılar →</a></div>
-        <p className="lead">Satın almadan önce ve sonra bilmeniz gereken her şey: model seçimi, güvenlik, batarya bakımı, seyahat ve çekim.</p>
+        <p className="lead">Model seçimi, güvenli kullanım, batarya bakımı, uçakla seyahat ve su altı çekimi üzerine yazılar.</p>
         <div className="gcards">{newestGuides(3).map((g) => <GuideCard key={g.slug} g={g} />)}</div>
       </section>
       <RecentlyViewed />
@@ -82,7 +82,7 @@ export default function Home() {
       <section className="wrap sec reveal">
         <a className="ig-box" href={INSTAGRAM} {...ext}>
           <div className="ig-ic"><IgIcon /></div>
-          <div><h2>@{IG_HANDLE}</h2><p>Sublue Türkiye&apos;nin yeni ürünleri, kampanyaları, fuar haberleri ve kullanıcı videoları Instagram&apos;da. Takip edin, ilham alın.</p></div>
+          <div><h2>@{IG_HANDLE}</h2><p>Sublue Türkiye hesabında yeni ürünler, kampanyalar, fuar haberleri ve kullanıcı videoları paylaşılıyor.</p></div>
           <span className="btn btn-ig">Instagram&apos;da Takip Et</span>
         </a>
       </section>
