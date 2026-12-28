@@ -116,6 +116,35 @@ test('kullanıcı yorumları: yalnızca kaynağı belli gerçek yorumlar', () =>
   assert.deepStrictEqual(errs, []);
 });
 
+test('dış kaynaktan yeni yorum eklenmez; mevcut yorumlar değiştirilmez', async () => {
+  // Emre'nin kararı (2026-12-28): dış kaynaktan yeni yorum eklenmez; 28.12.2026'daki 73 yorum (68 görünür,
+  // 5 "kullanilmadan") kalır ve değiştirilmez. Her yorumun parmak izi aşağıdaki listede olmalıdır;
+  // listede olmayan (yeni ya da değiştirilmiş) yorum testi düşürür. Yorum çıkarmak serbesttir.
+  const { createHash } = await import('node:crypto');
+  const Y = C('yorumlar.json').yorumlar || {};
+  const IZ = new Set([
+    'c471192c7472c47c', '1b8481d845ccaf32', 'd427562b06624e60', '22ce8042587e8281', '3682d8d3eb3d66f0', '2863e2273db81d9d',
+    '08ea88c9163f5f6c', 'a378fb9828bccb65', 'a3845b0d7b5c9bd8', '0854393097cbe91b', '1f768c79c12e249e', 'f3fe2273df27215f',
+    'b0bbc4d95db18c6a', '8ab22a3f799fa3c8', '5a104f31baf2d4c7', '3289bd7b3f9375d9', 'b79ed6b0a1bbc564', '69ab1464d59a56bf',
+    '37ce932ed7b74330', '48d6acea267b60a1', 'd66760db2733f3a0', 'cc86154e736d22d5', 'cf3386d9cbcea612', '974dc3ccef84a765',
+    '5a159c3acb6c6581', '2e6f02ae1062b0b7', 'ea57f3d28b83216f', 'ea8ced70be4fd6d4', '7119143ca2a4e71d', 'ec54640282d7f9f8',
+    '725f78c19bf0a09c', '70d1100f21ec98be', '386c2ac3659a71cf', '9ae590e9827ec4be', 'aa58bebef85c1ce2', 'aff109d5399c80fd',
+    '6b638ae4f6dcb409', 'c93cb90e69c32f74', 'b895e39637c7308d', 'cb79503bdf48e1ed', 'd745a28084e97ba0', '2c5c21a1b21a86e3',
+    '023d89e18e8165c1', '569cb31a3c33f218', '025c0e2bcb666670', 'f5235f334ddd239b', '097c8e23ba56862e', '2432672989d4fc40',
+    '4c12477927d9c982', '8c3d1470571b629a', 'c21d7bf54d6774be', 'b864fd8b09105caf', '12143e8739e46bd2', '9fbc77a23dab8cf3',
+    '7b04626899f5747d', '8658a0491361a489', 'c073a196125e8993', 'c2ff2c1bb3136c74', '0804fffd6156b12f', 'd85284f2dadcfc6f',
+    'd310fa35acf23c20', '9df41cc44ae19740', 'bb50d28d5cfe053c', '0fbf448498eaa69d', '84cf0844e571f1f2', 'df76465401404336',
+    'b6c83e96edeaf0a2', '96253229f96044f9', '501e0958441d228d', '9e73940dbafb65d0', 'd3d757bfa81a1e63', '8ee54453d9b60ccd',
+    'ef410f0aea341bae',
+  ]);
+  const iz = (s, y) => createHash('sha256').update(JSON.stringify([s, y.ad, y.puan, y.metin, y.tarih, y.kaynak, y.url, y.kullanilmadan === true, y.ceviri || '', y.orijinal || ''])).digest('hex').slice(0, 16);
+  const tum = Object.entries(Y).flatMap(([s, l]) => (Array.isArray(l) ? l : []).map((y) => [s, y]));
+  assert.ok(tum.length <= 73, `yorum sayısı 73'ü aşamaz (şu an ${tum.length})`);
+  assert.ok(tum.filter(([, y]) => y.kullanilmadan !== true).length <= 68, 'görünen yorum sayısı 68\'i aşamaz');
+  const yabanci = tum.filter(([s, y]) => !IZ.has(iz(s, y))).map(([s, y]) => `${s}: ${String(y.metin || '').slice(0, 40)}`);
+  assert.deepStrictEqual(yabanci, [], 'yeni ya da değiştirilmiş yorum');
+});
+
 test('ürün kullanılmadan yazılan yorumlar işaretli ve sayfada gösterilmiyor', async () => {
   const Y = C('yorumlar.json').yorumlar || {};
   // Emre'nin isteği (2026-12-21): bu yorumlar ürün deneyimi içermez; silinmez, işaretlenir.

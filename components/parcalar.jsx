@@ -98,7 +98,7 @@ export function Shell({ cat, waMsg = 'Merhaba, SUBLUE ürünleri hakkında bilgi
         </div>
         <div className="wrap legal">
           <p><b>Bu site Sublue Türkiye Dağıtıcısı Erke Marine&apos;in İzmir bayisi Batı Teknoloji Elektronik Ticaret Limited Şirketi tarafından işletilmektedir.</b></p>
-          <p className="kunye">Unvan: {CONTACT.unvan} · Vergi Dairesi: {CONTACT.vergi_dairesi} · VKN: {CONTACT.vkn}{CONTACT.mersis ? <> · MERSİS: {CONTACT.mersis}</> : null}{CONTACT.etbis ? ' · ETBİS\'e kayıtlıdır' : ''} · Adres: {CONTACT.adres}</p>
+          <p className="kunye">Unvan: {CONTACT.unvan} · Vergi Dairesi: {CONTACT.vergi_dairesi} · VKN: {CONTACT.vkn}{CONTACT.mersis ? <> · MERSİS: {CONTACT.mersis}</> : null}{CONTACT.kep ? <> · KEP: {CONTACT.kep}</> : null}{CONTACT.oda ? <> · Meslek odası: {CONTACT.oda}</> : null}{CONTACT.etbis ? ' · ETBİS\'e kayıtlıdır' : ''} · Adres: {CONTACT.adres}</p>
           <p>SUBLUE ve ilgili ürün adları SUBLUE&apos;nun markalarıdır. Online satışlar şirketimizin sualtiscooter.com mağazası üzerinden gerçekleştirilir. © {yilIstanbul()} sublueizmir.com</p>
         </div>
         <button type="button" className="totop" aria-label="Yukarı çık">↑</button>
@@ -354,7 +354,7 @@ export function Yorumlar({ p }) {
           </figure>
         ))}
       </div>
-      <p className="y-not">Yorumlar, belirtilen kaynaklarda o kaynağın müşterileri tarafından yazılmıştır; sublueizmir.com&apos;da yapılan satın alımlara ait değildir. Çevrilenler işaretlidir. İçerikleri yazarlarına aittir.</p>
+      <p className="y-not">Yorumlar, her birinin altında adı ve bağlantısı verilen dış kaynaklarda yayımlanmıştır ve oradan değiştirilmeden alınmıştır; sublueizmir.com&apos;da yapılan satın alımlara ait değildir ve tarafımızca doğrulanmamıştır. Çevrilenler işaretlidir. İçerikleri yazarlarına aittir.</p>
     </section>
   );
 }

@@ -15,6 +15,8 @@
 - Hafta içi 14:00'ten önceki siparişler aynı gün kargolanır. Şirket ETBİS kayıtlıdır.
 - Tüm görseller kendi sunucuda (`public/img`) barındırılır; sayfada dış görsele bağlantı verilmez. İçeriğe görselin kaynak adresi yazılır, Görseller iş akışı (`scripts/gorselleri-cek.mjs`) onu yerelleştirir; `node scripts/gorselleri-cek.mjs --kontrol` eksik görsel olup olmadığını gösterir.
 - SEO önceliklidir; eski adreslerden 301 yönlendirmeler korunur.
+- Dış kaynaktan yeni yorum eklenmez (Emre'nin kararı, 2026-12-28); `content/yorumlar.json` içindeki mevcut yorumlar kalır, değiştirilmez (test dondurur). Yorumlarda "doğrulanmış" ibaresi kullanılmaz, kaynak yazılır.
+- MERSİS, KEP ve meslek odası `content/site.json` → `contact` alanındadır; boşken künyede görünmez (Emre'den bekleniyor).
 
 <!-- EKIP-MODU:BASLANGIC -->
 ## Ekip modu (Emre'nin kalıcı kuralı)
