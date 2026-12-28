@@ -354,7 +354,7 @@ export function Yorumlar({ p }) {
           </figure>
         ))}
       </div>
-      <p className="y-not">Yorumlar, her birinin altında adı ve bağlantısı verilen dış kaynaklarda yayımlanmıştır ve oradan değiştirilmeden alınmıştır; sublueizmir.com&apos;da yapılan satın alımlara ait değildir ve tarafımızca doğrulanmamıştır. Çevrilenler işaretlidir. İçerikleri yazarlarına aittir.</p>
+      <p className="y-not">Yorumlar, her birinin altında adı ve bağlantısı verilen dış kaynaklarda yayımlanmıştır; yabancı dildeki yorumlar Türkçeye çevrilmiştir (özgün metin &quot;Orijinal&quot; altında), içerikleri değiştirilmemiştir. Yorumlar sublueizmir.com&apos;da yapılan satın alımlara ait değildir ve tarafımızca doğrulanmamıştır; içerikleri yazarlarına aittir.</p>
     </section>
   );
 }

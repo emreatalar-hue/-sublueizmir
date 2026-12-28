@@ -119,7 +119,7 @@ test('kullanıcı yorumları: yalnızca kaynağı belli gerçek yorumlar', () =>
 test('dış kaynaktan yeni yorum eklenmez; mevcut yorumlar değiştirilmez', async () => {
   // Emre'nin kararı (2026-12-28): dış kaynaktan yeni yorum eklenmez; 28.12.2026'daki 73 yorum (68 görünür,
   // 5 "kullanilmadan") kalır ve değiştirilmez. Her yorumun parmak izi aşağıdaki listede olmalıdır;
-  // listede olmayan (yeni ya da değiştirilmiş) yorum testi düşürür. Yorum çıkarmak serbesttir.
+  // listede olmayan (yeni ya da değiştirilmiş) yorum testi düşürür. Çıkarma yalnız Emre'nin kararıyla (içerik silme).
   const { createHash } = await import('node:crypto');
   const Y = C('yorumlar.json').yorumlar || {};
   const IZ = new Set([
