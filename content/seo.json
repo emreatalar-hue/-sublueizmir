@@ -149,6 +149,10 @@
    "title": "Su Altı Scooter Hızları: m/s, km/sa, İtki ve Süre",
    "desc": "1,5 m/s kaç km/sa? İtki (N) ve batarya (Wh) ne anlatır, hız arttıkça süre neden kısalır? SUBLUE modellerinin hızları tek tabloda."
   },
+  "rehber/sublue-vapor-ilk-kurulum-ve-ekran-ayarlari.html": {
+   "title": "SUBLUE VAPOR ilk kurulum: batarya, ekran ve vitesler",
+   "desc": "VAPOR'un bataryası nasıl takılır, derinlik ve derinlik değişim hızı sınırı nasıl kurulur, hangi viteste kaç dakika kalır? Resmi kılavuzdan adım adım."
+  },
   "rehber/navbow-plus-sensorler-ve-alarm-ayarlari.html": {
    "title": "Navbow+ sensörleri: pusula kalibrasyonu ve alarm ayarları",
    "desc": "Navbow+'ta pusula ve derinlik sensörü kalibrasyonu, manyetik sapma, tatlı/tuzlu su ayarı, derinlik ve dönüş alarmları ile dalış günlüğü aktarımı."
