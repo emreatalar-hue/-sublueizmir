@@ -1,8 +1,8 @@
-import { AKS, OOS_TXT, wa, img } from '@/lib/site';
+import { AKS, OOS_TXT, wa, img, konumLd } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { tl } from '@/lib/util';
-import { Shell, ext } from '@/components/parcalar';
+import { Shell, JsonLd, ext } from '@/components/parcalar';
 import { Truck } from '@/components/ikonlar';
 
 export const revalidate = 600;
@@ -13,6 +13,7 @@ export default function Aksesuarlar() {
   const cat = liveCatalog();
   return (
     <Shell cat={cat}>
+      <nav className="wrap crumbs" aria-label="Konum"><a href="/">Ana Sayfa</a> › Aksesuarlar</nav>
       <section className="wrap sec">
         <h1>Aksesuarlar</h1><p className="lead">Yedek bataryalar, şarj cihazları, sırt çantaları ve çekim aksesuarları.</p>
         <div className="accs">
@@ -36,6 +37,7 @@ export default function Aksesuarlar() {
           })}
         </div>
       </section>
+      <JsonLd data={konumLd([['Ana Sayfa', '/'], ['Aksesuarlar', '/aksesuarlar']])} />
     </Shell>
   );
 }

@@ -6,11 +6,13 @@ import assert from 'node:assert';
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT } from './yardimci.mjs';
+import { kisaBaslik, TITLE_MAX, DESC_MAX } from '../lib/meta.js';
 
 const C = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'content', f), 'utf8'));
 const URUN = C('urunler.json');
 const SLUGS = new Set(URUN.products.map((p) => p.slug));
 const SIRA = C('rehber/_sira.json');
+const SEO = C('seo.json').pages;
 const CATS = new Set(SIRA.categories.map((c) => c.key));
 const YT = new Set(URUN.products.flatMap((p) => (p.videos || []).map((v) => v[0])));
 const today = new Date(Date.now() + 3 * 3600e3).toISOString().slice(0, 10); // İstanbul
@@ -43,6 +45,10 @@ test('rehber yazıları: ön bilgi, uzunluk, güvenlik, kalite', () => {
     let g; try { g = JSON.parse(m[1]); } catch { e('ön bilgi JSON hatalı'); continue; }
     const body = raw.slice(m[0].length);
     if (typeof g.title !== 'string' || g.title.length < 20 || g.title.length > 95) e('title 20–95 karakter olmalı');
+    const s = SEO[`rehber/${slug}.html`] || {}; // arama başlığı/açıklaması: seo.json kaydı, yoksa yazının kendi alanları
+    const bas = kisaBaslik(s.title || `${g.title} | SUBLUE İzmir Rehber`); const acik = s.desc || g.desc || '';
+    if (bas.length > TITLE_MAX) e(`arama başlığı ${bas.length} karakter; en çok ${TITLE_MAX}: title'ı kısaltın ya da seo.json'a kısa başlık ekleyin`);
+    if (acik.length > DESC_MAX) e(`arama açıklaması ${acik.length} karakter; en çok ${DESC_MAX}: desc'i kısaltın ya da seo.json'a açıklama ekleyin`);
     if (titles.has(g.title)) e('aynı başlıkta başka yazı var'); titles.add(g.title);
     if (typeof g.desc !== 'string' || g.desc.length < 80 || g.desc.length > 220) e('desc 80–220 karakter olmalı');
     if (!CATS.has(g.cat)) e('cat geçersiz: ' + g.cat);
@@ -207,4 +213,17 @@ test('kategori sayfaları, karşılaştırma metni ve yönlendirmeler güvenli v
     else if (h && p.startsWith('/rehber/') && !fs.readFileSync(f, 'utf8').includes(`id="${h}"`)) errs.push('çapa yok: ' + b);
   }
   assert.deepStrictEqual(errs, []);
+});
+
+// =============== arama başlığı ve açıklaması
+test('seo.json ve başlık yardımcısı: başlık ≤65, açıklama ≤160 karakter', () => {
+  const errs = [];
+  for (const [k, v] of Object.entries(SEO)) {
+    if (kisaBaslik(v.title || '').length > TITLE_MAX) errs.push(`${k || 'ana sayfa'}: başlık ${v.title.length} karakter`);
+    if ((v.desc || '').length > DESC_MAX) errs.push(`${k || 'ana sayfa'}: açıklama ${v.desc.length} karakter`);
+  }
+  assert.deepStrictEqual(errs, []);
+  assert.strictEqual(kisaBaslik('Aksesuarlar | SUBLUE İzmir'), 'Aksesuarlar | SUBLUE İzmir');
+  const uzun = 'Sea scooter nereden alınır? Güvenli alışveriş rehberi';
+  assert.strictEqual(kisaBaslik(uzun + ' | SUBLUE İzmir Rehber'), uzun);
 });

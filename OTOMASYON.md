@@ -58,8 +58,8 @@ sublue.com.tr'de her gün blog yazısı yazan ayrı bir otomatik görev var ve a
 ```html
 <!--
 {
- "title": "Başlık (20–95 karakter, aranan ifadeyi içersin)",
- "desc": "Arama sonuçlarında görünecek açıklama (80–220 karakter)",
+ "title": "Başlık (20–65 karakter, aranan ifadeyi içersin)",
+ "desc": "Sayfa başında, yazı kartında ve arama sonuçlarında görünecek açıklama (110–158 karakter)",
  "cat": "marka | baslangic | guvenlik | teknik | deneyim | havuz | satin | doga",
  "mins": 7,
  "img": "https://cdn.shopify.com/s/files/1/0036/9203/6214/files/<dosya>.jpg?width=1600",
@@ -79,6 +79,7 @@ sublue.com.tr'de her gün blog yazısı yazan ayrı bir otomatik görev var ve a
 
 ### Kayıt
 - `content/rehber/_sira.json` → `order` listesinin **en başına** yeni slug'ı ekle (rehber merkezinde en yeni yazı en üstte görünür; ana sayfa da en yeni 3 yazıyı gösterir).
+- **Uzunluk sınırları (test denetler):** arama başlığı en çok 65, arama açıklaması en çok 160 karakter. "| SUBLUE İzmir Rehber" eki sığmıyorsa kendiliğinden atılır (`lib/meta.js`). `title` ya da `desc` daha uzunsa aşağıdaki `seo.json` kaydı zorunludur.
 - İstersen `content/seo.json` → `pages` içine `"rehber/<slug>.html": {"title": "… (≤60 karakter)", "desc": "… (110–158 karakter)"}` ekle.
 
 ---
