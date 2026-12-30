@@ -180,7 +180,7 @@ section[id],[id^="t-"]{scroll-margin-top:90px}
 .burger{display:none}
 @media(max-width:1024px){
  .burger{display:block}
- .hdr .nav{display:none;position:absolute;top:64px;left:0;right:0;background:#0b1622;flex-direction:column;align-items:stretch;padding:10px 20px 18px;gap:0;max-height:calc(100vh - 64px);overflow:auto}
+ .hdr .nav{display:none;position:absolute;top:64px;left:0;right:0;background:#0b1622;flex-direction:column;justify-content:flex-start;align-items:stretch;padding:10px 20px 18px;gap:0;max-height:calc(100vh - 64px);overflow:auto}
  .menu-open .hdr .nav{display:flex}
  .hdr .nav>a,.dd-btn{width:100%;text-align:left;padding:13px 4px;border-bottom:1px solid #1d2c3b;border-radius:0}
  .mega{position:static;box-shadow:none;border:0;padding:6px 0 12px 12px;grid-template-columns:1fr 1fr}
