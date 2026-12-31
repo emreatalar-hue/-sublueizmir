@@ -2,7 +2,7 @@
 // Hepsi sunucu bileşenidir; etkileşimler public/assets/app.js tarafından eklenir (aynı sınıf adları).
 import { Fragment } from 'react';
 import { tl, pyRound, quote } from '@/lib/util';
-import { CATEGORIES, catPage, KPAGES, CONTACT, SERVIS, INSTAGRAM, IG_HANDLE, SS, SITE, GUIDES, GCATN, OOS_TXT, DISTRICTS, gosterilenYorumlar, kaynakAdi, kaynakOzet, trDate, short, wa, img, srcset } from '@/lib/site';
+import { CATEGORIES, catPage, KPAGES, CONTACT, SERVIS, INSTAGRAM, IG_HANDLE, SS, SITE, GUIDES, GCATN, OOS_TXT, DISTRICTS, gosterilenYorumlar, kaynakAdi, kaynakOzet, trDate, short, wa, img, srcset, waBilgi, WA_STOK } from '@/lib/site';
 import { Logo, IgIcon, Truck, Pin, Shield, Chat, Ic } from './ikonlar';
 
 /** <script> içine güvenle gömülecek JSON */
@@ -44,7 +44,7 @@ function searchData(cat) {
 }
 
 /** Sayfa iskeleti: üst bar + menü + <main> + alt bilgi + WhatsApp düğmesi */
-export function Shell({ cat, waMsg = 'Merhaba, SUBLUE ürünleri hakkında bilgi almak istiyorum.', children }) {
+export function Shell({ cat, waMsg = waBilgi('SUBLUE ürünleri'), children }) {
   const waLink = wa(waMsg);
   return (
     <>
@@ -156,7 +156,7 @@ export function BuyBlock({ p, cat }) {
     const cur = vs.find((v) => v.s) || vs[0];
     const ins = cur.s;
     const nm = p.name.endsWith(cur.n) ? p.name : `${p.name} (${cur.n})`; // "Hagul EZ (Hagul EZ)" tekrarı olmasın
-    const qwa = ins ? `Merhaba, ${nm} hakkında bilgi almak istiyorum.` : `Merhaba, ${nm} için talepte bulunmak istiyorum.`;
+    const qwa = ins ? waBilgi(nm) : waBilgi(nm, WA_STOK);
     return (
       <div className="vbox" data-prod={p.name}>
         <div className="vlab">Renk / paket: <b className="vname">{cur.n}</b></div>
@@ -187,7 +187,7 @@ export function BuyBlock({ p, cat }) {
       </div>
     );
   }
-  const q2 = `Merhaba, ${p.name} için talepte bulunmak istiyorum. Stoğa girdiğinde haber verebilir misiniz?`;
+  const q2 = waBilgi(p.name, WA_STOK);
   return (
     <>
       <div className="oosb">
@@ -289,7 +289,7 @@ export function StickyBar({ p, cat }) {
     b = <a className="btn sbuy" href={cur.u} {...ext} data-ev="buy_click">Satın Al</a>;
     sub = <><span className="spv">{tl(cur.p)}</span> · KDV dahil · Stokta</>;
   } else {
-    b = <a className="btn btn-wa" href={wa('Merhaba, ' + p.name + ' için talepte bulunmak istiyorum.')} {...ext} data-ev="whatsapp_click">Talep Et</a>;
+    b = <a className="btn btn-wa" href={wa(waBilgi(p.name, WA_STOK))} {...ext} data-ev="whatsapp_click">Talep Et</a>;
     sub = 'Stokta yok · talep için yazın';
   }
   return <div className="sticky-buy"><div><b>{short(p)}</b><span>{sub}</span></div>{b}</div>;

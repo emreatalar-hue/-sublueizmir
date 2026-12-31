@@ -2,23 +2,23 @@
  "waTopics": [
   {
    "label": "Hangi scooter bana uygun?",
-   "msg": "Merhaba, bana uygun su altı scooter modelini öğrenmek istiyorum."
+   "msg": "Merhaba Sublue İzmir! Bana uygun su altı scooter modeli hakkında bilgi alabilir miyim?"
   },
   {
    "label": "Fiyat ve stok bilgisi",
-   "msg": "Merhaba, SUBLUE ürünlerinin güncel fiyat ve stok bilgisini öğrenmek istiyorum."
+   "msg": "Merhaba Sublue İzmir! SUBLUE ürünlerinin güncel fiyat ve stok durumu hakkında bilgi alabilir miyim?"
   },
   {
    "label": "Havuz robotu",
-   "msg": "Merhaba, SUBLUE havuz temizleme robotları hakkında bilgi almak istiyorum."
+   "msg": "Merhaba Sublue İzmir! SUBLUE havuz temizleme robotları hakkında bilgi alabilir miyim?"
   },
   {
    "label": "Aksesuar / batarya",
-   "msg": "Merhaba, SUBLUE aksesuar ve yedek batarya hakkında bilgi almak istiyorum."
+   "msg": "Merhaba Sublue İzmir! SUBLUE aksesuar ve yedek bataryalar hakkında bilgi alabilir miyim?"
   },
   {
    "label": "Servis ve destek",
-   "msg": "Merhaba, SUBLUE ürünüm için servis/destek almak istiyorum."
+   "msg": "Merhaba Sublue İzmir! SUBLUE ürünümün servisi hakkında bilgi alabilir miyim?"
   }
  ]
 }

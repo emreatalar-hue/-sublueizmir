@@ -1,4 +1,4 @@
-import { AKS, OOS_TXT, wa, img, konumLd } from '@/lib/site';
+import { AKS, OOS_TXT, wa, img, konumLd, waBilgi, WA_STOK } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { tl } from '@/lib/util';
@@ -28,9 +28,9 @@ export default function Aksesuarlar() {
                 {a.url && cat.accStock[pm] === true ? (
                   <><div className="stock in">● Stokta</div><p className="dl-s"><Truck /> Hafta içi 14.00&apos;e kadar verilen siparişler aynı gün kargoda</p><a className="btn sm" href={a.url} {...ext}>Satın Al</a></>
                 ) : a.url && cat.accStock[pm] === false ? (
-                  <><div className="stock out">● Stokta yok</div><p className="dl-s">{OOS_TXT}</p><a className="btn sm btn-wa" href={wa('Merhaba, ' + a.title + ' için talepte bulunmak istiyorum.')} {...ext}>Talep Et</a></>
+                  <><div className="stock out">● Stokta yok</div><p className="dl-s">{OOS_TXT}</p><a className="btn sm btn-wa" href={wa(waBilgi(a.title, WA_STOK))} {...ext}>Talep Et</a></>
                 ) : (
-                  <><p className="dl-s">Stok ve fiyat bilgisi için bize yazın.</p><div className="btns">{a.url && <a className="btn sm btn-alt" href={a.url} {...ext}>Mağazada Gör</a>}<a className="btn sm btn-wa" href={wa('Merhaba, ' + a.title + ' için stok ve fiyat bilgisi almak istiyorum.')} {...ext}>WhatsApp&apos;tan Sor</a></div></>
+                  <><p className="dl-s">Stok ve fiyat bilgisi için bize yazın.</p><div className="btns">{a.url && <a className="btn sm btn-alt" href={a.url} {...ext}>Mağazada Gör</a>}<a className="btn sm btn-wa" href={wa(waBilgi(a.title))} {...ext}>WhatsApp&apos;tan Sor</a></div></>
                 )}
               </div>
             );

@@ -132,7 +132,8 @@
      "a": "Ürünler garanti belgeli, 2 yıl yasal garanti ile satılır. Sorun yaşarsanız önce WhatsApp'tan bize kısa bir video gönderin; servis gerekirse kayıt Erke Marine üzerinden açılır."
     }
    ],
-   "priceH2": "Su altı scooter (deniz scooter) fiyatları"
+   "priceH2": "Su altı scooter (deniz scooter) fiyatları",
+   "waKonu": "Su altı scooter modelleri"
   },
   {
    "slug": "havuz-robotu",
@@ -231,7 +232,8 @@
      "a": "Evet. Robot fiziksel temizliği yapar; pH, klor ve alkalinite dengesini ayrıca ölçüp düzeltmeniz gerekir."
     }
    ],
-   "priceH2": "Kablosuz havuz temizleme robotu fiyatları"
+   "priceH2": "Kablosuz havuz temizleme robotu fiyatları",
+   "waKonu": "Kablosuz havuz temizleme robotları"
   },
   {
    "slug": "su-alti-goruntuleme",
@@ -322,7 +324,8 @@
      "a": "Uyumluluk telefon modeline bağlıdır. SUBLUE, H1 için kılıfa sığan en büyük telefon ölçüsünü 165 × 79 × 10 mm (uzunluk × genişlik × kalınlık) olarak belirtir; SublueGo uygulaması iOS 12.0 veya üzeri ya da Android 8.0 veya üzeri gerektirir. Ölçüler sınırda kalan büyük ekranlı telefonlarda, satın almadan önce telefon modelinizi WhatsApp'tan bize yazın, kontrol edelim. Suya girmeden önce telefonun kendi kılıfını çıkarın ve telefonu uçak moduna alın."
     }
    ],
-   "priceH2": "Su geçirmez telefon kılıfı fiyatları"
+   "priceH2": "Su geçirmez telefon kılıfı fiyatları",
+   "waKonu": "H1 ve H1+ su altı telefon kılıfları"
   },
   {
    "slug": "izmir-su-alti-scooter",
@@ -408,7 +411,8 @@
      "q": "İmbat çıktığında scooter kullanılır mı?",
      "a": "Rüzgâr dalga ve akıntı oluşturduğunda, özellikle rüzgâra açık kıyılarda kullanım zorlaşır ve güvenlik riski artar. Rüzgâr altında kalan korunaklı koyları ve sabah saatlerini tercih edin."
     }
-   ]
+   ],
+   "waKonu": "İzmir'de su altı scooter kullanımı"
   }
  ]
 }

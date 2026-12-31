@@ -1,4 +1,4 @@
-import { CATEGORIES, CATN, CONTACT, HOME, INSTAGRAM, IG_HANDLE, ORG, ORG_ID, SITE, srcset, WA, wa, img, newestGuides } from '@/lib/site';
+import { CATEGORIES, CATN, CONTACT, HOME, INSTAGRAM, IG_HANDLE, ORG, ORG_ID, SITE, srcset, WA, wa, img, newestGuides, waBilgi } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, Card, GuideCard, RecentlyViewed, JsonLd, InlineScript, js, ext } from '@/components/parcalar';
@@ -37,7 +37,7 @@ export default function Home() {
       <section className="wrap intro">
         <h1>SUBLUE İzmir: Su Altı Scooter ve Havuz Robotları</h1>
         <p>SUBLUE&apos;nun su altı scooter&apos;ları, çocuk ve aile modelleri, su altı telefon kılıfları ve kablosuz havuz robotları. Her modelin teknik değerleri Türkçe; fiyat ve stok sualtiscooter.com&apos;dan güncel gelir.</p>
-        <div className="intro-btns"><a className="btn" href="/karsilastirma">Modelleri Karşılaştır</a><a className="btn btn-wa" href={wa('Merhaba, bana uygun su altı scooter modelini öğrenmek istiyorum.')} {...ext}>WhatsApp&apos;tan Danışın</a></div>
+        <div className="intro-btns"><a className="btn" href="/karsilastirma">Modelleri Karşılaştır</a><a className="btn btn-wa" href={wa(waBilgi('Bana uygun su altı scooter modeli'))} {...ext}>WhatsApp&apos;tan Danışın</a></div>
       </section>
       <section className="wrap sec why">
         <div><b>12 model</b><span>Scooter, kılıf ve havuz robotu</span></div><div><b>Türkçe bilgi</b><span>Tüm özellikler ve teknik tablolar</span></div>
@@ -69,7 +69,7 @@ export default function Home() {
           </div></div>
           <div className="wa-r">
             {HOME.waTopics.map((t) => <a key={t.label} className="wa-chip" href={wa(t.msg)} {...ext}>{t.label}</a>)}
-            <a className="btn btn-wa" href={wa('Merhaba, bilgi almak istiyorum.')} {...ext}>WhatsApp&apos;ı Aç</a>
+            <a className="btn btn-wa" href={wa(waBilgi('SUBLUE ürünleri'))} {...ext}>WhatsApp&apos;ı Aç</a>
           </div>
         </div>
       </section>

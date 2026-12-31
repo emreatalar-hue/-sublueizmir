@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { GUIDES, GCATN, SITE, ORG_ID, YTALL, wa, trDate, img, ogImage } from '@/lib/site';
+import { GUIDES, GCATN, SITE, ORG_ID, YTALL, wa, trDate, img, ogImage, waBilgi } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, Card, GuideCard, Player, JsonLd, ext } from '@/components/parcalar';
@@ -88,7 +88,7 @@ export default async function Rehber({ params }) {
           <aside className="gtoc">
             <b>Bu yazıda</b>
             <ol>{heads.map(([i, t]) => <li key={i}><a href={`#${i}`}>{decode(t)}</a></li>)}</ol>
-            <div className="gtoc-cta"><p>Sorunuz mu var?</p><a className="btn btn-wa sm" href={wa('Merhaba, ' + g.title + ' yazınızla ilgili bir sorum var.')} {...ext}>WhatsApp&apos;tan Sorun</a></div>
+            <div className="gtoc-cta"><p>Sorunuz mu var?</p><a className="btn btn-wa sm" href={wa(waBilgi('“' + g.title + '” yazınızdaki konu'))} {...ext}>WhatsApp&apos;tan Sorun</a></div>
           </aside>
           <div className="gbody">
             <div className="gtext" dangerouslySetInnerHTML={{ __html: body }} />

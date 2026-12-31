@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { CATN, GUIDES, SITE, srcset, catPage, catPageName, abs, ogImage, SERVIS, SLUGS, IG_GENERAL, DISTRICTS, short, wa, img } from '@/lib/site';
+import { CATN, GUIDES, SITE, srcset, catPage, catPageName, abs, ogImage, SERVIS, SLUGS, IG_GENERAL, DISTRICTS, short, wa, img, waBilgi } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, BuyBlock, Card, GuideCard, Videos, Insta, Modes, Share, StickyBar, RecentlyViewed, Yorumlar, JsonLd, InlineScript, js, ext } from '@/components/parcalar';
@@ -62,7 +62,7 @@ export default async function Urun({ params }) {
   ];
 
   return (
-    <Shell cat={cat} waMsg={`Merhaba, ${p.name} hakkında bilgi almak istiyorum.`}>
+    <Shell cat={cat} waMsg={waBilgi(p.name)}>
       <nav className="wrap crumbs" aria-label="Konum"><a href="/">Ana Sayfa</a> › <a href={catPage(p.cat)}>{catPageName(p.cat)}</a> › {short(p)}</nav>
       <section className="wrap phead">
         <small>{CATN[p.cat]}</small><h1>{p.name}</h1><p className="tag">{p.tagline}</p><p className="pint">{p.intro}</p>
@@ -88,7 +88,7 @@ export default async function Urun({ params }) {
           <section className="pfaq" aria-labelledby="pfaq-h">
             <h2 id="pfaq-h"><Ic n="star" size={18} /> Sık sorulan sorular</h2>
             {faq.map((x, i) => <details key={i} open={i === 0}><summary>{x.q}</summary><p>{x.a}</p></details>)}
-            <p className="pfaq-more">Başka sorunuz mu var? <a href={wa('Merhaba, ' + p.name + ' hakkında bir sorum var.')} {...ext} data-ev="whatsapp_click">WhatsApp&apos;tan sorun</a> · <a href="/sss">Tüm sorular</a></p>
+            <p className="pfaq-more">Başka sorunuz mu var? <a href={wa(waBilgi(p.name))} {...ext} data-ev="whatsapp_click">WhatsApp&apos;tan sorun</a> · <a href="/sss">Tüm sorular</a></p>
           </section>
         )}
       </section>

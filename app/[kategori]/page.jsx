@@ -1,7 +1,7 @@
 // Kategori ve yerel açılış sayfaları: /su-alti-scooter, /havuz-robotu, /su-alti-goruntuleme, /izmir-su-alti-scooter
 // Metinler content/kategoriler.json'dan gelir; ürün listesi canlı fiyat/stokla gösterilir.
 import { notFound } from 'next/navigation';
-import { CATEGORIES, CATN, GUIDES, KPAGES, SITE, cleanLinks, wa, ogImage } from '@/lib/site';
+import { CATEGORIES, CATN, GUIDES, KPAGES, SITE, cleanLinks, wa, ogImage, waBilgi } from '@/lib/site';
 import { tl } from '@/lib/util';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
@@ -46,7 +46,7 @@ export default async function Kategori({ params }) {
   if (faq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) });
 
   return (
-    <Shell cat={cat} waMsg={`Merhaba, ${k.h1} hakkında bilgi almak istiyorum.`}>
+    <Shell cat={cat} waMsg={waBilgi(k.waKonu || k.h1)}>
       <nav className="wrap crumbs" aria-label="Konum"><a href="/">Ana Sayfa</a> › {k.h1}</nav>
       <section className="wrap sec narrow kintro">
         <h1>{k.h1}</h1>
@@ -96,7 +96,7 @@ export default async function Kategori({ params }) {
       {guides.length > 0 && <section className="wrap sec"><h2>İlgili rehberler</h2><div className="gcards">{guides.map((g) => <GuideCard key={g.slug} g={g} />)}</div></section>}
       <section className="wrap sec reveal">
         <div className="svc"><div><h2>Hangisini alacağınızdan emin değil misiniz?</h2><p>Nerede ve kimin kullanacağını yazın, modeli birlikte seçelim.</p></div>
-          <a className="btn btn-wa" href={wa(`Merhaba, ${k.h1} için model önerisi almak istiyorum.`)} {...ext} data-ev="whatsapp_click">WhatsApp&apos;tan Danışın</a></div>
+          <a className="btn btn-wa" href={wa(waBilgi(k.waKonu || k.h1))} {...ext} data-ev="whatsapp_click">WhatsApp&apos;tan Danışın</a></div>
       </section>
       {ld.map((d, i) => <JsonLd key={i} data={d} />)}
     </Shell>
