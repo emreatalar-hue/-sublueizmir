@@ -6,7 +6,7 @@
    "items": [
     {
      "q": "Hangi SUBLUE scooter bana uygun?",
-     "a": "Seçimi kullanım yeri belirler. Tekneden kullanacaklar için pompa-jet (pump-jet) itkili VAPOR (10 km/sa) ve VAPOR Pro (12 km/sa, çift batarya) en güçlü seçeneklerdir. Serbest dalış, şnorkel ve su altı çekimi için çift motorlu, 2 m/s hıza ulaşan ve kamera montajlı Navbow; derinlik, pusula ve sıcaklık verisi ile derinlik alarmı isteyenler için Navbow+ öne çıkar. Aile tatilleri ve havuz için 3,5 kg civarındaki Mix ve MixPro; çocuklar ve yeni başlayanlar için yüzme tahtası formundaki Swii ile iki hızlı Hagul EZ uygundur. Ana sayfadaki Model Bulucu'yu kullanabilir veya Karşılaştırma sayfasında tüm değerleri yan yana görebilirsiniz."
+     "a": "Seçimi kullanım yeri belirler. Tekneden kullanacaklar için pompa-jet (pump-jet) itkili VAPOR (10 km/sa) ve VAPOR Pro (12 km/sa, çift batarya) en güçlü seçeneklerdir. Serbest dalış, şnorkel ve su altı çekimi için çift motorlu, 2 m/s hıza ulaşan ve kamera montajlı Navbow; derinlik, pusula ve sıcaklık verisi ile derinlik alarmı isteyenler için Navbow+ öne çıkar. Aile tatilleri ve havuz için 3,5 kg civarındaki Mix ve MixPro (14 yaş ve üzeri); çocuklar ve yeni başlayanlar için yüzme tahtası formundaki Swii ile iki hızlı Hagul EZ uygundur. Ana sayfadaki Model Bulucu'yu kullanabilir veya Karşılaştırma sayfasında tüm değerleri yan yana görebilirsiniz."
     },
     {
      "q": "VAPOR ile VAPOR Pro arasındaki fark nedir?",
@@ -22,7 +22,7 @@
     },
     {
      "q": "Çocuklar SUBLUE scooter kullanabilir mi?",
-     "a": "Swii çocuklar ve yüzme öğrenenler için yapıldı: yüksek yüzerlikli yüzme tahtası formu, 0,6 / 1,0 m/s'lik iki düşük hız modu ve SublueGo uygulamasında çocuk kilidi var. Hagul EZ ise düğmelerden biri bırakıldığında anında duran çift düğme sistemiyle yeni başlayanlar için uygundur; üretici 8 yaş altı için önermez. Çocukların her zaman bir yetişkin gözetiminde kullanmasını öneririz."
+     "a": "Swii çocuklar ve yüzme öğrenenler için yapıldı: yüksek yüzerlikli yüzme tahtası formu, 0,6 / 1,0 m/s'lik iki düşük hız modu ve SublueGo uygulamasında çocuk kilidi var; 6 yaş altı için önerilmez. Hagul EZ ise düğmelerden biri bırakıldığında anında duran çift düğme sistemiyle yeni başlayanlar için uygundur; üretici 8 yaş altı için önermez. Mix ve MixPro 14 yaş, Navbow, Navbow+ ve VAPOR serisi 16 yaş ve üzeri içindir. Çocukların her zaman bir yetişkin gözetiminde kullanmasını öneririz."
     }
    ]
   },
@@ -73,7 +73,7 @@
    "items": [
     {
      "q": "Scooter'lar ne kadar derine inebilir?",
-     "a": "VAPOR Pro, VAPOR, Navbow, Navbow+, MixPro ve Mix 40 metreye kadar derinlikte kullanılabilir (Mix'te şamandıra takılıyken 10 m). Hagul EZ 15 metreye kadar derinlik için tasarlanmıştır. Swii yüzeyde (0–1 m) kullanım içindir. Navbow+ ve VAPOR serisinde ayarlanabilir derinlik uyarıları sınırı aşmadan önce sizi uyarır."
+     "a": "VAPOR Pro, VAPOR, Navbow, Navbow+, MixPro ve Mix 40 metreye kadar derinlikte kullanılabilir (Mix ve MixPro'da şamandıra takılıyken 5 m). Hagul EZ 15 metreye kadar derinlik için tasarlanmıştır. Swii yüzeyde (0–1 m) kullanım içindir. Navbow+ ve VAPOR serisinde ayarlanabilir derinlik uyarıları sınırı aşmadan önce sizi uyarır."
     },
     {
      "q": "Deniz suyunda kullandıktan sonra bakım nasıl yapılır?",

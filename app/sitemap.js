@@ -5,12 +5,12 @@ const newest = (...d) => d.filter(Boolean).sort().pop();
 const NEWEST_GUIDE = newest(...Object.values(GDATE));
 
 export default function sitemap() {
-  const genel = newest(NEWEST_GUIDE, PRICE_DATE, '2026-12-04');
+  const genel = newest(NEWEST_GUIDE, PRICE_DATE, '2027-01-01');
   const rows = [
-    ['', genel], ['/aksesuarlar', genel], ['/karsilastirma', newest(PRICE_DATE, '2026-12-04')], ['/sss', '2026-12-04'], ['/hakkimizda', '2027-01-01'], ['/iletisim', '2026-12-04'],
+    ['', genel], ['/aksesuarlar', genel], ['/karsilastirma', newest(PRICE_DATE, '2027-01-01')], ['/sss', '2027-01-01'], ['/hakkimizda', '2027-01-01'], ['/iletisim', '2027-01-01'],
     ['/gizlilik', '2026-12-04'], ['/cerez-politikasi', '2026-12-04'], ['/rehber', NEWEST_GUIDE],
     ...KPAGES.map((k) => [`/${k.slug}`, k.updated || '2026-12-04']),
-    ...SLUGS.map((s) => [`/urunler/${s}`, newest(PRICE_DATE, '2026-12-04')]),
+    ...SLUGS.map((s) => [`/urunler/${s}`, newest(PRICE_DATE, '2027-01-01')]),
     ...Object.entries(GDATE),
   ];
   return rows.map(([p, d]) => ({ url: SITE + (p || '/'), lastModified: d }));

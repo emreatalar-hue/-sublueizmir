@@ -167,6 +167,10 @@
     [
      "Kamera bağlantısı",
      "Aksiyon kamerası bağlantısı (dahil)"
+    ],
+    [
+     "Yaş önerisi",
+     "16 yaş ve üzeri"
     ]
    ],
    "buy": [],
@@ -254,7 +258,7 @@
     },
     {
      "q": "VAPOR Pro nedir, kimler için uygun?",
-     "a": "VAPOR Pro, pompa-jet itkili bir su altı scooter'ıdır ve SUBLUE'nun en güçlü modelidir. Tekne ve yat sahipleri, akıntılı yerlerde ilerlemek isteyenler ve iki bataryayla uzun süre kullanacaklar için uygundur. 384,8 Wh bataryası yolcu uçağında taşınamaz; uçakla seyahat edecekseniz daha küçük bataryalı bir modele bakın. Aynı serideki VAPOR'un kılavuzu yalnızca 16 yaş ve üzerinin kullanımına izin verir; VAPOR Pro'yu da çocuklara kullandırmayın."
+     "a": "VAPOR Pro, pompa-jet itkili bir su altı scooter'ıdır ve SUBLUE'nun en güçlü modelidir. Tekne ve yat sahipleri, akıntılı yerlerde ilerlemek isteyenler ve iki bataryayla uzun süre kullanacaklar için uygundur. 384,8 Wh bataryası yolcu uçağında taşınamaz; uçakla seyahat edecekseniz daha küçük bataryalı bir modele bakın. SUBLUE, VAPOR Pro'yu 16 yaş ve üzeri, iyi yüzen kullanıcılara önerir; çocuklara kullandırmayın."
     },
     {
      "q": "VAPOR Pro nasıl kullanılır?",
@@ -417,6 +421,10 @@
     [
      "Kamera bağlantısı",
      "Aksiyon kamerası bağlantısı (dahil)"
+    ],
+    [
+     "Yaş önerisi",
+     "16 yaş ve üzeri"
     ]
    ],
    "buy": [
@@ -785,6 +793,10 @@
     [
      "Bağlantı",
      "2 evrensel montaj noktası (¼″ vida) ve D-halka tokası"
+    ],
+    [
+     "Yaş önerisi",
+     "16 yaş ve üzeri"
     ]
    ],
    "buy": [],
@@ -1074,6 +1086,10 @@
     [
      "Opsiyonel aksesuarlar",
      "2 saatlik hızlı şarj cihazı, dalış ağırlık kemeri, hızlı bağlantılı kamera tutucu, su geçirmez sırt çantası, fotoğraf taban plakası"
+    ],
+    [
+     "Yaş önerisi",
+     "16 yaş ve üzeri"
     ]
    ],
    "buy": [
@@ -1410,11 +1426,15 @@
     [
      "Bağlantı",
      "Aksiyon kamerası noktası · telefon tutucu (dahil)"
+    ],
+    [
+     "Yaş önerisi",
+     "14 yaş ve üzeri"
     ]
    ],
    "buy": [],
    "hero": "2021-10-09-13-30-04-10-select_EOS_R6_1_5396d997-e517-4e7e-817b-c8e94c6f5427.jpg",
-   "summary": "Aile için iki hızlı model: 3,55 kg, 1,8 m/s'ye kadar hız, 60 dakika çalışma ve 40 m derinlik. Havuzda da denizde de kullanılır.",
+   "summary": "Aile için (14 yaş ve üzeri) iki hızlı model: 3,55 kg, 1,8 m/s'ye kadar hız, 60 dakika çalışma ve 40 m derinlik. Havuzda da denizde de kullanılır.",
    "modes": [
     [
      "Düşük",
@@ -1579,7 +1599,7 @@
     },
     {
      "q": "Çocuklar kullanabilir mi?",
-     "a": "Evet; yetişkin gözetiminde, havuz veya sakin ve sığ sularda, düşük hızda. Kullanım kılavuzundaki yaş ve ağırlık önerilerine uyun. Çıkarılabilir şamandıra cihazın yüzeyde kalmasına yardımcı olur."
+     "a": "SUBLUE, MixPro'yu 14 yaş altı için önermez. 14 yaşından büyük gençler yetişkin gözetiminde, havuzda veya sakin ve sığ suda, düşük hızda kullanabilir. Daha küçük çocuklar için Swii (6 yaş ve üzeri) ya da Hagul EZ (8 yaş ve üzeri) uygundur."
     },
     {
      "q": "Uçakla götürebilir miyim?",
@@ -1591,7 +1611,7 @@
     },
     {
      "q": "WhiteShark MixPro nasıl kullanılır?",
-     "a": "1) Bataryayı kutudaki hızlı şarj cihazıyla doldurun (2 saate kadar) ve kuru yerde takın. 2) Yüzeyde ve sığ suda kullanacaksanız şamandırayı takın. 3) İki düğmeye birlikte basarak 1,2 m/s'lik düşük hızla başlayın; bir düğmeyi bırakınca durur. 4) Kullanımdan sonra tatlı suda bekletip kurulayın."
+     "a": "1) Bataryayı kutudaki hızlı şarj cihazıyla doldurun (2 saate kadar) ve kuru yerde takın. 2) Yüzeyde ve sığ suda kullanacaksanız şamandırayı takın; 5 m'den derine inecekseniz çıkarın. 3) İki düğmeye birlikte basarak 1,2 m/s'lik düşük hızla başlayın; bir düğmeyi bırakınca durur. 4) Kullanımdan sonra tatlı suda bekletip kurulayın."
     }
    ],
    "storeHandle": "mixpro",
@@ -1658,7 +1678,7 @@
     ],
     [
      "Şamandıra ve Derinlik",
-     "Sökülebilir şamandıra pozitif yüzerlik sağlar ve 10 m'ye kadar takılı kullanılır; daha derine inerken şamandırayı söküp güvenlik ipini kullanın. Cihaz 40 m'ye kadar dayanıklıdır."
+     "Sökülebilir şamandıra pozitif yüzerlik sağlar ve 5 m'ye kadar takılı kullanılır; daha derine inerken şamandırayı söküp güvenlik ipini kullanın. Cihaz 40 m'ye kadar dayanıklıdır."
     ],
     [
      "Classic ve 2026",
@@ -1689,7 +1709,7 @@
     ],
     [
      "Derinlik",
-     "40 m (şamandıra takılıyken 10 m)"
+     "40 m (şamandıra takılıyken 5 m)"
     ],
     [
      "Batarya",
@@ -1706,6 +1726,10 @@
     [
      "Bağlantı",
      "1 aksiyon kamerası noktası"
+    ],
+    [
+     "Yaş önerisi",
+     "14 yaş ve üzeri"
     ]
    ],
    "buy": [
@@ -1874,11 +1898,11 @@
     },
     {
      "q": "WhiteShark Mix nedir, kimler için uygun?",
-     "a": "WhiteShark Mix, tek hızlı ve 3,5 kg'lık bir su altı scooter'ıdır. İlk scooter'ını alanlar, havuzda ve plajda rahat gezmek ya da şnorkel yapmak isteyenler için uygundur. SUBLUE'nun güncel kılavuzuna göre 14 yaş altındakiler yalnızca cankurtaran eşliğinde, daha büyük gençler velileriyle birlikte kullanabilir. Hız modu, daha uzun kullanım süresi veya telefon tutucu istiyorsanız MixPro'ya bakın."
+     "a": "WhiteShark Mix, tek hızlı ve 3,5 kg'lık bir su altı scooter'ıdır. İlk scooter'ını alanlar, havuzda ve plajda rahat gezmek ya da şnorkel yapmak isteyenler için uygundur. SUBLUE, Mix'i 14 yaş ve üzeri için önerir; 14 yaşından büyük gençler velileriyle birlikte kullanabilir. Hız modu, daha uzun kullanım süresi veya telefon tutucu istiyorsanız MixPro'ya bakın."
     },
     {
      "q": "WhiteShark Mix nasıl kullanılır?",
-     "a": "1) Bataryayı tam doldurun (standart şarjla yaklaşık 4 saat) ve kuru yerde takın. 2) Şamandırayı takın; 10 m'den derine inecekseniz söküp güvenlik ipini kullanın. 3) Can yeleği giyin, iki düğmeye birlikte basın; birini bırakınca durur. 4) Kullanımdan sonra tatlı suda bekletip kurulayın."
+     "a": "1) Bataryayı tam doldurun (standart şarjla yaklaşık 4 saat) ve kuru yerde takın. 2) Şamandırayı takın; 5 m'den derine inecekseniz söküp güvenlik ipini kullanın. 3) Can yeleği giyin, iki düğmeye birlikte basın; birini bırakınca durur. 4) Kullanımdan sonra tatlı suda bekletip kurulayın."
     }
    ],
    "hero": "Morgan-Phillips-Photography-1570.jpg",
@@ -1985,6 +2009,10 @@
     [
      "Uygulama",
      "SublueGo"
+    ],
+    [
+     "Yaş önerisi",
+     "6 yaş altı için önerilmez"
     ]
    ],
    "buy": [],
@@ -2080,7 +2108,7 @@
    "faq": [
     {
      "q": "Swii kimler için uygun?",
-     "a": "Yüzmeyi yeni öğrenen çocuklar ve havuzda eğlenmek isteyen aileler için. Yüksek yüzerlikli tahta tasarımı yüzeyde kalır ve 100 kg'a kadar kullanıcıyı destekler. Her zaman yetişkin gözetiminde kullanılmalıdır."
+     "a": "Yüzmeyi yeni öğrenen 6 yaş ve üzeri çocuklar ve havuzda eğlenmek isteyen aileler için. Yüksek yüzerlikli tahta tasarımı yüzeyde kalır ve 100 kg'a kadar kullanıcıyı destekler. Her zaman yetişkin gözetiminde kullanılmalıdır."
     },
     {
      "q": "Ebeveyn kontrolü var mı?",
@@ -2660,7 +2688,7 @@
    "intro": "SUBLUE'ya göre dünyanın ilk “önce haritala, sonra temizle” havuz robotu. Kızılötesi ve ultrasonik sensörlerle havuzu GeoGuru™ AI algoritmasıyla haritalar, en verimli rotayı bulur ve temizliğe başlar.",
    "highlights": [
     [
-     "18 m³/saat",
+     "21 m³/saat",
      "Emiş"
     ],
     [
@@ -2690,8 +2718,8 @@
      "Akıllı Haritalama modunda havuzunuzun şekline göre spiral temizlik rotası planlar; tekrarı azaltır, karmaşık havuz şekillerinde bile kapsamayı artırır."
     ],
     [
-     "18 m³/saat Emiş, Çift Fırça",
-     "Önde iki fırça var. 100 W motor 18 m³/saat emişle 3 cm çapında ve 20 g ağırlığındaki taşları ve 20 cm uzunluğundaki yaprakları çeker."
+     "21 m³/saat Emiş, Çift Fırça",
+     "Önde iki fırça var. 100 W motor 21 m³/saat emişle 3 cm çapında ve 20 g ağırlığındaki taşları ve 20 cm uzunluğundaki yaprakları çeker."
     ],
     [
      "Çift Katmanlı Filtre",
@@ -2774,7 +2802,7 @@
     ],
     [
      "Pompa debisi",
-     "18 m³/saat"
+     "21 m³/saat"
     ],
     [
      "Şarj süresi",
@@ -2794,7 +2822,7 @@
     ]
    ],
    "buy": [],
-   "summary": "Önce haritalayıp sonra temizleyen kablosuz havuz robotu. 18 m³/saat emiş, paletli tekerlekler, 5 temizlik modu ve 400 m²'ye kadar havuzlar için 3 saat çalışma.",
+   "summary": "Önce haritalayıp sonra temizleyen kablosuz havuz robotu. 21 m³/saat emiş, paletli tekerlekler, 5 temizlik modu ve 400 m²'ye kadar havuzlar için 3 saat çalışma.",
    "videos": [
     [
      "GpTbRkUeq_I",

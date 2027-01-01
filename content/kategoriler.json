@@ -1,7 +1,7 @@
 {
  "pages": [
   {
-   "slug": "su-alti-scooter",
+   "slug": "su-alti-scooter", "updated": "2027-01-01",
    "title": "Su Altı Scooter (Deniz Scooter) Modelleri ve Fiyatları",
    "desc": "Su altı scooter, deniz scooter ve sea scooter modelleri: VAPOR'dan Swii'ye hız, süre ve batarya karşılaştırması. Garanti belgeli, İzmir bayisi.",
    "h1": "Su Altı Scooter (Deniz Scooter) Modelleri",
@@ -10,12 +10,12 @@
     {
      "id": "gruplar",
      "h2": "Dört model grubu",
-     "html": "<ul><li><b>VAPOR serisi (VAPOR Pro, VAPOR):</b> Pompa-jet (pump-jet) itki sistemi, 210–249 N itki ve 384,8 Wh batarya. Tekneden kullananlar, tüplü dalıcılar ve en yüksek gücü isteyenler için. 8,6–8,7 kg oldukları için en rahat tekneden ya da plajdan suya indirilir.</li><li><b>Performans (Navbow+, Navbow):</b> Çift motor, 2 m/s'ye kadar üç hız modu, 137 N itki ve 40 m dayanım. Düzenli şnorkel yapanlar, serbest dalıcılar ve su altı çekimi yapanlar için hafif ve hızlı bir model.</li><li><b>Aile (MixPro, Mix):</b> Yaklaşık 3,5 kg'lık kompakt gövde ve 122 Wh çıkarılabilir batarya. Havuzda, plajda ve sakin koylarda çocuklar ve yetişkinler aynı cihazı paylaşabilir.</li><li><b>Çocuklar ve yeni başlayanlar (Swii, Hagul EZ):</b> Düşük hız modları ve basit kontroller. Swii yüzme tahtası formunda yüzeyde kalan bir iticidir; Hagul EZ iki düğmeyle çalışır ve düğmelerden biri bırakıldığında durur; üretici 8 yaş altı için önermez.</li></ul>"
+     "html": "<ul><li><b>VAPOR serisi (VAPOR Pro, VAPOR):</b> Pompa-jet (pump-jet) itki sistemi, 210–249 N itki ve 384,8 Wh batarya. Tekneden kullananlar, tüplü dalıcılar ve en yüksek gücü isteyenler için. 8,6–8,7 kg oldukları için en rahat tekneden ya da plajdan suya indirilir.</li><li><b>Performans (Navbow+, Navbow):</b> Çift motor, 2 m/s'ye kadar üç hız modu, 137 N itki ve 40 m dayanım. Düzenli şnorkel yapanlar, serbest dalıcılar ve su altı çekimi yapanlar için hafif ve hızlı bir model.</li><li><b>Aile (MixPro, Mix):</b> Yaklaşık 3,5 kg'lık kompakt gövde ve 122 Wh çıkarılabilir batarya. Havuzda, plajda ve sakin koylarda yetişkinler ve 14 yaşından büyük gençler aynı cihazı paylaşabilir; SUBLUE iki modeli de 14 yaş ve üzeri için önerir.</li><li><b>Çocuklar ve yeni başlayanlar (Swii, Hagul EZ):</b> Düşük hız modları ve basit kontroller. Swii yüzme tahtası formunda yüzeyde kalan bir iticidir ve 6 yaş altı için önerilmez; Hagul EZ iki düğmeyle çalışır ve düğmelerden biri bırakıldığında durur; üretici 8 yaş altı için önermez.</li></ul>"
     },
     {
      "id": "nasil-secilir",
      "h2": "Hangi model kimin için?",
-     "html": "<p>Seçimi çoğu zaman dört soru belirler: cihazı nerede kullanacağınız, kimin kullanacağı, uçakla seyahat edip etmeyeceğiniz ve tek seferde ne kadar süre suda kalmak istediğiniz. Örnek kullanıcılarla birlikte <a href=\"/rehber/model-secim-rehberi#nerede\">model seçim rehberinde</a> anlattık.</p><ul><li><b>Tekneden ve yattan kullanacaksanız:</b> VAPOR veya VAPOR Pro; gün boyu kullanım için VAPOR Pro'nun iki bataryası ya da VAPOR için yedek batarya.</li><li><b>Uçakla tatile götürecekseniz:</b> 160 Wh altı bataryalı Mix, MixPro, Navbow veya Navbow+.</li><li><b>Koy koy şnorkel ve su altı çekimi için:</b> Navbow; derinlik, pusula ve sıcaklık verisi isteyenler için Navbow+.</li><li><b>Havuzda ve çocuklarla:</b> Swii, Mix veya MixPro; büyük çocuklar için Hagul EZ.</li></ul><p>İki model arasında kaldıysanız nerede ve kimin kullanacağını WhatsApp'tan yazın; size bir model ve güncel stok durumunu yazalım.</p>"
+     "html": "<p>Seçimi çoğu zaman dört soru belirler: cihazı nerede kullanacağınız, kimin kullanacağı, uçakla seyahat edip etmeyeceğiniz ve tek seferde ne kadar süre suda kalmak istediğiniz. Örnek kullanıcılarla birlikte <a href=\"/rehber/model-secim-rehberi#nerede\">model seçim rehberinde</a> anlattık.</p><ul><li><b>Tekneden ve yattan kullanacaksanız:</b> VAPOR veya VAPOR Pro; gün boyu kullanım için VAPOR Pro'nun iki bataryası ya da VAPOR için yedek batarya.</li><li><b>Uçakla tatile götürecekseniz:</b> 160 Wh altı bataryalı Mix, MixPro, Navbow veya Navbow+.</li><li><b>Koy koy şnorkel ve su altı çekimi için:</b> Navbow; derinlik, pusula ve sıcaklık verisi isteyenler için Navbow+.</li><li><b>Havuzda ve çocuklarla:</b> 6 yaşından itibaren Swii, 8 yaşından itibaren Hagul EZ; Mix ve MixPro 14 yaş ve üzeri içindir.</li></ul><p>İki model arasında kaldıysanız nerede ve kimin kullanacağını WhatsApp'tan yazın; size bir model ve güncel stok durumunu yazalım.</p>"
     },
     {
      "id": "teknik-terimler",
@@ -25,7 +25,7 @@
     {
      "id": "guvenlik",
      "h2": "Güvenlik notları",
-     "html": "<ul><li>Scooter bir can kurtarma aracı değildir; kullanıcının yüzme bilmesi gerekir. Çocuklar yalnızca yetişkin gözetiminde kullanmalıdır.</li><li>Asla yalnız kullanmayın ve açık denizde mutlaka yüzey şamandırası taşıyın.</li><li>İlk dakikalarda en düşük hızı seçin; kulaklarınızı sık eşitleyin ve derinliğinizi takip edin.</li><li>Batarya %30'a indiğinde dönüşe geçin, akıntıyı ve rüzgârı hesaba katın.</li><li>Kullanımdan sonra cihazı tatlı suyla durulayın ve ıslakken batarya bölmesini açmayın.</li></ul><p>Tüm kurallar ve ilk gün planı için <a href=\"/rehber/guvenli-kullanim\">güvenli kullanım rehberine</a> bakın.</p>"
+     "html": "<ul><li>Scooter bir can kurtarma aracı değildir; kullanıcının yüzme bilmesi gerekir. Çocuklar yalnızca yetişkin gözetiminde ve modelin yaş sınırına uyarak kullanmalıdır.</li><li>Asla yalnız kullanmayın ve açık denizde mutlaka yüzey şamandırası taşıyın.</li><li>İlk dakikalarda en düşük hızı seçin; kulaklarınızı sık eşitleyin ve derinliğinizi takip edin.</li><li>Batarya %30'a indiğinde dönüşe geçin, akıntıyı ve rüzgârı hesaba katın.</li><li>Kullanımdan sonra cihazı tatlı suyla durulayın ve ıslakken batarya bölmesini açmayın.</li></ul><p>Tüm kurallar ve ilk gün planı için <a href=\"/rehber/guvenli-kullanim\">güvenli kullanım rehberine</a> bakın.</p>"
     },
     {
      "id": "toplam-maliyet",
@@ -82,11 +82,11 @@
     },
     {
      "q": "Çocuklar deniz scooter'ı kullanabilir mi, hangi model uygun?",
-     "a": "Evet, her zaman yetişkin gözetiminde ve havuzda veya sakin, sığ suda. Yüzmeyi yeni öğrenen çocuklar için Swii, yüksek yüzerlikli bir yüzme tahtası gibi tutulur: iki hız modu (0,6 / 1,0 m/s), gövde içine gizlenmiş pervaneler, engel algılandığında 0,2 saniyede duran motor ve SublueGo uygulamasıyla çocuk kilidi sunar. Hagul EZ 3,5 kg ağırlığındadır ve düğmelerden biri bırakıldığında anında durur; üretici bu modeli 8 yaş altındaki çocuklar için önermez. MixPro yetişkin gözetiminde düşük hız modunda (1,2 m/s) kullanılabilir; Mix ise tek hızlıdır (1,5 m/s). İki modelde de kullanım kılavuzundaki yaş ve ağırlık önerilerine uyun. Model karşılaştırması ve adım adım alıştırma önerileri çocuklar ve aileler rehberimizdedir."
+     "a": "Evet, her zaman yetişkin gözetiminde ve havuzda veya sakin, sığ suda. Yüzmeyi yeni öğrenen çocuklar için Swii (6 yaş altı için önerilmez), yüksek yüzerlikli bir yüzme tahtası gibi tutulur: iki hız modu (0,6 / 1,0 m/s), gövde içine gizlenmiş pervaneler, engel algılandığında 0,2 saniyede duran motor ve SublueGo uygulamasıyla çocuk kilidi sunar. Hagul EZ 3,5 kg ağırlığındadır ve düğmelerden biri bırakıldığında anında durur; üretici bu modeli 8 yaş altındaki çocuklar için önermez. Mix ve MixPro 14 yaş ve üzeri, Navbow, Navbow+ ve VAPOR serisi 16 yaş ve üzeri içindir. Model karşılaştırması ve adım adım alıştırma önerileri çocuklar ve aileler rehberimizdedir."
     },
     {
      "q": "Yeni başlayan biri için hangi model uygun?",
-     "a": "Havuz ve sakin koylar için Mix, MixPro veya Hagul EZ (üretici Hagul EZ'yi 8 yaş altı için önermez); yüzmeyi yeni öğrenen çocuklar için Swii. Düzenli şnorkel yapacak ve cihazı uzun yıllar kullanmayı düşünen yetişkinler için Navbow iyi bir dengedir."
+     "a": "Havuz ve sakin koylar için Mix, MixPro veya Hagul EZ (üretici Hagul EZ'yi 8 yaş altı için önermez); yüzmeyi yeni öğrenen 6 yaş ve üzeri çocuklar için Swii. Mix ve MixPro 14 yaş ve üzeri içindir. Düzenli şnorkel yapacak ve cihazı uzun yıllar kullanmayı düşünen yetişkinler için Navbow iyi bir dengedir."
     },
     {
      "q": "Hangi SUBLUE scooter uçağa alınabilir?",
@@ -98,7 +98,7 @@
     },
     {
      "q": "Su altı scooter kaç metreye iner?",
-     "a": "VAPOR, VAPOR Pro, Navbow, Navbow+, MixPro ve Mix 40 metreye kadar dayanıklıdır (Mix şamandıra takılıyken 10 m). Hagul EZ 15 metreye kadar, Swii ise yüzeyde kullanım için tasarlanmıştır (0–1 m, sızdırmazlık 5 m). Bu değerler cihazın dayanım sınırıdır; sizin inebileceğiniz derinliği dalış eğitiminiz ve sertifika sınırınız belirler."
+     "a": "VAPOR, VAPOR Pro, Navbow, Navbow+, MixPro ve Mix 40 metreye kadar dayanıklıdır (Mix ve MixPro şamandıra takılıyken 5 m). Hagul EZ 15 metreye kadar, Swii ise yüzeyde kullanım için tasarlanmıştır (0–1 m, sızdırmazlık 5 m). Bu değerler cihazın dayanım sınırıdır; sizin inebileceğiniz derinliği dalış eğitiminiz ve sertifika sınırınız belirler."
     },
     {
      "q": "Su altı scooter ne kadar hızlı gider?",
@@ -122,7 +122,7 @@
     },
     {
      "q": "Deniz scooter havuzda kullanılabilir mi?",
-     "a": "Evet. SUBLUE, kontrollü havuzları ve sakin koyları sea scooter kullanmaya başlamak için uygun yerler arasında sayar. Havuz için en pratik modeller kompakt Mix ve MixPro, Hagul EZ (üretici 8 yaş altı için önermez) ve yüzmeyi yeni öğrenen çocuklar için Swii'dir; çocuklar yetişkin gözetiminde ve düşük hızda kullanmalıdır. Havuzda başka yüzenler varsa onlardan uzak durun; uzun saçı toplayın ve pervane bölgesine elinizi sokmayın. Klorlu havuz suyu da deniz suyu gibi kalıntı bırakır; kullanımdan sonra cihazı tatlı suyla durulayın."
+     "a": "Evet. SUBLUE, kontrollü havuzları ve sakin koyları sea scooter kullanmaya başlamak için uygun yerler arasında sayar. Havuz için en pratik modeller kompakt Mix ve MixPro (14 yaş ve üzeri), Hagul EZ (üretici 8 yaş altı için önermez) ve yüzmeyi yeni öğrenen 6 yaş ve üzeri çocuklar için Swii'dir; çocuklar yetişkin gözetiminde ve düşük hızda kullanmalıdır. Havuzda başka yüzenler varsa onlardan uzak durun; uzun saçı toplayın ve pervane bölgesine elinizi sokmayın. Klorlu havuz suyu da deniz suyu gibi kalıntı bırakır; kullanımdan sonra cihazı tatlı suyla durulayın."
     },
     {
      "q": "Kışın su altı scooter'ı nasıl saklanır?",
@@ -137,7 +137,7 @@
    "waKonu": "Su altı scooter modelleri"
   },
   {
-   "slug": "havuz-robotu",
+   "slug": "havuz-robotu", "updated": "2027-01-01",
    "title": "Kablosuz Havuz Temizleme Robotu: BlueNexus ve BN Pro",
    "desc": "Kablosuz, şarjlı havuz temizleme robotu: SUBLUE BlueNexus ve BN Pro. Havuz alanına göre model seçimi, filtre, bakım ve kullanım önerileri.",
    "h1": "Kablosuz Havuz Temizleme Robotu: BlueNexus ve BN Pro",
@@ -151,12 +151,12 @@
     {
      "id": "model-secimi",
      "h2": "BlueNexus mı, BN Pro mu?",
-     "html": "<ul><li><b>BlueNexus:</b> 200 m²'ye kadar havuzlar için. 17 m³/saat pompa debisi, 180 μm filtre (70 μm opsiyonel), 4,5 L filtre sepeti ve 5 temizlik modu. Vinil, fayans, beton ve fiberglas yüzeylerde zemin, duvar, basamak ve su hattını temizler. Ev havuzlarının çoğuna yeter.</li><li><b>BN Pro:</b> 400 m²'ye kadar havuzlar için. 18 m³/saat pompa debisi, çift katmanlı 70 / 180 μm filtre, çift ön fırça ve 3 cm'ye kadar engelleri aşan paletler. Basamaklara tırmanabilir, ancak basamak temizliği için tasarlanmamıştır. 180 dakikaya (3 saat) kadar çalışır; temizlik bitince su hattında havuz kenarına yanaşır (park eder). Büyük villa, site ve otel havuzları ile yaprak yükü yüksek bahçeler için.</li></ul><p>Her iki model de 0,4–3 m su derinliğine göre tasarlanmıştır. Çocuk bölümü veya geniş sığ basamaklar bu değerin altındaysa o alanları ayrıca temizlemeniz gerekebilir. Emin değilseniz havuzunuzun yaklaşık ölçülerini, en sığ ve en derin noktasını, yüzey tipini ve basamak düzenini WhatsApp'tan yazın; uygun modeli ve güncel stok durumunu bildirelim.</p>"
+     "html": "<ul><li><b>BlueNexus:</b> 200 m²'ye kadar havuzlar için. 17 m³/saat pompa debisi, 180 μm filtre (70 μm opsiyonel), 4,5 L filtre sepeti ve 5 temizlik modu. Vinil, fayans, beton ve fiberglas yüzeylerde zemin, duvar, basamak ve su hattını temizler. Ev havuzlarının çoğuna yeter.</li><li><b>BN Pro:</b> 400 m²'ye kadar havuzlar için. 21 m³/saat pompa debisi, çift katmanlı 70 / 180 μm filtre, çift ön fırça ve 3 cm'ye kadar engelleri aşan paletler. Basamaklara tırmanabilir, ancak basamak temizliği için tasarlanmamıştır. 180 dakikaya (3 saat) kadar çalışır; temizlik bitince su hattında havuz kenarına yanaşır (park eder). Büyük villa, site ve otel havuzları ile yaprak yükü yüksek bahçeler için.</li></ul><p>Her iki model de 0,4–3 m su derinliğine göre tasarlanmıştır. Çocuk bölümü veya geniş sığ basamaklar bu değerin altındaysa o alanları ayrıca temizlemeniz gerekebilir. Emin değilseniz havuzunuzun yaklaşık ölçülerini, en sığ ve en derin noktasını, yüzey tipini ve basamak düzenini WhatsApp'tan yazın; uygun modeli ve güncel stok durumunu bildirelim.</p>"
     },
     {
      "id": "kimler-icin",
      "h2": "Hangi havuz için hangisi?",
-     "html": "<ul><li><b>Ev ve villa havuzu (200 m²'ye kadar):</b> BlueNexus; zemin ve duvarların yanında basamak ve su hattı temizliği de kapsamındadır.</li><li><b>Büyük villa, site ve otel havuzu (400 m²'ye kadar):</b> BN Pro; 18 m³/saat emiş, çift katmanlı filtre ve uygulamadan zamanlama.</li><li><b>Tuzlu su havuzu:</b> BN Pro, opsiyonel karşı ağırlıkla tuzlu suda kullanılabilir. BlueNexus'u tuzlu su havuzunda kullanmayı düşünüyorsanız satın almadan önce bize sorun.</li><li><b>Ağaçlık bahçeler:</b> Yaprak yükü yüksekse BN Pro'nun çift ön fırçası ve iri kirleri tutan çift katmanlı filtresi işinizi kolaylaştırır.</li></ul><p>Yazlık havuzlarda robotu sezon boyunca haftada birkaç kez çalıştırmak çoğu zaman yeterlidir; size kalan iş filtre sepetini boşaltmak ve su değerlerini takip etmektir.</p>"
+     "html": "<ul><li><b>Ev ve villa havuzu (200 m²'ye kadar):</b> BlueNexus; zemin ve duvarların yanında basamak ve su hattı temizliği de kapsamındadır.</li><li><b>Büyük villa, site ve otel havuzu (400 m²'ye kadar):</b> BN Pro; 21 m³/saat emiş, çift katmanlı filtre ve uygulamadan zamanlama.</li><li><b>Tuzlu su havuzu:</b> BN Pro, opsiyonel karşı ağırlıkla tuzlu suda kullanılabilir. BlueNexus'u tuzlu su havuzunda kullanmayı düşünüyorsanız satın almadan önce bize sorun.</li><li><b>Ağaçlık bahçeler:</b> Yaprak yükü yüksekse BN Pro'nun çift ön fırçası ve iri kirleri tutan çift katmanlı filtresi işinizi kolaylaştırır.</li></ul><p>Yazlık havuzlarda robotu sezon boyunca haftada birkaç kez çalıştırmak çoğu zaman yeterlidir; size kalan iş filtre sepetini boşaltmak ve su değerlerini takip etmektir.</p>"
     },
     {
      "id": "filtre",
@@ -329,7 +329,7 @@
    "waKonu": "H1 ve H1+ su altı telefon kılıfları"
   },
   {
-   "slug": "izmir-su-alti-scooter",
+   "slug": "izmir-su-alti-scooter", "updated": "2027-01-01",
    "title": "İzmir'de Su Altı Scooter (Deniz Scooter) | SUBLUE İzmir",
    "desc": "İzmir'de deniz scooter ve su altı scooter: Bayraklı'da randevulu danışma, hafta içi 14.00'e kadar siparişte merkez ilçelere aynı gün teslim.",
    "h1": "İzmir'de Su Altı Scooter",
@@ -358,12 +358,12 @@
     {
      "id": "model-onerisi",
      "h2": "İzmir'de kullanıma göre model önerisi",
-     "html": "<ul><li><b>Kıyıdan koy keşfi ve şnorkel:</b> MixPro veya Navbow; hafif oldukları için kayalık girişlerde de taşınması kolaydır.</li><li><b>Çocuklarla plaj ve site havuzu:</b> Swii, Mix veya MixPro; düşük hız modları ve kompakt gövde.</li><li><b>Tekneyle Urla adaları ve Karaburun turları:</b> VAPOR veya VAPOR Pro; büyük batarya ve pozitif yüzerlik tekneden kullanımı kolaylaştırır. Gün boyu kullanım için yedek batarya öneririz.</li><li><b>Uçakla tatile de götürecekler:</b> 160 Wh altı bataryalı Mix, MixPro veya Navbow.</li></ul>"
+     "html": "<ul><li><b>Kıyıdan koy keşfi ve şnorkel:</b> MixPro veya Navbow; hafif oldukları için kayalık girişlerde de taşınması kolaydır.</li><li><b>Çocuklarla plaj ve site havuzu:</b> Swii (6 yaş ve üzeri) veya Hagul EZ (8 yaş ve üzeri); düşük hız modları ve kompakt gövde.</li><li><b>Tekneyle Urla adaları ve Karaburun turları:</b> VAPOR veya VAPOR Pro; büyük batarya ve pozitif yüzerlik tekneden kullanımı kolaylaştırır. Gün boyu kullanım için yedek batarya öneririz.</li><li><b>Uçakla tatile de götürecekler:</b> 160 Wh altı bataryalı Mix, MixPro veya Navbow.</li></ul>"
     },
     {
      "id": "tekne",
      "h2": "Tekneyle çıkacaklar için",
-     "html": "<p>Tekneyle Urla adalarına ya da Karaburun koylarına çıkıyorsanız teknede kaç kişi olacağını düşünün. Kalabalık bir grupta iki farklı model işe yarar: yetişkinler için VAPOR serisi, çocuklar için Mix ya da Swii gibi daha yavaş bir model. Depolama, şarj ve misafir güvenliği için <a href=\"/rehber/izmir-ve-ege-kullanim#teknede\">tekne ve yatta scooter</a> bölümüne bakın.</p>"
+     "html": "<p>Tekneyle Urla adalarına ya da Karaburun koylarına çıkıyorsanız teknede kaç kişi olacağını düşünün. Kalabalık bir grupta iki farklı model işe yarar: yetişkinler için VAPOR serisi, çocuklar için Swii (6 yaş ve üzeri) ya da Hagul EZ (8 yaş ve üzeri) gibi daha yavaş bir model. Depolama, şarj ve misafir güvenliği için <a href=\"/rehber/izmir-ve-ege-kullanim#teknede\">tekne ve yatta scooter</a> bölümüne bakın.</p>"
     },
     {
      "id": "sezon-disi",

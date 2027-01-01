@@ -11,7 +11,7 @@ export const metadata = meta('', '/', 'SUBLUE İzmir | Su Altı Scooter, Sea Sco
 
 const FINDER_Q = [
   ['1', '1. Nerede kullanacaksınız?', 'yer', [['tekne', 'Tekne / yat'], ['dalis', 'Denizde dalış ve şnorkel'], ['havuz', 'Havuz ve plaj'], ['temizlik', 'Havuz temizliği'], ['cekim', 'Su altı fotoğraf / video']]],
-  ['2', '2. Kim kullanacak?', 'kim', [['yetiskin', 'Yetişkin, deneyimli'], ['aile', 'Tüm aile'], ['cocuk', 'Çocuk / yeni başlayan']]],
+  ['2', '2. Kim kullanacak?', 'kim', [['yetiskin', 'Yetişkin, deneyimli'], ['aile', 'Aile (14 yaş ve üzeri)'], ['cocuk', 'Çocuk (6 yaş ve üzeri) / yeni başlayan']]],
   ['3', '3. Sizin için en önemlisi?', 'oncelik', [['hiz', 'Hız ve güç'], ['hafif', 'Hafiflik ve taşınabilirlik'], ['sure', 'Uzun kullanım süresi']]],
 ];
 

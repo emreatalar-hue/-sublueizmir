@@ -21,14 +21,12 @@
     var pick = function () {
       var y = ans.yer, k = ans.kim, o = ans.oncelik;
       if (y === 'temizlik') return ['bn-pro', 'bluenexus'];
+      // yaş sınırları (SUBLUE kılavuzları): Swii 6, Hagul EZ 8, Mix/MixPro 14, Navbow/Navbow+/VAPOR serisi 16
+      if (k === 'cocuk') return y === 'havuz' ? ['swii', 'hagul-ez'] : y === 'cekim' ? ['hagul-ez', 'h1'] : ['hagul-ez', 'swii'];
+      if (k === 'aile') return y === 'cekim' ? ['mixpro', 'h1-plus'] : o === 'hafif' ? ['mix', 'mixpro'] : ['mixpro', 'mix'];
       if (y === 'cekim') return o === 'hafif' ? ['navbow', 'h1-plus'] : ['navbow-plus', 'navbow', 'h1-plus'];
-      if (k === 'cocuk') return y === 'havuz' ? ['swii', 'hagul-ez'] : ['hagul-ez', 'mix'];
       if (y === 'tekne') return o === 'hafif' ? ['navbow', 'vapor'] : ['vapor-pro', 'vapor'];
-      if (y === 'dalis') {
-        if (k === 'aile') return ['mixpro', 'navbow'];
-        return o === 'hiz' ? ['vapor', 'navbow-plus'] : o === 'hafif' ? ['navbow', 'mixpro'] : ['navbow-plus', 'vapor'];
-      }
-      if (k === 'aile') return o === 'hafif' ? ['mix', 'mixpro'] : ['mixpro', 'mix'];
+      if (y === 'dalis') return o === 'hiz' ? ['vapor', 'navbow-plus'] : o === 'hafif' ? ['navbow', 'mixpro'] : ['navbow-plus', 'vapor'];
       return ['mixpro', 'navbow'];
     };
     var show = function (n) {
@@ -46,7 +44,7 @@
       }).join('');
       var names = pick().map(function (s) { return (window.FINDER[s] || {}).n; }).join(', ');
       var msg = encodeURIComponent('Merhaba Sublue İzmir! ' + names + ' hakkında bilgi alabilir miyim?');
-      res.innerHTML = '<h3>Size önerimiz</h3><div class="f-cards">' + list + '</div><div class="btns"><a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/' + window.WA + '?text=' + msg + '">Önerileri WhatsApp\'tan Sor</a><button type="button" class="btn btn-ghost f-reset">Yeniden Başla</button></div>';
+      res.innerHTML = '<h3>Size önerimiz</h3><div class="f-cards">' + list + '</div>' + (ans.kim === 'cocuk' && ans.yer !== 'temizlik' ? '<p class="f-not">Swii 6, Hagul EZ 8 yaş altı için önerilmez. Çocuklar yalnız yetişkin gözetiminde ve can yeleğiyle kullanmalıdır.</p>' : '') + '<div class="btns"><a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/' + window.WA + '?text=' + msg + '">Önerileri WhatsApp\'tan Sor</a><button type="button" class="btn btn-ghost f-reset">Yeniden Başla</button></div>';
       res.hidden = false;
       var rh = res.querySelector('h3'); rh.tabIndex = -1; rh.focus();
       res.querySelector('.f-reset').addEventListener('click', function () { ans = {}; res.hidden = true; show(1); finder.querySelectorAll('.f-opts button').forEach(function (b) { b.classList.remove('sel'); }); });

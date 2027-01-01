@@ -124,6 +124,13 @@ test('etkileşimler', { skip }, async () => {
   await pg.goto(BASE + '/');
   for (let i = 0; i < 3; i++) { const b = await pg.$$('.f-step:not([hidden]) .f-opts button'); if (!b.length) break; await b[0].click(); await pg.waitForTimeout(450); }
   assert.ok(await pg.isVisible('.f-res'), 'model bulucu sonuç vermeli');
+  // yaş sınırı: çocuk seçilirse Mix/MixPro/Navbow/VAPOR, aile (14+) seçilirse Navbow/VAPOR serisi önerilmez
+  for (const yer of ['tekne', 'dalis', 'havuz', 'cekim']) for (const [kim, yasak] of [['cocuk', /vapor|navbow|mix/], ['aile', /vapor|navbow/]]) {
+    await pg.goto(BASE + '/');
+    for (const v of [yer, kim, 'hiz']) { await pg.click(`.f-step:not([hidden]) .f-opts button[data-v="${v}"]`); await pg.waitForTimeout(250); }
+    const r = await pg.$$eval('.f-card', (a) => a.map((x) => x.getAttribute('href')));
+    assert.ok(r.length && !r.some((h) => yasak.test(h)), `${yer}/${kim}: yaş sınırına uymayan öneri ${r}`);
+  }
   // SSS
   await pg.goto(BASE + '/sss'); await pg.fill('.fq-s', 'batarya'); await pg.waitForTimeout(150);
   assert.ok((await pg.evaluate(() => [...document.querySelectorAll('.faq')].filter((f) => f.offsetParent).length)) >= 1);
