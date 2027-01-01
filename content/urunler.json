@@ -251,6 +251,14 @@
     {
      "q": "Bir şarjla ne kadar kullanılır, şarj kaç saat sürer?",
      "a": "Batarya başına normal kullanımda 60 dakikaya kadar; kutudaki iki bataryayla toplam 120 dakika. Dahil hızlı şarj cihazıyla batarya yaklaşık 1,5 saatte dolar; biri suda kullanılırken diğeri şarj edilebilir."
+    },
+    {
+     "q": "VAPOR Pro nedir, kimler için uygun?",
+     "a": "VAPOR Pro, pompa-jet itkili bir su altı scooter'ıdır ve SUBLUE'nun en güçlü modelidir. Tekne ve yat sahipleri, akıntılı yerlerde ilerlemek isteyenler ve iki bataryayla uzun süre kullanacaklar için uygundur. 384,8 Wh bataryası yolcu uçağında taşınamaz; uçakla seyahat edecekseniz daha küçük bataryalı bir modele bakın. Aynı serideki VAPOR'un kılavuzu yalnızca 16 yaş ve üzerinin kullanımına izin verir; VAPOR Pro'yu da çocuklara kullandırmayın."
+    },
+    {
+     "q": "VAPOR Pro nasıl kullanılır?",
+     "a": "1) Bataryayı kutudaki hızlı şarj cihazıyla doldurun (yaklaşık 1,5 saat) ve kuru yerde, kuru ellerle takın. 2) Derinlik sınırınızı ayarlayın. 3) Suda 6 km/sa'lik ilk vitesle başlayın, alıştıkça vitesi yükseltin. 4) Durmak için tetiği bırakın; cihaz yüzeye çıkar. 5) Kullanımdan sonra tatlı suyla durulayıp kurulayın."
     }
    ],
    "storeHandle": "vapor-pro",
@@ -619,6 +627,14 @@
     {
      "q": "Şarj süresi ne kadar?",
      "a": "Kutudaki standart şarj cihazıyla yaklaşık 3 saat. Opsiyonel hızlı şarj cihazıyla 1 saatte %85, 1,5 saatte %100 dolar. Tam şarjla 60 dakikaya kadar kullanılır."
+    },
+    {
+     "q": "VAPOR nedir, kimler için uygun?",
+     "a": "VAPOR, pompa-jet itkili ve tek bataryalı bir su altı scooter'ıdır. Tekneden kullananlar, akıntıya karşı rahat ilerlemek ve geniş bir alanı kısa sürede gezmek isteyenler için uygundur. 8,6 kg ağırlığındadır ve bataryası yolcu uçağında taşınamaz; hafif ya da uçağa uygun bir model arıyorsanız Navbow veya Mix'e bakın. Kılavuza göre yalnızca 16 yaş ve üzerindekiler kullanabilir."
+    },
+    {
+     "q": "VAPOR nasıl kullanılır?",
+     "a": "1) Bataryayı tam doldurun (standart şarj cihazıyla yaklaşık 3 saat) ve kuru yerde, kuru ellerle takın. 2) Ekrandan ya da SublueGo'dan derinlik sınırını ayarlayın. 3) Suda 6 km/sa'lik ilk vitesle başlayın, alıştıkça vitesi yükseltin. 4) Durmak için tetiği bırakın; cihaz yüzeye çıkar. 5) Kullanımdan sonra tatlı suyla durulayıp kurulayın."
     }
    ],
    "storeHandle": "vapor",
@@ -912,6 +928,14 @@
     {
      "q": "Kamera ve ışık takabilir miyim?",
      "a": "Evet. İki evrensel montaj noktasına (¼″ vida) aksiyon kamerası, ışık veya opsiyonel fotoğraf taban plakası takılabilir."
+    },
+    {
+     "q": "Navbow+ nedir, kimler için uygun?",
+     "a": "Navbow+, pusula, derinlik ve sıcaklık sensörleri olan çift motorlu bir su altı scooter'ıdır. Yönünü ve derinliğini ekrandan izlemek isteyen dalıcılar, serbest dalıcılar ve su altı fotoğrafçıları için uygundur. Sensörlere ihtiyacınız yoksa aynı hız ve itkiyi sunan Navbow yeterlidir. Kılavuz 16 yaş altı için önermez."
+    },
+    {
+     "q": "Navbow+ nasıl kullanılır?",
+     "a": "1) Bataryayı kutudaki hızlı şarj cihazıyla doldurun (yaklaşık 2 saat). 2) SublueGo'dan pusulayı ve derinlik sensörünü kalibre edin, derinlik ve batarya alarmlarını kurun. 3) Sığ suda Serbest modda (1 m/s) başlayın, alıştıkça Spor ve Turbo'ya geçin. 4) Kullanımdan sonra tatlı suyla durulayıp kurulayın."
     }
    ],
    "hero": "2021-10-09-11-27-00-01-selectEOSR6.jpg",
@@ -1269,6 +1293,14 @@
     {
      "q": "Hız modları ve kullanım süresi nedir?",
      "a": "Serbest 1 m/s, Spor 1,5 m/s ve Turbo 2 m/s olmak üzere üç hız modu vardır. Normal kullanımda tek bataryayla 60 dakikaya kadar kullanılır ve ≤60 dB ile sessiz çalışır."
+    },
+    {
+     "q": "Navbow nedir, kimler için uygun?",
+     "a": "Navbow, çift motorlu ve üç hız modlu kompakt bir su altı scooter'ıdır. Düzenli şnorkel yapanlar, serbest dalıcılar, su altında çekim yapanlar ve cihazını uçakla tatile götürmek isteyenler için uygundur. Kılavuza göre 16 yaş altındakiler kullanmamalıdır. Yalnızca havuzda gezecekseniz daha yavaş ve basit bir model yeterlidir."
+    },
+    {
+     "q": "Navbow nasıl kullanılır?",
+     "a": "1) Bataryayı tam doldurun (standart şarjla yaklaşık 3,5 saat) ve kuru yerde, kuru ellerle takın. 2) Denge çubuğuyla yüzerliği suyunuza göre ayarlayın. 3) Sığ suda Serbest modda (1 m/s) başlayın, alıştıkça Spor ve Turbo'ya geçin. 4) Kullanımdan sonra tatlı suyla durulayıp kurulayın."
     }
    ],
    "storeHandle": "navbow"
@@ -1552,6 +1584,14 @@
     {
      "q": "Uçakla götürebilir miyim?",
      "a": "122 Wh bataryası 100–160 Wh grubundadır; havayolu onayıyla kabin bagajında taşınabilir. Kişi başı en fazla iki batarya taşınır ve bataryalar kayıtlı bagaja verilmez. Seyahatten önce havayolunuza mutlaka danışın."
+    },
+    {
+     "q": "WhiteShark MixPro nedir, kimler için uygun?",
+     "a": "WhiteShark MixPro, iki hızlı, hafif bir su altı scooter'ıdır. Cihazı aile içinde sırayla kullanacak yetişkinler ve gençler, havuzda ve sakin koylarda şnorkel yapanlar ve 60 dakikaya kadar kullanım isteyenler için uygundur. SUBLUE'nun güncel kılavuzu 14 yaş altı için önermez. Daha yüksek hız ve akıntılı açık su için Navbow'a bakın."
+    },
+    {
+     "q": "WhiteShark MixPro nasıl kullanılır?",
+     "a": "1) Bataryayı kutudaki hızlı şarj cihazıyla doldurun (2 saate kadar) ve kuru yerde takın. 2) Yüzeyde ve sığ suda kullanacaksanız şamandırayı takın. 3) İki düğmeye birlikte basarak 1,2 m/s'lik düşük hızla başlayın; bir düğmeyi bırakınca durur. 4) Kullanımdan sonra tatlı suda bekletip kurulayın."
     }
    ],
    "storeHandle": "mixpro",
@@ -1831,6 +1871,14 @@
     {
      "q": "Uçakla götürebilir miyim?",
      "a": "122 Wh bataryası 100–160 Wh grubundadır; havayolu onayıyla kabin bagajında taşınabilir. Kişi başı en fazla iki batarya taşınır ve bataryalar kayıtlı bagaja verilmez. Seyahatten önce havayolunuza mutlaka danışın."
+    },
+    {
+     "q": "WhiteShark Mix nedir, kimler için uygun?",
+     "a": "WhiteShark Mix, tek hızlı ve 3,5 kg'lık bir su altı scooter'ıdır. İlk scooter'ını alanlar, havuzda ve plajda rahat gezmek ya da şnorkel yapmak isteyenler için uygundur. SUBLUE'nun güncel kılavuzuna göre 14 yaş altındakiler yalnızca cankurtaran eşliğinde, daha büyük gençler velileriyle birlikte kullanabilir. Hız modu, daha uzun kullanım süresi veya telefon tutucu istiyorsanız MixPro'ya bakın."
+    },
+    {
+     "q": "WhiteShark Mix nasıl kullanılır?",
+     "a": "1) Bataryayı tam doldurun (standart şarjla yaklaşık 4 saat) ve kuru yerde takın. 2) Şamandırayı takın; 10 m'den derine inecekseniz söküp güvenlik ipini kullanın. 3) Can yeleği giyin, iki düğmeye birlikte basın; birini bırakınca durur. 4) Kullanımdan sonra tatlı suda bekletip kurulayın."
     }
    ],
    "hero": "Morgan-Phillips-Photography-1570.jpg",
@@ -2041,6 +2089,10 @@
     {
      "q": "Bir şarjla ne kadar kullanılır?",
      "a": "Dahil 98 Wh bataryayla 30 dakikaya kadar, opsiyonel ek 158 Wh bataryayla 45 dakikaya kadar normal kullanım. Batarya çıkarılabilir."
+    },
+    {
+     "q": "Swii nasıl kullanılır?",
+     "a": "1) 98 Wh bataryayı tam doldurup takın. 2) SublueGo'dan hız sınırını ve çocuk kilidini ayarlayın. 3) Ayağın yere bastığı sığ ve sakin suda başlayın; tahtayı iki elle tutun ve 0,6 m/s'lik düşük hızı kullanın. 4) Çocuklar ve yüzmeyi yeni öğrenenler can yeleği giysin, yanlarında bir yetişkin olsun; 6 yaş altı için önerilmez. 5) Kullanımdan sonra tatlı suyla durulayın."
     }
    ],
    "storeHandle": "swii"
@@ -2250,6 +2302,14 @@
     {
      "q": "Çocuklar kullanabilir mi?",
      "a": "Üretici 8 yaş altındaki çocuklar için önermez. Daha büyük çocuklar yetişkin gözetiminde, havuzda veya sakin ve sığ suda, düşük hızda kullanabilir; düğmelerden biri bırakıldığında cihaz anında durur."
+    },
+    {
+     "q": "Hagul EZ nedir, kimler için uygun?",
+     "a": "Hagul EZ, iki düğmeyle çalışan, bataryası gövdesine gömülü küçük bir su altı scooter'ıdır. İlk kez scooter kullanacaklar, yüzme bilen gençler (8 yaş altı için önerilmez) ve havuzda ya da sakin suda gezmek isteyen aileler için uygundur."
+    },
+    {
+     "q": "Hagul EZ nasıl kullanılır?",
+     "a": "1) Manyetik şarj cihazıyla doldurun (yaklaşık 2,5 saat) ve can yeleği giyin. 2) Sol düğmeye 2 saniye basarak açın; cihaz her açılışta yüksek hızdadır. 3) Düşük hıza (1,1 m/s) geçmek için sol düğmeyi basılı tutup sağ düğmeye bir saniye içinde iki kez basın; hız ışığı yeşil yanar. 4) Sığ ve sakin suda iki düğmeyi birlikte basılı tutun; birini bırakınca cihaz durur. 5) 15 m sınırını aşmayın, kullanımdan sonra tatlı suyla durulayıp gölgede kurutun."
     }
    ],
    "storeHandle": "sublue-ez",
@@ -2408,6 +2468,14 @@
     {
      "q": "Telefonum uyumlu mu?",
      "a": "H1 serisi uyumlu akıllı telefonlarla çalışır. Satın almadan önce telefon modelinizi WhatsApp'tan bize yazın, kılıfa uyup uymadığını sizin için teyit edelim."
+    },
+    {
+     "q": "H1+ nedir, kimler için uygun?",
+     "a": "H1+, telefonu 10 metreye kadar su altı kamerasına dönüştüren, derinlik ve sıcaklık sensörlü bir kılıftır. Dalış verisini görüntüye eklemek ve dalış günlüğü tutmak isteyen şnorkelciler ve dalıcılar için uygundur. Yalnızca fotoğraf ve video çekecekseniz H1 yeterlidir."
+    },
+    {
+     "q": "H1+ nasıl kullanılır?",
+     "a": "1) Kılıfı telefonsuz suya batırıp sızdırmazlık testi yapın. 2) Telefonun kendi kılıfını çıkarıp telefonu yerleştirin, contada saç ve kum kalmadığına bakıp kapatın. 3) Kumandayı Bluetooth ile SublueGo'ya bağlayın. 4) 10 m sınırı içinde kumandadan çekim yapın. 5) Kullanımdan sonra tatlı suyla durulayıp kurutun."
     }
    ],
    "storeHandle": "h1-plus-smart-waterproof-phone-case"
@@ -2553,6 +2621,14 @@
     {
      "q": "Telefonum uyumlu mu?",
      "a": "Uyumluluk telefon modeline bağlıdır. SUBLUE, H1 için kılıfa sığan en büyük telefon ölçüsünü 165 × 79 × 10 mm (uzunluk × genişlik × kalınlık) olarak belirtir; SublueGo uygulaması iOS 12.0 veya üzeri ya da Android 8.0 veya üzeri gerektirir. Ölçüleri sınırda kalan büyük ekranlı telefonlarda, satın almadan önce telefon modelinizi WhatsApp'tan bize yazın, kılıfa uyup uymadığını sizin için teyit edelim."
+    },
+    {
+     "q": "H1 nedir, kimler için uygun?",
+     "a": "H1, telefonu 10 metreye kadar su altı kamerasına dönüştüren Bluetooth kumandalı bir kılıftır. Ayrı kamera almadan tatilde, şnorkelde ya da havuzda çekim yapmak isteyenler için uygundur. Derinlik ve su sıcaklığını da kaydetmek istiyorsanız H1+'a bakın."
+    },
+    {
+     "q": "H1 nasıl kullanılır?",
+     "a": "1) Kılıfı telefonsuz suya batırıp sızdırmazlık testi yapın. 2) Telefonun kendi kılıfını çıkarıp telefonu yerleştirin, contada saç ve kum kalmadığına bakıp kapatın. 3) Kumandayı Bluetooth ile SublueGo'ya bağlayın. 4) 10 m sınırı içinde kumandadan çekim yapın. 5) Kullanımdan sonra tatlı suyla durulayıp kurutun."
     }
    ],
    "storeHandle": "h1-smart-waterproof-phone-case"
@@ -2813,6 +2889,14 @@
     {
      "q": "Filtre ne sıklıkla temizlenmeli?",
      "a": "Her çalışmadan sonra 4,5 L'lik filtre sepetini boşaltıp tatlı suyla durulayın. 70 μm ve 180 μm filtre seçenekleri vardır; yaprak döneminde 180 μm filtre daha geç tıkanır."
+    },
+    {
+     "q": "BN Pro nedir, kimler için uygun?",
+     "a": "BN Pro, havuzu önce haritalayıp sonra temizleyen kablosuz bir havuz robotudur. 400 m²'ye kadar havuzlar, yaprağı bol bahçeler, site ve otel havuzları ile temizliği uygulamadan zamanlamak isteyenler için uygundur. Basamakların da temizlenmesini istiyorsanız BlueNexus'a bakın."
+    },
+    {
+     "q": "BN Pro nasıl kullanılır?",
+     "a": "1) Robotu tam şarj edin (yaklaşık 3,5 saat). 2) Uygulamayı kullanacaksanız iletişim şamandırasının kablosunu takın ve SUBLUE ROBOT'u kurun. 3) Havuzda kimse olmadığından emin olup modu seçin. 4) Robotu suya yavaşça indirin; bitince havuz kenarına yanaşır. 5) Her çalışmadan sonra filtre sepetini durulayın."
     }
    ],
    "storeHandle": "bn-pro"
@@ -3022,6 +3106,14 @@
     {
      "q": "BN Pro ile farkı nedir?",
      "a": "BN Pro 400 m²'ye kadar daha büyük havuzlar içindir; paletli tekerlekleri, çift katmanlı 70/180 μm filtresi ve tuzlu su havuzları için opsiyonel ağırlığı vardır. Konut havuzlarının çoğu için BlueNexus yeterlidir."
+    },
+    {
+     "q": "BlueNexus nedir, kimler için uygun?",
+     "a": "BlueNexus, 200 m²'ye kadar havuzlar için kablosuz bir havuz robotudur. Ev ve yazlık havuzunu kablo ve elle süpürme derdi olmadan temizlemek isteyenler için uygundur; zemin, duvar, basamak ve su hattını temizler. Daha büyük havuzlar için BN Pro'ya bakın."
+    },
+    {
+     "q": "BlueNexus nasıl kullanılır?",
+     "a": "1) Robotu tam şarj edin (yaklaşık 3,5 saat). 2) Havuzda kimse olmadığından emin olun. 3) Akıllı, Zemin, Duvar ya da Her Yönlü modlardan birini seçin. 4) Robotu suya yavaşça indirin. 5) Her çalışmadan sonra filtre sepetini boşaltıp tatlı suyla durulayın."
     }
    ]
   }

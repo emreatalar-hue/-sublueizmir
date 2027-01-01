@@ -25,7 +25,7 @@ export default function RehberIndex() {
             {GCATS.filter(([k]) => GUIDES.some((x) => x.cat === k)).map(([k, n]) => <button key={k} className="gch" data-c={k}>{n}</button>)}
           </div>
         </div>
-        <div className="gcards gall">{GUIDES.map((x) => <GuideCard key={x.slug} g={x} />)}</div>
+        <div className="gcards gall">{GUIDES.map((x) => <GuideCard key={x.slug} g={x} h="h2" />)}</div>
         <p className="gnone" hidden>Aramanızla eşleşen yazı bulunamadı.</p>
       </section>
       <section className="wrap sec">

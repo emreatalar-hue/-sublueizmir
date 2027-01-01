@@ -1,4 +1,4 @@
-import { CATEGORIES, CATN, CONTACT, HOME, INSTAGRAM, IG_HANDLE, ORG, ORG_ID, SITE, srcset, WA, wa, img, newestGuides, waBilgi } from '@/lib/site';
+import { CATEGORIES, CATN, CONTACT, HOME, INSTAGRAM, IG_HANDLE, ORG, ORG_ID, SITE, srcset, olcu, WA, wa, img, newestGuides, waBilgi } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, Card, GuideCard, RecentlyViewed, JsonLd, InlineScript, js, ext } from '@/components/parcalar';
@@ -27,7 +27,7 @@ export default function Home() {
           // gerçek <img>: tarayıcı ilk görseli erkenden ve ekrana uygun boyutta yükler (LCP)
           return (
             <a key={p.slug} className="slide" href={`/urunler/${p.slug}`}>
-              <img className="slide-bg" src={img(s, 1600)} srcSet={srcset(s)} sizes="(max-width: 860px) 100vw, 50vw" alt=""
+              <img className="slide-bg" src={img(s, 1600)} srcSet={srcset(s)} sizes="(max-width: 860px) 100vw, 50vw" {...olcu(s)} alt=""
                 decoding="async" fetchPriority={i === 0 ? 'high' : undefined} loading={i < 2 ? 'eager' : 'lazy'} />
               <div><small>{CATN[p.cat]}</small><p className="slide-t">{p.name}</p><p>{p.tagline}</p><span className="btn">Keşfet</span></div>
             </a>

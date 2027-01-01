@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { CATN, GUIDES, SITE, srcset, catPage, catPageName, abs, ogImage, SERVIS, SLUGS, IG_GENERAL, DISTRICTS, short, wa, img, waBilgi } from '@/lib/site';
+import { CATN, GUIDES, SITE, srcset, olcu, catPage, catPageName, abs, ogImage, SERVIS, SLUGS, IG_GENERAL, DISTRICTS, short, wa, img, waBilgi } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, BuyBlock, Card, GuideCard, Videos, Insta, Modes, Share, StickyBar, RecentlyViewed, Yorumlar, JsonLd, InlineScript, js, ext } from '@/components/parcalar';
@@ -74,7 +74,7 @@ export default async function Urun({ params }) {
       <section className="wrap pd">
         <div className="gal">
           <img id="main-img" className="zoomable" src={gal[0].main} alt={p.name} fetchPriority="high" decoding="async"
-            srcSet={srcset(gal[0].u)} sizes="(max-width: 860px) 100vw, 50vw" title="Büyütmek için tıklayın" data-zoom={gal[0].zoom} />
+            srcSet={srcset(gal[0].u)} sizes="(max-width: 860px) 100vw, 50vw" {...olcu(gal[0].u)} title="Büyütmek için tıklayın" data-zoom={gal[0].zoom} />
           <div className="thumbs">{gal.length > 1 && gal.map((g, i) => (
             <img key={i} src={g.thumb} data-full={g.main} data-zoom={g.zoom} loading="lazy" decoding="async" width="72" height="72" alt={`${p.name} görsel ${i + 1}`} />))}</div>
         </div>

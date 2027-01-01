@@ -2,7 +2,7 @@
 // Hepsi sunucu bileşenidir; etkileşimler public/assets/app.js tarafından eklenir (aynı sınıf adları).
 import { Fragment } from 'react';
 import { tl, pyRound, quote } from '@/lib/util';
-import { CATEGORIES, catPage, KPAGES, CONTACT, SERVIS, INSTAGRAM, IG_HANDLE, SS, SITE, GUIDES, GCATN, OOS_TXT, DISTRICTS, gosterilenYorumlar, kaynakAdi, kaynakOzet, trDate, short, wa, img, srcset, waBilgi, WA_STOK } from '@/lib/site';
+import { CATEGORIES, catPage, KPAGES, CONTACT, SERVIS, INSTAGRAM, IG_HANDLE, SS, SITE, GUIDES, GCATN, OOS_TXT, DISTRICTS, gosterilenYorumlar, kaynakAdi, kaynakOzet, trDate, short, wa, img, srcset, olcu, waBilgi, WA_STOK } from '@/lib/site';
 import { Logo, IgIcon, Truck, Pin, Shield, Chat, Ic } from './ikonlar';
 
 /** <script> içine güvenle gömülecek JSON */
@@ -38,6 +38,7 @@ function searchData(cat) {
     { n: 'Model Karşılaştırma', c: 'Sayfa', t: 'Hız, süre, derinlik karşılaştırması', u: 'karsilastirma', s: true },
     { n: 'Sıkça Sorulan Sorular', c: 'Sayfa', t: 'Teslimat, şarj, uçuş, servis', u: 'sss', s: true },
     { n: 'İletişim', c: 'Sayfa', t: 'Adres, telefon, harita', u: 'iletisim', s: true },
+    { n: 'Hakkımızda', c: 'Sayfa', t: 'Batı Teknoloji, Erke Marine bayiliği, satış ve servis', u: 'hakkimizda', s: true },
     { n: 'Rehber & Bilgi', c: 'Sayfa', t: 'Kullanım, güvenlik, bakım, seyahat rehberleri', u: 'rehber', s: true },
     ...GUIDES.map((g) => ({ n: g.title, c: 'Rehber', t: [...g.desc].slice(0, 90).join(''), u: `rehber/${g.slug}`, s: true })),
   ];
@@ -86,15 +87,15 @@ export function Shell({ cat, waMsg = waBilgi('SUBLUE ürünleri'), children }) {
             <p>Su altı scooter&apos;ları, havuz robotları ve su altı görüntüleme ekipmanları.</p>
             <p className="fc">{CONTACT.adres}<br />Tel: <a href={`tel:${CONTACT.tel_href}`}>{CONTACT.tel}</a><br />WhatsApp: <a href={waLink} {...ext}>{CONTACT.gsm}</a><br /><Email /><br />{CONTACT.saat}</p>
           </div>
-          <div><h4>Ürünler</h4>{cat.PRODUCTS.map((p) => <a key={p.slug} href={`/urunler/${p.slug}`}>{short(p)}</a>)}</div>
+          <div><h2>Ürünler</h2>{cat.PRODUCTS.map((p) => <a key={p.slug} href={`/urunler/${p.slug}`}>{short(p)}</a>)}</div>
           <div>
-            <h4>Kurumsal</h4>
+            <h2>Kurumsal</h2>
             <a href={INSTAGRAM} {...ext}>Instagram · @{IG_HANDLE}</a><a href="/aksesuarlar">Aksesuarlar</a><a href="/karsilastirma">Model Karşılaştırma</a>
-            <a href="/rehber">Rehber &amp; Bilgi</a><a href="/sss">Sıkça Sorulan Sorular</a><a href="/iletisim">İletişim</a><a href={SERVIS} {...ext}>Servis</a>
+            <a href="/rehber">Rehber &amp; Bilgi</a><a href="/sss">Sıkça Sorulan Sorular</a><a href="/hakkimizda">Hakkımızda</a><a href="/iletisim">İletişim</a><a href={SERVIS} {...ext}>Servis</a>
             <a href="/gizlilik">Gizlilik</a><a href="/cerez-politikasi">Çerez Politikası</a><button type="button" className="ck-open flink">Çerez Ayarları</button>
             <a href={SS} {...ext}>Online Mağaza</a><a href={`${SS}/satis-sozlesmesi`} {...ext}>Mesafeli Satış Sözleşmesi</a><a href={`${SS}/ariza-iade-takibi`} {...ext}>Arıza / İade / Cayma Formu</a><a href={`${SS}/kvkk`} {...ext}>Mağaza KVKK Metni</a>
           </div>
-          {KPAGES.length > 0 && <div><h4>Kategoriler</h4>{KPAGES.map((k) => <a key={k.slug} href={`/${k.slug}`}>{k.h1.split(':')[0]}</a>)}</div>}
+          {KPAGES.length > 0 && <div><h2>Kategoriler</h2>{KPAGES.map((k) => <a key={k.slug} href={`/${k.slug}`}>{k.h1.split(':')[0]}</a>)}</div>}
         </div>
         <div className="wrap legal">
           <p><b>Bu site Sublue Türkiye Dağıtıcısı Erke Marine&apos;in İzmir bayisi Batı Teknoloji Elektronik Ticaret Limited Şirketi tarafından işletilmektedir.</b></p>
@@ -205,13 +206,13 @@ export function Player({ vs }) {
   return (
     <div className="pl">
       <a className="pl-main" href={`https://www.youtube.com/watch?v=${first[0]}`} {...ext} data-yt={first[0]}>
-        <div className="vid-th"><img loading="lazy" decoding="async" src={img(`https://i.ytimg.com/vi/${first[0]}/hqdefault.jpg`, 480)} alt="" /><span className="play">▶</span></div>
+        <div className="vid-th"><img loading="lazy" decoding="async" src={img(`https://i.ytimg.com/vi/${first[0]}/hqdefault.jpg`, 480)} width="480" height="360" alt="" /><span className="play">▶</span></div>
         <div className="pl-cap"><b>{first[1]}</b><span>{first[2]} · {first[3]}</span></div>
       </a>
       <div className="pl-list" aria-label="Video listesi">
         {vs.map(([vid, title, ch, dur], i) => (
           <a key={vid} className={`pl-i${i === 0 ? ' on' : ''}`} href={`https://www.youtube.com/watch?v=${vid}`} {...ext} data-yt={vid}>
-            <span className="pl-th"><img loading="lazy" decoding="async" src={img(`https://i.ytimg.com/vi/${vid}/hqdefault.jpg`, 480)} alt="" /><em>{dur}</em></span>
+            <span className="pl-th"><img loading="lazy" decoding="async" src={img(`https://i.ytimg.com/vi/${vid}/hqdefault.jpg`, 480)} width="480" height="360" alt="" /><em>{dur}</em></span>
             <span className="pl-t"><b>{title}</b><small>{ch}</small></span>
           </a>
         ))}
@@ -308,7 +309,7 @@ export function Card({ p, cat }) {
   const ins = cat.isIn(p);
   return (
     <a className="card" href={`/urunler/${p.slug}`}>
-      <div className="card-img"><img loading="lazy" decoding="async" src={img(p.card, 480)} srcSet={srcset(p.card)} sizes="(max-width: 600px) 92vw, (max-width: 1024px) 45vw, 360px" alt={p.name} /></div>
+      <div className="card-img"><img loading="lazy" decoding="async" src={img(p.card, 480)} srcSet={srcset(p.card)} sizes="(max-width: 600px) 92vw, (max-width: 1024px) 45vw, 360px" {...olcu(p.card)} alt={p.name} /></div>
       <div className="card-body">
         <span className={`pill${ins ? ' on' : ''}`}>{ins ? 'Stokta' : 'Stokta yok'}</span>
         <h3>{short(p)}</h3><PriceFrom p={p} cat={cat} /><p className="tagl">{p.tagline}</p><p>{p.summary || ''}</p><span className="more">İncele →</span>
@@ -317,11 +318,12 @@ export function Card({ p, cat }) {
   );
 }
 
-export function GuideCard({ g }) {
+/** h: kart başlığının düzeyi; sayfada kartlardan önce h2 yoksa 'h2' verilir (görünüm aynı) */
+export function GuideCard({ g, h: H = 'h3' }) {
   return (
     <a className="gcard" href={`/rehber/${g.slug}`} data-gc={g.cat}>
-      <div className="gc-img"><img loading="lazy" decoding="async" src={img(g.img, 480)} srcSet={srcset(g.img)} sizes="(max-width: 600px) 92vw, (max-width: 1024px) 45vw, 380px" alt="" /></div>
-      <div className="gc-b"><span className="gc-c">{GCATN[g.cat]} · {g.mins} dk okuma</span><h3>{g.title}</h3><p>{g.desc}</p><span className="more">Oku →</span></div>
+      <div className="gc-img"><img loading="lazy" decoding="async" src={img(g.img, 480)} srcSet={srcset(g.img)} sizes="(max-width: 600px) 92vw, (max-width: 1024px) 45vw, 380px" {...olcu(g.img)} alt="" /></div>
+      <div className="gc-b"><span className="gc-c">{GCATN[g.cat]} · {g.mins} dk okuma</span><H>{g.title}</H><p>{g.desc}</p><span className="more">Oku →</span></div>
     </a>
   );
 }

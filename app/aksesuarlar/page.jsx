@@ -1,4 +1,4 @@
-import { AKS, OOS_TXT, wa, img, konumLd, waBilgi, WA_STOK } from '@/lib/site';
+import { AKS, OOS_TXT, wa, img, olcu, konumLd, waBilgi, WA_STOK } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { tl } from '@/lib/util';
@@ -21,7 +21,7 @@ export default function Aksesuarlar() {
             const pm = a.url ? a.url.split('-').pop() : '';
             return (
               <div key={a.title} className="acc">
-                <img loading="lazy" src={img(a.img, 600)} alt={a.title} /><h3>{a.title}</h3>
+                <img loading="lazy" src={img(a.img, 600)} {...olcu(a.img)} alt={a.title} /><h2>{a.title}</h2>
                 {pm in cat.accPrice && <p className="acc-price"><span data-acc-pmu={pm}>{tl(cat.accPrice[pm])}</span> <small>KDV dahil</small></p>}
                 <p>{a.desc}</p>
                 {/* stok yalnızca mağaza beslemesinde takip edilen aksesuarda gösterilir; takip edilmeyende stok iddiası yok */}

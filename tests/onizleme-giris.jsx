@@ -7,6 +7,7 @@ import * as Aks from '../app/aksesuarlar/page.jsx';
 import * as Kars from '../app/karsilastirma/page.jsx';
 import * as Sss from '../app/sss/page.jsx';
 import * as Ilet from '../app/iletisim/page.jsx';
+import * as Hak from '../app/hakkimizda/page.jsx';
 import * as Giz from '../app/gizlilik/page.jsx';
 import * as Cerez from '../app/cerez-politikasi/page.jsx';
 import * as RehIdx from '../app/rehber/page.jsx';
@@ -26,7 +27,7 @@ import { calls as revalidateCalls } from './shim/next-cache.js';
 import { register } from '../instrumentation.js';
 
 export const ROUTES = [
-  ['/', Home, {}], ['/aksesuarlar', Aks, {}], ['/karsilastirma', Kars, {}], ['/sss', Sss, {}], ['/iletisim', Ilet, {}],
+  ['/', Home, {}], ['/aksesuarlar', Aks, {}], ['/karsilastirma', Kars, {}], ['/sss', Sss, {}], ['/hakkimizda', Hak, {}], ['/iletisim', Ilet, {}],
   ['/gizlilik', Giz, {}], ['/cerez-politikasi', Cerez, {}], ['/rehber', RehIdx, {}],
   ...Urun.generateStaticParams().map((p) => [`/urunler/${p.slug}`, Urun, p]),
   ...Reh.generateStaticParams().map((p) => [`/rehber/${p.slug}`, Reh, p]),

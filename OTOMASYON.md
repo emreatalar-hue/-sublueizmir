@@ -38,9 +38,9 @@ sublue.com.tr'de her gün blog yazısı yazan ayrı bir otomatik görev var ve a
   c) **belirli bir kullanıcı senaryosu** (tekne sahibi, serbest dalışçı, çocuklu aile, fotoğrafçı, villa havuzu sahibi).
 - **Biçim sublue.com.tr'den farklı olmalı:**
   - Başlık "Rehber" ya da "Rehberi" sözcüğüyle bitmez; "… Nedir?" ve "… Ne Anlama Gelir?" kalıplarını kullanmaz. Başlığın ilk 4 sözcüğü sublue.com.tr'deki hiçbir başlığın ilk 4 sözcüğüyle aynı olamaz (büyük/küçük harf ve noktalama dikkate alınmaz).
-  - `<h2>` ara başlıklarının yarıdan fazlası, okurun gerçekten sorduğu bir **soru** olarak yazılır ve "?" ile biter ("Navbow'u teknede nereye bağlamalıyım?"). "İzmir'den notlar" bölümü bu sayıma girmez.
+  - `<h2>` ara başlıklarının yarıdan fazlası, okurun gerçekten sorduğu bir **soru** olarak yazılır ve "?" ile biter ("Navbow'u teknede nereye bağlamalıyım?"). "İzmir'den notlar" ve "Kaynaklar" bu sayıma girmez.
   - Gövdede en az bir **uygulamalı bölüm** bulunur: numaralı adım listesi (`<ol>`), kontrol listesi ya da "şu durumdaysanız → şunu yapın" senaryo tablosu.
-  - Son `<h2>` her zaman kısa bir **"İzmir'den notlar"** bölümüdür: bu konunun İzmir/Ege'deki karşılığı veya bayiyle (servis, teslim, WhatsApp) ilgili pratik bilgi. Aşağıdaki "Yazının biçimi" bölümündeki tek cümlelik kapanış bu bölümün son cümlesidir.
+  - Kaynaklar'dan önceki son `<h2>` her zaman kısa bir **"İzmir'den notlar"** bölümüdür: bu konunun İzmir/Ege'deki karşılığı veya bayiyle (servis, teslim, WhatsApp) ilgili pratik bilgi. Aşağıdaki "Yazının biçimi" bölümündeki tek cümlelik kapanış bu bölümün son cümlesidir.
   - sublue.com.tr yazısıyla aynı ara başlık sırası veya aynı tablo kurgusu kullanılmaz.
 
 ### Konu seçimi
@@ -72,9 +72,12 @@ sublue.com.tr'de her gün blog yazısı yazan ayrı bir otomatik görev var ve a
 - `img`: store.sublue.com'daki resmi fotoğraflardan konuya uyan, üzerinde yazı ya da kampanya etiketi olmayan, en az 1600 px genişliğinde bir fotoğraf.
 - `videos`: yalnızca ürünlerin `videos` listesinde zaten bulunan video kimlikleri (yeni video önce Görev B kurallarıyla ürüne eklenir).
 - Gövde: **900–1400 kelime**. Başta `<p class="lede">…</p>` özet paragrafı, en az **4 adet `<h2>`** ara başlık, kısa paragraflar, gerektiğinde `<ul>`, `<ol>` ve `<table>`. Önemli uyarılar için `<div class="tip"><b>İpucu:</b> …</div>`.
+- **Kısa cevap (zorunlu; test 2027'den itibaren yazılan yazılarda denetler):** `lede` paragrafının hemen altına, başlıktaki soruyu doğrudan cevaplayan 40–60 kelimelik kutu: `<div class="tip"><b>Kısa cevap:</b> …</div>`. Tek başına okunduğunda anlaşılmalı; yalnızca yazının gövdesinde de yer alan bilgiyi içerir.
+- **Kaynaklar (zorunlu; aynı denetim):** yazının en sonunda `<h2>Kaynaklar</h2>` ve `<ul class="ticks">` listesi. Her satır: bağlantı + kaynağın yazıda neyi desteklediği. Teknik, hukuki ve sayısal bilgiler için üreticinin kılavuzu ya da ürün sayfası, resmi kurum veya mevzuat metni kullanılır. Adresin açıldığını ve bilgiyi gerçekten içerdiğini kontrol et; kaynak bulamadığın bilgiyi yazma. Çocuklara model önerirken o modelin kılavuzundaki yaş sınırını yaz. SUBLUE'nun resmi kılavuzları: `https://www.sublue.com/user-guide/manual`.
+- Yayımlanmış bir yazının bilgisi değişirse ön bilgiye `"updated": "YYYY-AA-GG"` yaz (`date` değişmez); sayfada yayın ve güncelleme tarihi birlikte görünür.
 - İç bağlantılar: ürünlere `../urunler/<slug>.html`, diğer rehberlere `<slug>.html` (bunlar otomatik olarak temiz adreslere çevrilir). En az 2 ürün ve 1 rehber bağlantısı ver.
 - Yasak: `<h1>`, `<script>`, `<iframe>`, `<style>`, `<form>`, satır içi olay öznitelikleri, yer tutucular ("[ürün adı]", "lorem ipsum").
-- Sona, okuru ilgili ürün sayfasına ya da WhatsApp'a yönlendiren tek cümlelik bir kapanış yaz (bağlantı vermeden de olabilir).
+- Kaynaklar'dan önceki bölümün sonuna, okuru ilgili ürün sayfasına ya da WhatsApp'a yönlendiren tek cümlelik bir kapanış yaz (bağlantı vermeden de olabilir).
 - Dış kaynaktan bilgi aldıysan (ör. IATA kuralı) metinde kaynağı adıyla an ve bağlantı ver.
 
 ### Kayıt

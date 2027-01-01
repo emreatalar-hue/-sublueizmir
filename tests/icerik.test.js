@@ -65,6 +65,12 @@ test('rehber yazıları: ön bilgi, uzunluk, güvenlik, kalite', () => {
     if (/<(script|iframe|style|object|embed|form|input|link|meta)\b/i.test(body)) e('izin verilmeyen etiket (script/iframe/style/form…)');
     if (/\son[a-z]+\s*=/i.test(body) || /javascript:/i.test(body)) e('olay özniteliği veya javascript: bağlantısı');
     if (/<h1[\s>]/i.test(body)) e('gövdede <h1> olmamalı (başlık otomatik)');
+    if (g.date >= '2027-01-01') { // OTOMASYON.md "Yazının biçimi": 2027'den itibaren yazılan yazılarda zorunlu
+      const k = body.match(/<div class="tip"><b>Kısa cevap:<\/b>([\s\S]*?)<\/div>/);
+      if (!k) e('başta "Kısa cevap" kutusu yok'); else if (words(k[1]) < 40 || words(k[1]) > 60) e(`Kısa cevap ${words(k[1])} kelime; 40–60 olmalı`);
+      const kay = body.split('<h2>Kaynaklar</h2>')[1];
+      if (!kay || !/<a href="https:\/\//.test(kay) || /<h2>/.test(kay)) e('en sonda bağlantılı "Kaynaklar" bölümü yok');
+    }
     for (const re of BAD) if (re.test(body) || re.test(g.title) || re.test(g.desc)) e('yer tutucu/kalitesiz ifade: ' + re);
     for (const h of body.matchAll(/href="([^"]+)"/g)) if (!/^(https:\/\/|\.\.\/|[a-z0-9-]+\.html|#)/.test(h[1])) e('bağlantı biçimi: ' + h[1]);
     const opens = (body.match(/<(p|ul|ol|li|h2|h3|div|table|tr|td|th|blockquote|strong|em|b|i|a)\b/g) || []).length;

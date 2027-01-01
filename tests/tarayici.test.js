@@ -160,8 +160,8 @@ test('etkileşimler', { skip }, async () => {
   assert.ok(Math.abs(al[0]) <= 1 && Math.abs(al[1]) <= 1, 'butonlar hizalı olmalı ' + al);
   await pg.evaluate(() => window.scrollTo(0, document.body.scrollHeight * 0.6)); await pg.waitForTimeout(300);
   assert.ok(await pg.isVisible('.sticky-buy'));
-  // fotoğrafların altındaki 3 soru: masaüstünde galerinin altında, ilk soru açık, tıklayınca açılıp kapanıyor
-  assert.strictEqual(await pg.evaluate(() => document.querySelectorAll('.pfaq details').length), 3);
+  // fotoğrafların altındaki 5 soru: masaüstünde galerinin altında, ilk soru açık, tıklayınca açılıp kapanıyor
+  assert.strictEqual(await pg.evaluate(() => document.querySelectorAll('.pfaq details').length), 5);
   const pos = await pg.evaluate(() => { const g = document.querySelector('.gal').getBoundingClientRect(), f = document.querySelector('.pfaq').getBoundingClientRect(); return [Math.round(f.top - g.bottom), Math.round(f.left - g.left)]; });
   assert.ok(pos[0] >= 0 && pos[0] < 60 && Math.abs(pos[1]) <= 1, 'SSS fotoğrafların altında olmalı ' + pos);
   await pg.click('.pfaq details:nth-of-type(2) summary');

@@ -81,7 +81,7 @@ export default async function Rehber({ params }) {
           <div className="wrap">
             <nav className="bc" aria-label="Konum"><a href="/">Ana Sayfa</a> › <a href="/rehber">Rehber</a> › <span>{GCATN[g.cat]}</span></nav>
             <h1>{g.title}</h1><p>{g.desc}</p>
-            <div className="gmeta"><Ic n="book" size={16} /> {g.mins} dk okuma · {g.updated ? 'Güncelleme' : 'Yayın'}: {trDate(g.updated || g.date)} · SUBLUE İzmir</div>
+            <div className="gmeta"><Ic n="book" size={16} /> <span>{g.mins} dk okuma · Yayın: <time dateTime={g.date}>{trDate(g.date)}</time>{g.updated && g.updated !== g.date ? <> · Güncelleme: <time dateTime={g.updated}>{trDate(g.updated)}</time></> : null} · SUBLUE İzmir</span></div>
           </div>
         </header>
         <div className="wrap glay">
