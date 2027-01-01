@@ -171,6 +171,10 @@
     [
      "Yaş önerisi",
      "16 yaş ve üzeri"
+    ],
+    [
+     "Su dışında çalıştırma",
+     "Yasak"
     ]
    ],
    "buy": [],
@@ -425,6 +429,10 @@
     [
      "Yaş önerisi",
      "16 yaş ve üzeri"
+    ],
+    [
+     "Su dışında çalıştırma",
+     "Yasak"
     ]
    ],
    "buy": [
@@ -797,6 +805,10 @@
     [
      "Yaş önerisi",
      "16 yaş ve üzeri"
+    ],
+    [
+     "Su dışında çalıştırma",
+     "Yasak"
     ]
    ],
    "buy": [],
@@ -1090,6 +1102,10 @@
     [
      "Yaş önerisi",
      "16 yaş ve üzeri"
+    ],
+    [
+     "Su dışında çalıştırma",
+     "Yasak"
     ]
    ],
    "buy": [
@@ -1430,6 +1446,10 @@
     [
      "Yaş önerisi",
      "14 yaş ve üzeri"
+    ],
+    [
+     "Su dışında çalıştırma",
+     "Yasak"
     ]
    ],
    "buy": [],
@@ -1730,6 +1750,10 @@
     [
      "Yaş önerisi",
      "14 yaş ve üzeri"
+    ],
+    [
+     "Su dışında çalıştırma",
+     "Yasak"
     ]
    ],
    "buy": [
