@@ -1,7 +1,7 @@
 /**
  * Tarayıcı testleri (Playwright). Çalıştırma:  npm run test:browser
  * Gereksinim: npx playwright install   (Chromium, Firefox, WebKit/Safari; kurulu olmayan motor atlanır — CHROME=/yol/chrome ile sistem Chrome'u da kullanılabilir)
- * Kontroller: 43 sayfa × 6 genişlik (taşma, JS hatası, header, görünmeyen içerik); 7 cihaz profili (iPhone, Android, iPad, masaüstü);
+ * Kontroller: 43 sayfa × 7 genişlik (taşma, JS hatası, header, görünmeyen içerik); 7 cihaz profili (iPhone, Android, iPad, masaüstü);
  * arama, menü, model bulucu, karşılaştırma, SSS, galeri, renk seçimi, form, çerez durumları, localStorage kapalı, JS kapalı,
  * hareket azaltma, açık/kapalı saatleri, 404, canlı fiyatın sayfaya yansıması.
  */
@@ -21,7 +21,7 @@ for (const p of [undefined, ...(process.env.NODE_PATH || '').split(path.delimite
   try { pw = require(p ? require.resolve('playwright', { paths: [p] }) : 'playwright'); break; } catch { /* sonraki */ }
 }
 const { chromium } = pw || {};
-const WIDTHS = [320, 390, 768, 1024, 1366, 1920];
+const WIDTHS = [320, 390, 414, 768, 1024, 1366, 1920];
 const NETERR = /net::|Failed to load resource|ERR_|youtube|instagram|google|ytimg|cdn\.shopify|sublue\.fr|aliyuncs/i;
 let app, feedSrv, BASE, browser, PAGES = [];
 
@@ -49,7 +49,7 @@ before(async () => {
 });
 after(async () => { if (browser) await browser.close(); if (app) app.close(); if (feedSrv) feedSrv.close(); });
 
-test('tüm sayfalar × 6 ekran genişliği', { skip }, async () => {
+test('tüm sayfalar × 7 ekran genişliği', { skip }, async () => {
   const fails = [];
   await Promise.all(WIDTHS.map(async (w) => {
     const ctx = await browser.newContext({ viewport: { width: w, height: 900 } });

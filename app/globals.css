@@ -244,6 +244,7 @@ section[id],[id^="t-"]{scroll-margin-top:90px}
 .legal p{margin:4px 0}.legal b{color:#c6d0da;font-weight:600}
 .wa-box h2,.ig-box h2,.svc h2,.f-head h2,.finder h2,.narrow .lead,.narrow h1{text-align:left}
 .narrow .lead{text-align:left}
+.legal-doc ul,.legal-doc ol{padding-left:22px}
 .hdr-act{order:3}.hdr .nav{order:2}.logo{order:1}
 .grid{grid-template-columns:repeat(auto-fit,minmax(260px,300px));justify-content:center}
 @media(max-width:600px){.grid{grid-template-columns:1fr}}
@@ -261,6 +262,7 @@ html{scroll-padding-bottom:90px}.ptabs [id]{scroll-margin-top:130px}
 .trust{list-style:none;display:grid;gap:8px;margin:12px 0 16px}
 .trust li{display:flex;gap:10px;align-items:center;background:#eaf7ef;color:#126b38;border-radius:12px;padding:10px 14px;font-size:14px;font-weight:600}
 .trust li:last-child{background:#e8f0fb;color:#0a4d8c}
+.trust svg{flex:none}
 .oosb{text-align:center;background:#fdf6f4;border-radius:16px;padding:18px;margin-bottom:6px}.oosb .btns{justify-content:center}.oosb .oos{background:none;padding:0;margin:6px 0 14px}
 .cta .oosb,.cta .trust{max-width:620px;margin-left:auto;margin-right:auto}
 .cta .trust{text-align:left}
@@ -377,7 +379,7 @@ html{scroll-padding-bottom:90px}.ptabs [id]{scroll-margin-top:130px}
 .vbox .btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .vbox .btns .btn{width:100%;display:flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;margin:0}
 .oosb .btns .btn{min-width:min(100%,320px);justify-content:center}
-@media(max-width:400px){.vbox .btns{grid-template-columns:1fr}}
+@media(max-width:460px){.vbox .btns{grid-template-columns:1fr}}
 .gvid{margin-top:34px}
 dl.gloss{margin:0 0 20px;display:grid;grid-template-columns:minmax(160px,230px) 1fr;border-top:1px solid #e3eaf0}
 dl.gloss dt,dl.gloss dd{padding:10px 0;border-bottom:1px solid #e3eaf0;margin:0}
@@ -401,6 +403,7 @@ dl.gloss dt{font-weight:800;padding-right:16px}
 .pd{grid-template-areas:"gal info" "faq info"}
 .pd>.gal{grid-area:gal}.pd>.info{grid-area:info}.pd>.pfaq{grid-area:faq}
 .pfaq{border:1px solid #e3eaf0;border-radius:14px;padding:6px 18px 14px;background:#fff;align-self:start}
+@media(max-width:760px){.sec.pfaq{margin-left:20px;margin-right:20px}}
 .pfaq h2{display:flex;align-items:center;gap:8px;font-size:17px;margin:12px 0 4px;color:#0b1622}
 .pfaq h2 .ic{color:#e8721c}
 .pfaq details{border-bottom:1px solid #edf1f5}
