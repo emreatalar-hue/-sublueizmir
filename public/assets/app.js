@@ -163,11 +163,13 @@
   if (bg) { if (navEl) { navEl.id = navEl.id || 'ana-menu'; bg.setAttribute('aria-controls', navEl.id); } bg.addEventListener('click', function () { setMenu(!document.body.classList.contains('menu-open')); }); }
   var setDD = function (dd, o) { dd.classList.toggle('open', o); dd.classList.toggle('x', !o); if (!o) dd.classList.remove('hov'); dd.querySelector('.dd-btn').setAttribute('aria-expanded', o); };
   var ddShown = function (dd) { var m = dd.querySelector('.mega'); return !!m && getComputedStyle(m).display !== 'none'; };
+  // Mobil menüde alt liste, menünün başka bir öğesine dokunurken kapanmaz: kapanırsa öğeler yukarı kayar, dokunuş arkadaki sayfaya düşer.
+  var mobilde = function (el) { return document.body.classList.contains('menu-open') && !!navEl && navEl.contains(el); };
   document.querySelectorAll('.dd').forEach(function (dd) {
     var b = dd.querySelector('.dd-btn');
     // fare ile açıkken tıklamak menüyü sabitler; ikinci tıklama kapatır (dokunmatikte her dokunuş aç/kapa)
     b.addEventListener('click', function (ev) { ev.stopPropagation(); setDD(dd, !dd.classList.contains('open')); });
-    dd.addEventListener('focusout', function (e) { if (e.relatedTarget && !dd.contains(e.relatedTarget)) setDD(dd, false); });
+    dd.addEventListener('focusout', function (e) { if (e.relatedTarget && !dd.contains(e.relatedTarget) && !mobilde(e.relatedTarget)) setDD(dd, false); });
   });
   // Masaüstünde fare menüden çıkınca hemen kapanmasın (çapraz/aşağı hareket için kısa tolerans)
   if (window.matchMedia && window.matchMedia('(hover: hover) and (min-width: 1025px)').matches) {
@@ -178,7 +180,7 @@
     });
   }
   document.addEventListener('pointerdown', function (ev) {
-    document.querySelectorAll('.dd.open').forEach(function (d) { if (!d.contains(ev.target)) setDD(d, false); });
+    document.querySelectorAll('.dd.open').forEach(function (d) { if (!d.contains(ev.target) && !mobilde(ev.target)) setDD(d, false); });
     if (document.body.classList.contains('menu-open') && navEl && !navEl.contains(ev.target) && bg && !bg.contains(ev.target)) setMenu(false);
   });
   document.addEventListener('keydown', function (ev) {

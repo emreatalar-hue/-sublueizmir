@@ -195,6 +195,16 @@ test('etkileşimler', { skip }, async () => {
   await mp.goto(BASE + '/'); await mp.click('.ck-nec'); await mp.click('.burger'); await mp.waitForTimeout(200);
   assert.ok(await mp.isVisible('.nav a >> text=Rehber')); await mp.click('.dd-btn'); await mp.waitForTimeout(150);
   assert.ok(await mp.isVisible('.mega a >> text=Navbow')); await m.close();
+  // "Ürünler" açıkken alttaki öğeye dokununca liste kapanıp kaymamalı; dokunuş o öğenin sayfasına gitmeli
+  const d = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true }); const dp = await d.newPage();
+  for (const [ad, yol] of [['Rehber', '/rehber'], ['İletişim', '/iletisim']]) {
+    await dp.goto(BASE + '/'); if (await dp.isVisible('.ck-nec')) await dp.tap('.ck-nec');
+    await dp.tap('.burger'); await dp.waitForTimeout(200); await dp.tap('.dd-btn'); await dp.waitForTimeout(200);
+    const o = dp.locator('.hdr .nav > a', { hasText: ad }).first(); await o.scrollIntoViewIfNeeded(); const k = await o.boundingBox();
+    await dp.touchscreen.tap(k.x + 40, k.y + k.height / 2); await dp.waitForTimeout(800);
+    assert.strictEqual(new URL(dp.url()).pathname.replace(/\/$/, ''), yol, `${ad} menü öğesi yanlış sayfaya gitti`);
+  }
+  await d.close();
 });
 
 test('çerez onayı yokken hiçbir dış sunucuya istek gitmez (Google, YouTube, Instagram, Shopify…)', { skip }, async () => {
